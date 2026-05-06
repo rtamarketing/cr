@@ -1,0 +1,222 @@
+import Image from "next/image";
+import PageHeader from "@/components/site/PageHeader";
+import CTABand from "@/components/site/CTABand";
+
+export type ServiceTemplateProps = {
+  serviceLabel: string;
+  serviceSlug: string;
+  hero: {
+    eyebrow: string;
+    title: React.ReactNode;
+    lede: string;
+    image: string;
+    imageAlt: string;
+  };
+  intro: {
+    eyebrow: string;
+    headline: React.ReactNode;
+    paragraphs: string[];
+  };
+  scope: {
+    eyebrow: string;
+    headline: React.ReactNode;
+    items: { title: string; body: string }[];
+  };
+  story: {
+    eyebrow: string;
+    headline: React.ReactNode;
+    body: string;
+    image: string;
+    imageAlt: string;
+    quote?: { text: string; attribution: string };
+  };
+  faqs?: { q: string; a: string }[];
+  cta: {
+    eyebrow?: string;
+    title: React.ReactNode;
+    body?: string;
+  };
+  related: { label: string; href: string }[];
+};
+
+export function ServiceTemplate(props: ServiceTemplateProps) {
+  const { serviceLabel, hero, intro, scope, story, faqs, cta, related } = props;
+
+  return (
+    <>
+      <PageHeader
+        eyebrow={hero.eyebrow}
+        crumbs={[
+          { href: "/", label: "Home" },
+          { href: "/services", label: "Services" },
+          { href: `/services/${props.serviceSlug}`, label: serviceLabel },
+        ]}
+        title={hero.title}
+        lede={hero.lede}
+        image={{ src: hero.image, alt: hero.imageAlt }}
+      />
+
+      <section className="container-site py-16 sm:py-24 lg:py-28">
+        <div className="grid gap-10 sm:gap-12 lg:grid-cols-12 lg:gap-16">
+          <div className="lg:col-span-5">
+            <p className="eyebrow flex items-center gap-3">
+              <span className="gold-rule" aria-hidden />
+              {intro.eyebrow}
+            </p>
+            <h2 className="mt-5 text-[32px] leading-[1.05] sm:mt-6 sm:text-[44px] lg:text-[52px]">
+              {intro.headline}
+            </h2>
+          </div>
+          <div className="space-y-5 font-sans text-[15px] leading-[1.8] text-charcoal-300 sm:text-[16px] sm:leading-[1.85] lg:col-span-7">
+            {intro.paragraphs.map((p, i) => (
+              <p key={i} dangerouslySetInnerHTML={{ __html: p }} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-ivory-200/40 py-16 sm:py-24 lg:py-28">
+        <div className="container-site">
+          <div className="grid gap-10 sm:gap-10 lg:grid-cols-12 lg:gap-16">
+            <header className="lg:col-span-5">
+              <p className="eyebrow flex items-center gap-3">
+                <span className="gold-rule" aria-hidden />
+                {scope.eyebrow}
+              </p>
+              <h2 className="mt-5 text-[32px] leading-[1.05] sm:mt-6 sm:text-[40px] lg:text-[48px]">
+                {scope.headline}
+              </h2>
+            </header>
+
+            <ul className="grid gap-5 sm:gap-6 lg:col-span-7 sm:grid-cols-2">
+              {scope.items.map((item, i) => (
+                <li key={i} className="border-t border-charcoal-100/60 pt-5 sm:pt-6">
+                  <p className="font-serif text-[12px] uppercase tracking-eyebrow text-gold-500 sm:text-[14px]">
+                    / 0{i + 1}
+                  </p>
+                  <h3 className="mt-2 font-serif text-[20px] leading-tight text-charcoal-500 sm:text-[22px]">
+                    {item.title}
+                  </h3>
+                  <p
+                    className="mt-2 font-sans text-[14px] leading-[1.65] text-charcoal-300 sm:leading-[1.7]"
+                    dangerouslySetInnerHTML={{ __html: item.body }}
+                  />
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-charcoal-500 text-ivory">
+        <div className="container-site grid items-center gap-10 py-16 sm:gap-12 sm:py-24 lg:grid-cols-12 lg:gap-16 lg:py-28">
+          <div className="lg:col-span-5">
+            <p className="eyebrow flex items-center gap-3 text-ivory/70">
+              <span className="block h-px w-10 bg-gold-300 sm:w-12" aria-hidden />
+              {story.eyebrow}
+            </p>
+            <h2 className="mt-5 font-serif text-[32px] leading-[1.05] text-ivory sm:mt-6 sm:text-[40px] lg:text-[48px]">
+              {story.headline}
+            </h2>
+            <p
+              className="mt-6 font-sans text-[15px] leading-[1.8] text-ivory/80 sm:mt-7 sm:text-[16px] sm:leading-[1.85]"
+              dangerouslySetInnerHTML={{ __html: story.body }}
+            />
+
+            {story.quote && (
+              <figure className="mt-8 border-l-2 border-gold-300 pl-5 sm:mt-9">
+                <blockquote className="font-serif text-[18px] italic leading-snug text-ivory sm:text-[20px]">
+                  &ldquo;{story.quote.text}&rdquo;
+                </blockquote>
+                <figcaption className="mt-3 font-sans text-[10px] uppercase tracking-eyebrow text-ivory/65 sm:text-[11px]">
+                  {story.quote.attribution}
+                </figcaption>
+              </figure>
+            )}
+          </div>
+
+          <div className="relative lg:col-span-7">
+            <div className="relative aspect-[5/4] w-full overflow-hidden">
+              <Image
+                src={story.image}
+                alt={story.imageAlt}
+                fill
+                sizes="(min-width: 1024px) 56vw, 100vw"
+                className="object-cover"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {faqs && faqs.length > 0 && (
+        <section className="container-site py-16 sm:py-24 lg:py-28">
+          <div className="grid gap-10 sm:gap-12 lg:grid-cols-12 lg:gap-16">
+            <header className="lg:col-span-4">
+              <p className="eyebrow flex items-center gap-3">
+                <span className="gold-rule" aria-hidden />
+                The Questions We Hear Most
+              </p>
+              <h2 className="mt-5 text-[32px] leading-[1.05] sm:mt-6 sm:text-[40px]">
+                Asked,
+                <br />
+                <span className="italic text-gold-400">answered.</span>
+              </h2>
+              <p className="mt-6 max-w-xs font-sans text-[14px] leading-[1.7] text-charcoal-300 sm:mt-7 sm:leading-[1.75]">
+                If your question isn&rsquo;t here,{" "}
+                <a className="link-underline text-charcoal-500" href="/contact">
+                  ask us
+                </a>
+                .
+              </p>
+            </header>
+
+            <dl className="lg:col-span-8">
+              {faqs.map((faq, i) => (
+                <div key={i} className="border-t border-charcoal-100/60 py-6 first:border-t-0 first:pt-0 sm:py-7">
+                  <dt className="font-serif text-[20px] leading-tight text-charcoal-500 sm:text-[22px]">
+                    {faq.q}
+                  </dt>
+                  <dd
+                    className="mt-3 font-sans text-[14px] leading-[1.7] text-charcoal-300 sm:text-[15px] sm:leading-[1.75]"
+                    dangerouslySetInnerHTML={{ __html: faq.a }}
+                  />
+                </div>
+              ))}
+            </dl>
+          </div>
+        </section>
+      )}
+
+      <CTABand
+        eyebrow={cta.eyebrow ?? "Schedule a Visit"}
+        title={cta.title}
+        body={cta.body}
+      />
+
+      {related.length > 0 && (
+        <section className="bg-ivory-200/40 py-12 sm:py-16">
+          <div className="container-site flex flex-col items-start gap-5 sm:gap-6 lg:flex-row lg:items-center lg:justify-between">
+            <p className="font-serif text-[18px] italic text-charcoal-400 sm:text-[20px]">
+              Or look at another service we offer.
+            </p>
+            <ul className="flex flex-wrap gap-x-6 gap-y-3 sm:gap-x-8">
+              {related.map((r) => (
+                <li key={r.href}>
+                  <a
+                    href={r.href}
+                    className="font-sans text-[12px] uppercase tracking-eyebrow text-charcoal-500 hover:text-gold-400"
+                  >
+                    <span className="border-b border-gold-400 pb-1">{r.label}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
+    </>
+  );
+}
+
+export default ServiceTemplate;

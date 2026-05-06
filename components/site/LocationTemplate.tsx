@@ -1,0 +1,216 @@
+import Image from "next/image";
+import PageHeader from "@/components/site/PageHeader";
+import CTABand from "@/components/site/CTABand";
+
+export type LocationTemplateProps = {
+  town: string;
+  slug: string;
+  hero: {
+    title: React.ReactNode;
+    lede: string;
+    image: string;
+    imageAlt: string;
+  };
+  intro: {
+    headline: React.ReactNode;
+    paragraphs: string[];
+  };
+  housingStock: { title: string; body: string }[];
+  popularServices: { label: string; href: string; note: string }[];
+  closing: {
+    headline: React.ReactNode;
+    body: string;
+    quote?: { text: string; attribution: string };
+  };
+  otherTowns: { name: string; href: string }[];
+};
+
+export function LocationTemplate(props: LocationTemplateProps) {
+  const { town, hero, intro, housingStock, popularServices, closing, otherTowns } = props;
+
+  return (
+    <>
+      <PageHeader
+        eyebrow={`Service Area · ${town}, NJ`}
+        crumbs={[
+          { href: "/", label: "Home" },
+          { href: "/service-area", label: "Service Area" },
+          { href: `/service-area/${props.slug}`, label: town },
+        ]}
+        title={hero.title}
+        lede={hero.lede}
+        image={{ src: hero.image, alt: hero.imageAlt }}
+      />
+
+      <section className="container-site py-16 sm:py-24 lg:py-28">
+        <div className="grid gap-10 sm:gap-12 lg:grid-cols-12 lg:gap-16">
+          <div className="lg:col-span-5">
+            <p className="eyebrow flex items-center gap-3">
+              <span className="gold-rule" aria-hidden />
+              Working in {town}
+            </p>
+            <h2 className="mt-5 text-[32px] leading-[1.05] sm:mt-6 sm:text-[44px] lg:text-[52px]">
+              {intro.headline}
+            </h2>
+          </div>
+          <div className="space-y-5 font-sans text-[15px] leading-[1.8] text-charcoal-300 sm:text-[16px] sm:leading-[1.85] lg:col-span-7">
+            {intro.paragraphs.map((p, i) => (
+              <p key={i} dangerouslySetInnerHTML={{ __html: p }} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-ivory-200/40 py-16 sm:py-24 lg:py-28">
+        <div className="container-site grid gap-10 sm:gap-12 lg:grid-cols-12 lg:gap-16">
+          <header className="lg:col-span-5">
+            <p className="eyebrow flex items-center gap-3">
+              <span className="gold-rule" aria-hidden />
+              The Housing Stock
+            </p>
+            <h2 className="mt-5 text-[32px] leading-[1.05] sm:mt-6 sm:text-[40px] lg:text-[48px]">
+              What {town} homes
+              <br />
+              <span className="italic text-gold-400">tend to need.</span>
+            </h2>
+            <p className="mt-6 max-w-xs font-sans text-[14px] leading-[1.7] text-charcoal-300 sm:mt-7 sm:leading-[1.75]">
+              We&rsquo;ve drawn enough {town} kitchens to know the way these floor plans were originally built — and the moves that consistently make them feel new again.
+            </p>
+          </header>
+
+          <ul className="grid gap-5 sm:gap-6 lg:col-span-7 sm:grid-cols-2">
+            {housingStock.map((item, i) => (
+              <li key={i} className="border-t border-charcoal-100/60 pt-5 sm:pt-6">
+                <p className="font-serif text-[12px] uppercase tracking-eyebrow text-gold-500 sm:text-[14px]">
+                  / 0{i + 1}
+                </p>
+                <h3 className="mt-2 font-serif text-[20px] leading-tight text-charcoal-500 sm:text-[22px]">
+                  {item.title}
+                </h3>
+                <p
+                  className="mt-2 font-sans text-[14px] leading-[1.65] text-charcoal-300 sm:leading-[1.7]"
+                  dangerouslySetInnerHTML={{ __html: item.body }}
+                />
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="container-site py-16 sm:py-24 lg:py-28">
+        <div className="grid gap-10 sm:gap-12 lg:grid-cols-12 lg:gap-16">
+          <header className="lg:col-span-4">
+            <p className="eyebrow flex items-center gap-3">
+              <span className="gold-rule" aria-hidden />
+              What We Build Here Most
+            </p>
+            <h2 className="mt-5 text-[30px] leading-[1.05] sm:mt-6 sm:text-[40px] lg:text-[44px]">
+              Most-asked services
+              <br />
+              in <span className="italic text-gold-400">{town}.</span>
+            </h2>
+          </header>
+
+          <ul className="grid gap-px self-start bg-charcoal-100/40 lg:col-span-8 sm:grid-cols-2">
+            {popularServices.map((service) => (
+              <li key={service.href}>
+                <a
+                  href={service.href}
+                  className="group flex h-full flex-col bg-ivory p-6 transition-colors hover:bg-ivory-200/60 sm:p-7"
+                >
+                  <h3 className="font-serif text-[22px] leading-tight text-charcoal-500 sm:text-[24px]">
+                    {service.label}
+                  </h3>
+                  <p className="mt-3 font-sans text-[14px] leading-[1.6] text-charcoal-300 sm:leading-[1.65]">
+                    {service.note}
+                  </p>
+                  <span className="mt-auto inline-flex items-center gap-2 pt-5 font-sans text-[12px] uppercase tracking-eyebrow text-charcoal-500 transition-colors group-hover:text-gold-400">
+                    <span className="border-b border-gold-400 pb-1">View service</span>
+                    <svg width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden>
+                      <path d="M1 5h12m0 0L9 1m4 4l-4 4" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
+                    </svg>
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="bg-charcoal-500 text-ivory">
+        <div className="container-site grid items-center gap-10 py-16 sm:gap-12 sm:py-24 lg:grid-cols-12 lg:gap-16 lg:py-28">
+          <div className="lg:col-span-7">
+            <p className="eyebrow flex items-center gap-3 text-ivory/70">
+              <span className="block h-px w-10 bg-gold-300 sm:w-12" aria-hidden />
+              {town}, NJ
+            </p>
+            <h2 className="mt-5 font-serif text-[32px] leading-[1.05] text-ivory sm:mt-6 sm:text-[44px] lg:text-[52px]">
+              {closing.headline}
+            </h2>
+            <p
+              className="mt-6 max-w-2xl font-sans text-[15px] leading-[1.8] text-ivory/80 sm:mt-7 sm:text-[16px] sm:leading-[1.85]"
+              dangerouslySetInnerHTML={{ __html: closing.body }}
+            />
+
+            {closing.quote && (
+              <figure className="mt-8 border-l-2 border-gold-300 pl-5 sm:mt-10">
+                <blockquote className="font-serif text-[18px] italic leading-snug text-ivory sm:text-[20px]">
+                  &ldquo;{closing.quote.text}&rdquo;
+                </blockquote>
+                <figcaption className="mt-3 font-sans text-[10px] uppercase tracking-eyebrow text-ivory/65 sm:text-[11px]">
+                  {closing.quote.attribution}
+                </figcaption>
+              </figure>
+            )}
+          </div>
+
+          <div className="lg:col-span-5">
+            <Image
+              src="/images/project-modern-island.jpg"
+              alt={`A recent Creative Remodeling project near ${town}, NJ`}
+              width={800}
+              height={1000}
+              className="aspect-[4/5] w-full object-cover"
+            />
+            <p className="mt-3 font-sans text-[11px] uppercase tracking-eyebrow text-ivory/55 sm:text-[12px]">
+              Recent build · within {town} service radius
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <CTABand
+        eyebrow={`Start in ${town}`}
+        title={
+          <>
+            Tell us where the
+            <br />
+            <span className="italic text-gold-200">{town} home is.</span>
+          </>
+        }
+      />
+
+      <section className="bg-ivory-200/40 py-12 sm:py-16">
+        <div className="container-site flex flex-col items-start gap-5 sm:gap-6 lg:flex-row lg:items-center lg:justify-between">
+          <p className="font-serif text-[18px] italic text-charcoal-400 sm:text-[20px]">
+            We work across South Jersey.
+          </p>
+          <ul className="flex flex-wrap gap-x-6 gap-y-3 sm:gap-x-8">
+            {otherTowns.map((t) => (
+              <li key={t.href}>
+                <a
+                  href={t.href}
+                  className="font-sans text-[12px] uppercase tracking-eyebrow text-charcoal-500 hover:text-gold-400"
+                >
+                  <span className="border-b border-gold-400 pb-1">{t.name}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    </>
+  );
+}
+
+export default LocationTemplate;

@@ -1,0 +1,123 @@
+"use client";
+
+import Image from "next/image";
+import { useState } from "react";
+
+export function FeaturedProject() {
+  const [showAfter, setShowAfter] = useState(true);
+
+  return (
+    <section
+      id="featured"
+      aria-labelledby="featured-heading"
+      className="relative overflow-hidden bg-charcoal-500 text-ivory"
+    >
+      <div aria-hidden className="absolute inset-y-0 right-0 w-1/3 bg-gradient-to-l from-charcoal-600 to-transparent opacity-60" />
+
+      <div className="container-site relative grid items-center gap-10 py-16 sm:gap-12 sm:py-24 lg:grid-cols-12 lg:gap-16 lg:py-32">
+        <div className="lg:col-span-5">
+          <p className="eyebrow flex items-center gap-3 text-ivory/70">
+            <span className="block h-px w-10 bg-gold-300 sm:w-12" aria-hidden />
+            Featured Project · Cherry Hill
+          </p>
+
+          <h2 id="featured-heading" className="mt-5 font-serif text-[32px] leading-[1.05] text-ivory sm:mt-6 sm:text-[44px] lg:text-[52px]">
+            A 1990s split-level,
+            <br />
+            <span className="italic text-gold-200">opened end to end.</span>
+          </h2>
+
+          <p className="mt-6 max-w-md font-sans text-[15px] leading-[1.7] text-ivory/80 sm:mt-7 sm:leading-[1.75]">
+            We took down two structural walls, drew in a new central kitchen, and brought every finish on the first floor into the same family of materials. Eleven weeks, drawings to final trim.
+          </p>
+
+          <dl className="mt-8 grid grid-cols-3 gap-4 border-t border-ivory/15 pt-6 sm:mt-10 sm:gap-6">
+            <div>
+              <dt className="font-sans text-[9px] uppercase tracking-eyebrow text-ivory/55 sm:text-[10px]">Scope</dt>
+              <dd className="mt-1 font-serif text-[18px] text-ivory sm:text-[20px]">First Floor</dd>
+            </div>
+            <div>
+              <dt className="font-sans text-[9px] uppercase tracking-eyebrow text-ivory/55 sm:text-[10px]">Timeline</dt>
+              <dd className="mt-1 font-serif text-[18px] text-ivory sm:text-[20px]">11 weeks</dd>
+            </div>
+            <div>
+              <dt className="font-sans text-[9px] uppercase tracking-eyebrow text-ivory/55 sm:text-[10px]">Year</dt>
+              <dd className="mt-1 font-serif text-[18px] text-ivory sm:text-[20px]">2025</dd>
+            </div>
+          </dl>
+
+          <figure className="mt-8 border-l-2 border-gold-300 pl-5 sm:mt-10">
+            <blockquote className="font-serif text-[18px] italic leading-snug text-ivory sm:text-[20px]">
+              &ldquo;Remarkably they showed up at 8 a.m. and worked every day with a team of dedicated and skilled workers for 10 weeks until the job was complete. It turned out better than I could have imagined.&rdquo;
+            </blockquote>
+            <figcaption className="mt-4 font-sans text-[11px] uppercase tracking-eyebrow text-ivory/65">
+              Merideth Dautel <span className="mx-2 text-gold-300" aria-hidden>·</span> Marlton, NJ
+            </figcaption>
+          </figure>
+
+          <a
+            href="/portfolio"
+            className="mt-8 inline-flex items-center gap-3 border-b border-gold-300 pb-1 font-sans text-[12px] uppercase tracking-eyebrow text-ivory hover:text-gold-200 sm:mt-10"
+          >
+            View the full portfolio
+            <svg width="16" height="10" viewBox="0 0 16 10" fill="none" aria-hidden>
+              <path d="M1 5h13m0 0L10 1m4 4l-4 4" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+          </a>
+        </div>
+
+        <div className="relative lg:col-span-7">
+          <div className="relative aspect-[5/4] w-full overflow-hidden">
+            <Image
+              src="/images/project-modern-island.jpg"
+              alt="The kitchen after — dark island, marble counters, custom millwork, eleven weeks from drawings to final trim"
+              fill
+              sizes="(min-width: 1024px) 56vw, 100vw"
+              className={`object-cover transition-opacity duration-700 ${showAfter ? "opacity-100" : "opacity-0"}`}
+            />
+            <Image
+              src="/images/hero-kitchen-warm.jpg"
+              alt="The kitchen before the renovation — original cabinetry and dated layout"
+              fill
+              sizes="(min-width: 1024px) 56vw, 100vw"
+              className={`object-cover transition-opacity duration-700 ${showAfter ? "opacity-0" : "opacity-100"}`}
+            />
+
+            <span className="absolute left-4 top-4 font-serif text-[12px] uppercase tracking-eyebrow text-ivory sm:left-5 sm:top-5 sm:text-[14px]">
+              {showAfter ? "After" : "Before"}
+            </span>
+          </div>
+
+          <div className="mt-4 flex items-center gap-2 sm:mt-5 lg:absolute lg:bottom-5 lg:right-5 lg:mt-0">
+            <button
+              type="button"
+              onClick={() => setShowAfter(false)}
+              aria-pressed={!showAfter}
+              className={`px-4 py-2 font-sans text-[11px] uppercase tracking-eyebrow transition-colors ${
+                !showAfter
+                  ? "bg-ivory text-charcoal-500"
+                  : "border border-ivory/40 text-ivory/80 hover:text-ivory"
+              }`}
+            >
+              Before
+            </button>
+            <button
+              type="button"
+              onClick={() => setShowAfter(true)}
+              aria-pressed={showAfter}
+              className={`px-4 py-2 font-sans text-[11px] uppercase tracking-eyebrow transition-colors ${
+                showAfter
+                  ? "bg-gold-400 text-charcoal-500"
+                  : "border border-ivory/40 text-ivory/80 hover:text-ivory"
+              }`}
+            >
+              After
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export default FeaturedProject;
