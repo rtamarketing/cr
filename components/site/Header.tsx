@@ -120,27 +120,29 @@ export function Header() {
                 </a>
 
                 {item.children && (
-                  <div className="pointer-events-none invisible absolute left-0 top-full z-50 mt-4 w-64 border border-charcoal-100/70 bg-ivory opacity-0 shadow-edge transition-all duration-150 group-hover:pointer-events-auto group-hover:visible group-hover:opacity-100 group-focus-within:pointer-events-auto group-focus-within:visible group-focus-within:opacity-100">
-                    <div className="border-b border-charcoal-100/60 px-4 py-3">
-                      <p className="font-sans text-[10px] uppercase tracking-eyebrow text-charcoal-300">
-                        {item.label}
-                      </p>
+                  <div className="pointer-events-none invisible absolute left-0 top-full z-50 w-64 pt-3 opacity-0 transition-all duration-200 group-hover:pointer-events-auto group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:pointer-events-auto group-focus-within:visible group-focus-within:opacity-100 -translate-y-1">
+                    <div className="border border-charcoal-100/70 bg-ivory shadow-soft-lg backdrop-blur-md">
+                      <div className="border-b border-charcoal-100/60 px-4 py-3">
+                        <p className="font-sans text-[10px] uppercase tracking-eyebrow text-gold-500">
+                          {item.label}
+                        </p>
+                      </div>
+                      <ul className="py-2">
+                        {item.children.map((child) => (
+                          <li key={child.href}>
+                            <a
+                              href={child.href}
+                              className="group/link flex items-center justify-between px-4 py-2.5 font-sans text-[12px] uppercase tracking-eyebrow text-charcoal-400 transition-all hover:bg-gold-50 hover:text-charcoal-500 hover:pl-5"
+                            >
+                              <span>{child.label}</span>
+                              <span className="text-gold-400/0 transition-all group-hover/link:text-gold-400 group-hover/link:translate-x-1" aria-hidden>
+                                →
+                              </span>
+                            </a>
+                          </li>
+                        ))}
+                      </ul>
                     </div>
-                    <ul className="py-2">
-                      {item.children.map((child) => (
-                        <li key={child.href}>
-                          <a
-                            href={child.href}
-                            className="flex items-center justify-between px-4 py-2.5 font-sans text-[12px] uppercase tracking-eyebrow text-charcoal-400 transition-colors hover:bg-ivory-200/60 hover:text-charcoal-500"
-                          >
-                            <span>{child.label}</span>
-                            <span className="text-gold-400/80" aria-hidden>
-                              ·
-                            </span>
-                          </a>
-                        </li>
-                      ))}
-                    </ul>
                   </div>
                 )}
               </div>

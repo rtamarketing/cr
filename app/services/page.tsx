@@ -24,7 +24,7 @@ const services = [
     title: "First-Floor Renovations",
     blurb:
       "Open the wall, take down the dropped ceiling, let the rooms breathe. We rethink how the whole floor lives.",
-    image: "/images/projects/kitchens/kitchen-wagner-01.jpg",
+    image: "/images/projects/kitchens/kitchen-cotardo-01.jpg",
     href: "/services/first-floor",
   },
   {
@@ -40,7 +40,7 @@ const services = [
     title: "Basement Remodeling",
     blurb:
       "Dry, warm, finished. A floor of usable square footage that does not feel like a basement when you are standing in it.",
-    image: "/images/projects/basements/basement-vogel-01.jpg",
+    image: "/images/projects/basements/basement-silvestri-01.jpg",
     href: "/services/basement",
   },
   {
@@ -48,7 +48,7 @@ const services = [
     title: "Roofing",
     blurb:
       "Architectural shingle, copper detailing, full tear-off and replacement. Built to outlast the next two owners.",
-    image: "/images/projects/exteriors/exterior-cohen-01.jpg",
+    image: "/images/projects/kitchens/kitchen-cotardo-01.jpg",
     href: "/services/roofing",
   },
 ];

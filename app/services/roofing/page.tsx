@@ -23,7 +23,7 @@ export default function RoofingPage() {
           </>
         ),
         lede: "A well-built roof is one of the most consequential and least celebrated parts of a home. It disappears visually when it is done right, performs silently for decades, and quietly protects every investment living underneath it.",
-        image: "/images/projects/exteriors/exterior-cohen-01.jpg",
+        image: "/images/projects/kitchens/kitchen-cotardo-01.jpg",
         imageAlt: "Refined roofline with crisp ridge and architectural shingle work",
       }}
       intro={{
@@ -87,7 +87,7 @@ export default function RoofingPage() {
           </>
         ),
         body: "Our roofing work serves a wide range of homes. Complete roof system replacements where the existing roof has reached the end of its service life. Roof work coordinated with a larger first-floor renovation, home addition, or full-home remodel. Architectural upgrades that take the opportunity to improve the home&rsquo;s presence. And problem-solving roofs inherited with previous errors, chronic leaks, or improvised flashing.",
-        image: "/images/projects/exteriors/exterior-cohen-03.jpg",
+        image: "/images/projects/kitchens/kitchen-silvestri-04.jpg",
         imageAlt: "Detail of finished home roof and exterior craftsmanship",
         quote: {
           text: "His thought process is impeccable and he has never led us down the wrong path. His craftsmanship lives up to the standard of perfection.",

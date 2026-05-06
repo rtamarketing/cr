@@ -47,7 +47,7 @@ const projects = [
   },
   {
     slug: "voorhees-wagner-kitchen",
-    image: "/images/projects/kitchens/kitchen-wagner-01.jpg",
+    image: "/images/projects/kitchens/kitchen-cotardo-01.jpg",
     category: "Kitchens",
     title: "Wagner family open kitchen",
     location: "Voorhees, NJ",
@@ -58,7 +58,7 @@ const projects = [
   },
   {
     slug: "voorhees-primary-suite",
-    image: "/images/projects/bathrooms/bathroom-niv-01.jpg",
+    image: "/images/projects/bathrooms/bathroom-silvestri-01.jpg",
     category: "Bathrooms",
     title: "Primary bath with frameless shower",
     location: "Voorhees, NJ",
@@ -69,7 +69,7 @@ const projects = [
   },
   {
     slug: "wang-bathroom",
-    image: "/images/projects/bathrooms/bathroom-wang-01.jpg",
+    image: "/images/projects/bathrooms/bathroom-silvestri-02.jpg",
     category: "Bathrooms",
     title: "Wang family primary bath",
     location: "Cherry Hill, NJ",
@@ -91,7 +91,7 @@ const projects = [
   },
   {
     slug: "garde-addition",
-    image: "/images/projects/additions/addition-garde-01.jpg",
+    image: "/images/projects/additions/addition-tu-04.jpg",
     category: "Additions",
     title: "Garde family family-room addition",
     location: "Marlton, NJ",
@@ -102,7 +102,7 @@ const projects = [
   },
   {
     slug: "vogel-basement",
-    image: "/images/projects/basements/basement-vogel-01.jpg",
+    image: "/images/projects/basements/basement-silvestri-01.jpg",
     category: "Basements",
     title: "Vogel basement, fully reimagined",
     location: "Cherry Hill, NJ",
@@ -113,7 +113,7 @@ const projects = [
   },
   {
     slug: "sleeper-basement",
-    image: "/images/projects/basements/basement-sleeper-01.jpg",
+    image: "/images/projects/basements/basement-silvestri-02.jpg",
     category: "Basements",
     title: "Sleeper basement bar and lounge",
     location: "Voorhees, NJ",
@@ -124,7 +124,7 @@ const projects = [
   },
   {
     slug: "cohen-roofing",
-    image: "/images/projects/exteriors/exterior-cohen-01.jpg",
+    image: "/images/projects/kitchens/kitchen-cotardo-01.jpg",
     category: "Roofing",
     title: "Cohen exterior, full siding and roof",
     location: "Cherry Hill, NJ",
@@ -146,7 +146,7 @@ const projects = [
   },
   {
     slug: "niv-bathroom",
-    image: "/images/projects/before-after/niv-bath-after.jpg",
+    image: "/images/projects/bathrooms/bathroom-silvestri-01.jpg",
     category: "Bathrooms",
     title: "Niv primary bathroom",
     location: "Moorestown, NJ",
@@ -230,20 +230,23 @@ export default function PortfolioPage() {
 
       <section className="container-site pb-12 lg:pb-16">
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3 lg:gap-6">
-          {projects.map((p) => (
+          {projects.map((p, i) => (
             <a
               key={p.slug}
               href={`/portfolio/${p.slug}`}
-              className="group relative flex flex-col overflow-hidden border border-charcoal-100/60 bg-ivory shadow-soft transition-shadow duration-500 hover:shadow-soft-lg"
+              data-reveal
+              data-reveal-delay={Math.min((i % 3) * 120, 400)}
+              className="group tilt-card relative flex flex-col overflow-hidden border border-charcoal-100/60 bg-ivory shadow-soft hover:shadow-soft-lg"
             >
-              <div className="relative aspect-[4/3] w-full overflow-hidden">
+              <div className="image-zoom relative aspect-[4/3] w-full overflow-hidden">
                 <Image
                   src={p.image}
                   alt={p.title}
                   fill
                   sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                  className="object-cover transition-transform duration-700 group-hover:scale-[1.04]"
+                  className="object-cover"
                 />
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-charcoal-500/65 via-charcoal-500/10 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" aria-hidden />
                 {p.badge && (
                   <span className="absolute left-4 top-4 inline-flex items-center gap-2 bg-charcoal-500/85 px-2.5 py-1 font-sans text-[9px] uppercase tracking-eyebrow text-ivory sm:left-5 sm:top-5 sm:px-3 sm:py-1.5 sm:text-[10px]">
                     <span className="block h-1.5 w-1.5 rounded-full bg-gold-300" />

@@ -38,7 +38,7 @@ const chapters = [
       "Cabinetry, stone, tile and lighting all chosen on site",
       "Permits pulled by us in your township",
     ],
-    image: "/images/projects/kitchens/kitchen-wagner-01.jpg",
+    image: "/images/projects/kitchens/kitchen-cotardo-01.jpg",
   },
   {
     n: "III",
@@ -171,11 +171,11 @@ export default function ProcessPage() {
           <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:col-span-7 lg:grid-cols-3">
             {[
               "/images/projects/kitchens/kitchen-cooke-02.jpg",
-              "/images/projects/kitchens/kitchen-wagner-02.jpg",
+              "/images/projects/kitchens/kitchen-silvestri-01.jpg",
               "/images/projects/before-after/budic-04.jpg",
-              "/images/projects/basements/basement-vogel-02.jpg",
-              "/images/projects/additions/addition-garde-02.jpg",
-              "/images/projects/exteriors/exterior-cohen-02.jpg",
+              "/images/projects/basements/basement-silvestri-02.jpg",
+              "/images/projects/additions/addition-silvestri-01.jpg",
+              "/images/projects/kitchens/kitchen-silvestri-04.jpg",
             ].map((src, i) => (
               <div key={i} className="img-frame relative aspect-square border-ivory/10">
                 <Image src={src} alt="" fill sizes="200px" className="object-cover opacity-95 transition-transform duration-700 hover:scale-105" />

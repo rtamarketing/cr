@@ -4,6 +4,8 @@ import "./globals.css";
 import TopBar from "@/components/site/TopBar";
 import Header from "@/components/site/Header";
 import Footer from "@/components/site/Footer";
+import RevealOnScroll from "@/components/ui/RevealOnScroll";
+import CursorSpotlight from "@/components/ui/CursorSpotlight";
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
@@ -97,10 +99,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         >
           Skip to main content
         </a>
+        <CursorSpotlight />
         <TopBar />
         <Header />
         <main id="main">{children}</main>
         <Footer />
+        <RevealOnScroll />
         <script
           type="application/ld+json"
           // eslint-disable-next-line react/no-danger

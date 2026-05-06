@@ -70,7 +70,7 @@ export default function HomeAdditionsPage() {
           </>
         ),
         body: "Our addition work serves a full range of families and homes. Sunrooms and four-season rooms designed around light. Home offices engineered for quiet and daily focus. Playrooms that can absorb the beautiful chaos of childhood. Dining rooms built for the gatherings your home deserves to host. Garage additions designed to match the home rather than sit apart from it. Mudrooms and storage rooms that quietly organize everything else.",
-        image: "/images/projects/additions/addition-garde-01.jpg",
+        image: "/images/projects/additions/addition-tu-04.jpg",
         imageAlt: "Interior view of a bright open-plan home addition",
         quote: {
           text: "Joe transformed our project into a veritable showcase. Joe also has an excellent staff of professionals who provided meticulous workmanship.",

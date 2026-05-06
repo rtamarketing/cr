@@ -33,7 +33,9 @@ export function ServiceArea() {
           {towns.map((town, i) => (
             <li
               key={town.name}
-              className={`group relative flex min-h-[180px] flex-col justify-between border border-charcoal-100/70 bg-ivory p-6 shadow-soft transition-shadow duration-500 hover:shadow-soft-lg sm:min-h-[190px] sm:p-7 ${
+              data-reveal
+              data-reveal-delay={Math.min((i % 3) * 100, 300)}
+              className={`group tilt-card relative flex min-h-[180px] flex-col justify-between border border-charcoal-100/70 bg-ivory p-6 shadow-soft hover:shadow-soft-lg sm:min-h-[190px] sm:p-7 ${
                 i === 0 ? "bg-ivory-200/60" : ""
               }`}
             >

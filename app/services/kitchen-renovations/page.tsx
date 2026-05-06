@@ -70,7 +70,7 @@ export default function KitchenRenovationsPage() {
           </>
         ),
         body: "Our kitchen work spans full gut renovations that rework the footprint from the studs out, open-plan kitchens that relate honestly to a living and dining space, classic kitchens with modern function, entertainer&rsquo;s kitchens with generous islands, and butler&rsquo;s pantries that quietly carry the workload of a beautifully kept main kitchen. Every project, regardless of scope, is handled by the same integrated team from first concept to final walkthrough.",
-        image: "/images/projects/kitchens/kitchen-wagner-01.jpg",
+        image: "/images/projects/kitchens/kitchen-cotardo-01.jpg",
         imageAlt: "Open-plan kitchen by Creative Remodeling with custom millwork and stone island",
         quote: {
           text: "We went from a dingy old-fashioned kitchen to a bright modern high-tech kitchen in exactly four weeks. They promised three to four weeks and that is what they delivered.",

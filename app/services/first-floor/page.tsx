@@ -24,7 +24,7 @@ export default function FirstFloorPage() {
         ),
         lede:
           "The main level of a home carries more weight than any other. It is where mornings begin, where guests are welcomed, and where the rhythm of daily life plays out. We reimagine entire first floors as one coherent experience.",
-        image: "/images/projects/kitchens/kitchen-wagner-02.jpg",
+        image: "/images/projects/kitchens/kitchen-silvestri-01.jpg",
         imageAlt: "Open first-floor renovation with kitchen, dining and living spaces flowing into one another",
       }}
       intro={{

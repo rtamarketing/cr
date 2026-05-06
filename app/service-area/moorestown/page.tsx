@@ -22,7 +22,7 @@ export default function MoorestownPage() {
           </>
         ),
         lede: "Moorestown is a town where architectural character carries real weight. Mature landscapes, period homes, and a deep respect for how renovations relate to original architecture are all part of the conversation before a single sketch is drawn. We approach Moorestown projects the way the town rewards. Working with the building rather than against it.",
-        image: "/images/projects/exteriors/exterior-cohen-02.jpg",
+        image: "/images/projects/kitchens/kitchen-silvestri-04.jpg",
         imageAlt: "A refined Moorestown home exterior with period-correct trim",
       }}
       intro={{

@@ -73,17 +73,26 @@ export function FeaturedProject() {
               alt="The kitchen after, brighter cabinetry and an open central island, eleven weeks from drawings to final trim"
               fill
               sizes="(min-width: 1024px) 56vw, 100vw"
-              className={`object-cover transition-opacity duration-700 ${showAfter ? "opacity-100" : "opacity-0"}`}
+              className={`object-cover transition-all duration-1000 ${showAfter ? "opacity-100 scale-100" : "opacity-0 scale-105"}`}
             />
             <Image
               src="/images/projects/before-after/cooke-kitchen-before.jpg"
               alt="The kitchen before the renovation, dated cabinetry and a closed-off layout"
               fill
               sizes="(min-width: 1024px) 56vw, 100vw"
-              className={`object-cover transition-opacity duration-700 ${showAfter ? "opacity-0" : "opacity-100"}`}
+              className={`object-cover transition-all duration-1000 ${showAfter ? "opacity-0 scale-105" : "opacity-100 scale-100"}`}
             />
 
-            <span className="absolute left-4 top-4 font-serif text-[12px] uppercase tracking-eyebrow text-ivory sm:left-5 sm:top-5 sm:text-[14px]">
+            {/* Animated split line that draws from top to bottom on toggle */}
+            <span
+              aria-hidden
+              className={`pointer-events-none absolute left-1/2 top-0 h-full w-px origin-top bg-gold-300 transition-all duration-700 ${
+                showAfter ? "scale-y-0 opacity-0" : "scale-y-100 opacity-60"
+              }`}
+            />
+
+            <span className="absolute left-4 top-4 inline-flex items-center gap-2 bg-charcoal-500/85 px-2.5 py-1 font-serif text-[12px] uppercase tracking-eyebrow text-ivory backdrop-blur-sm sm:left-5 sm:top-5 sm:px-3 sm:py-1.5 sm:text-[14px]">
+              <span className={`block h-1.5 w-1.5 rounded-full ${showAfter ? "bg-gold-300" : "bg-charcoal-200"}`} />
               {showAfter ? "After" : "Before"}
             </span>
           </div>

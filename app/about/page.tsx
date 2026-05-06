@@ -3,6 +3,7 @@ import Image from "next/image";
 import PageHeader from "@/components/site/PageHeader";
 import CTABand from "@/components/site/CTABand";
 import LionDivider from "@/components/ui/LionDivider";
+import Counter from "@/components/ui/Counter";
 
 const generations = [
   {
@@ -102,21 +103,21 @@ export default function AboutPage() {
           <div className="border-l-2 border-gold-400 bg-ivory-200/40 p-6 shadow-soft sm:p-7">
             <p className="eyebrow">By the numbers</p>
             <dl className="mt-5 grid grid-cols-2 gap-x-6 gap-y-5 sm:gap-x-8">
-              <div>
+              <div data-reveal data-reveal-delay="100">
                 <dt className="font-sans text-[10px] uppercase tracking-eyebrow text-charcoal-300">Generations</dt>
                 <dd className="mt-1 font-serif text-[28px] text-charcoal-500 sm:text-[32px]">III</dd>
               </div>
-              <div>
+              <div data-reveal data-reveal-delay="200">
                 <dt className="font-sans text-[10px] uppercase tracking-eyebrow text-charcoal-300">Years of craft</dt>
-                <dd className="mt-1 font-serif text-[28px] text-charcoal-500 sm:text-[32px]">20+</dd>
+                <dd className="mt-1 font-serif text-[28px] text-charcoal-500 sm:text-[32px]"><Counter value={20} suffix="+" /></dd>
               </div>
-              <div>
+              <div data-reveal data-reveal-delay="300">
                 <dt className="font-sans text-[10px] uppercase tracking-eyebrow text-charcoal-300">Projects delivered</dt>
-                <dd className="mt-1 font-serif text-[28px] text-charcoal-500 sm:text-[32px]">600+</dd>
+                <dd className="mt-1 font-serif text-[28px] text-charcoal-500 sm:text-[32px]"><Counter value={600} suffix="+" /></dd>
               </div>
-              <div>
+              <div data-reveal data-reveal-delay="400">
                 <dt className="font-sans text-[10px] uppercase tracking-eyebrow text-charcoal-300">Referrals</dt>
-                <dd className="mt-1 font-serif text-[28px] text-charcoal-500 sm:text-[32px]">85%</dd>
+                <dd className="mt-1 font-serif text-[28px] text-charcoal-500 sm:text-[32px]"><Counter value={85} suffix="%" /></dd>
               </div>
             </dl>
           </div>
@@ -160,8 +161,13 @@ export default function AboutPage() {
           </div>
 
           <ol className="relative mt-10 grid grid-cols-1 gap-4 sm:mt-12 sm:gap-5 lg:grid-cols-3 lg:gap-6">
-            {generations.map((g) => (
-              <li key={g.roman} className="relative flex flex-col gap-4 border border-charcoal-100/60 bg-ivory p-6 shadow-soft transition-shadow duration-500 hover:shadow-soft-lg sm:p-8">
+            {generations.map((g, i) => (
+              <li
+                key={g.roman}
+                data-reveal
+                data-reveal-delay={i * 150}
+                className="tilt-card relative flex flex-col gap-4 border border-charcoal-100/60 bg-ivory p-6 shadow-soft hover:shadow-soft-lg sm:p-8"
+              >
                 <span className="font-serif text-[56px] leading-none text-gold-400/80 sm:text-[60px]">
                   {g.roman}
                 </span>

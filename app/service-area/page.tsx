@@ -72,7 +72,9 @@ export default function ServiceAreaPage() {
             <a
               key={t.href + i}
               href={t.href}
-              className="group relative flex min-h-[220px] flex-col gap-3 border border-charcoal-100/60 bg-ivory p-6 shadow-soft transition-shadow duration-500 hover:shadow-soft-lg sm:min-h-[240px] sm:p-7"
+              data-reveal
+              data-reveal-delay={Math.min((i % 3) * 120, 400)}
+              className="group tilt-card relative flex min-h-[220px] flex-col gap-3 border border-charcoal-100/60 bg-ivory p-6 shadow-soft hover:shadow-soft-lg sm:min-h-[240px] sm:p-7"
             >
               <span className="font-sans text-[10px] uppercase tracking-eyebrow text-gold-500">
                 {i === 0 ? "Headquartered in" : t.tag}

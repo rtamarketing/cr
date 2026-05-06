@@ -1,9 +1,39 @@
+"use client";
+
 import Image from "next/image";
+import { useEffect, useRef } from "react";
 import Reveal from "@/components/ui/Reveal";
+import Counter from "@/components/ui/Counter";
 
 export function Hero() {
+  const imageRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    const onScroll = () => {
+      if (!imageRef.current) return;
+      const y = window.scrollY;
+      if (y > window.innerHeight) return;
+      const offset = Math.min(y * 0.18, 80);
+      imageRef.current.style.transform = `translate3d(0, ${offset}px, 0) scale(${1 + y * 0.00015})`;
+    };
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
   return (
     <section className="relative isolate overflow-hidden bg-ivory">
+      {/* Floating gold particles */}
+      <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
+        <span className="float-particle absolute left-[12%] top-[18%] block h-2 w-2 rounded-full bg-gold-400/35" style={{ animationDelay: "0s" }} />
+        <span className="float-particle absolute left-[88%] top-[32%] block h-1.5 w-1.5 rounded-full bg-gold-400/40" style={{ animationDelay: "1.4s" }} />
+        <span className="float-particle absolute left-[24%] top-[68%] block h-1 w-1 rounded-full bg-gold-400/50" style={{ animationDelay: "2.8s" }} />
+        <span className="float-particle absolute left-[64%] top-[78%] block h-2 w-2 rounded-full bg-gold-400/30" style={{ animationDelay: "4.1s" }} />
+      </div>
+
       <div aria-hidden className="pointer-events-none absolute -right-32 top-1/4 -z-10 hidden h-[480px] w-[480px] rounded-full bg-gold-50 blur-3xl lg:block" />
       <div aria-hidden className="diag-stripe pointer-events-none absolute inset-x-0 top-0 -z-10 h-14 opacity-50 sm:h-20 sm:opacity-60" />
 
@@ -45,7 +75,7 @@ export function Hero() {
 
           <Reveal delay={300}>
             <div className="mt-7 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:items-center">
-              <a href="/contact" className="btn-primary w-full sm:w-auto">
+              <a href="/contact" className="btn-primary glow-pulse w-full sm:w-auto">
                 Schedule a Showroom Visit
               </a>
               <a href="#featured" className="btn-ghost self-start sm:self-center">
@@ -61,22 +91,26 @@ export function Hero() {
             <dl className="mt-8 grid grid-cols-3 gap-4 border-t border-charcoal-100/60 pt-6 sm:mt-10 sm:gap-6 sm:pt-7">
               <div>
                 <dt className="font-sans text-[9px] uppercase tracking-eyebrow text-charcoal-300 sm:text-[10px]">Years</dt>
-                <dd className="mt-1 font-serif text-[24px] text-charcoal-500 sm:text-[28px]">20+</dd>
+                <dd className="mt-1 font-serif text-[26px] text-charcoal-500 sm:text-[30px]">
+                  <Counter value={20} suffix="+" />
+                </dd>
               </div>
               <div>
                 <dt className="font-sans text-[9px] uppercase tracking-eyebrow text-charcoal-300 sm:text-[10px]">Generations</dt>
-                <dd className="mt-1 font-serif text-[24px] text-charcoal-500 sm:text-[28px]">III</dd>
+                <dd className="mt-1 font-serif text-[26px] text-charcoal-500 sm:text-[30px]">III</dd>
               </div>
               <div>
                 <dt className="font-sans text-[9px] uppercase tracking-eyebrow text-charcoal-300 sm:text-[10px]">Referrals</dt>
-                <dd className="mt-1 font-serif text-[24px] text-charcoal-500 sm:text-[28px]">85%</dd>
+                <dd className="mt-1 font-serif text-[26px] text-charcoal-500 sm:text-[30px]">
+                  <Counter value={85} suffix="%" />
+                </dd>
               </div>
             </dl>
           </Reveal>
         </div>
 
         <Reveal as="div" delay={200} className="relative lg:col-span-7">
-          <div className="img-frame aspect-[4/3] w-full lg:aspect-[5/6]">
+          <div className="img-frame parallax-slow aspect-[4/3] w-full lg:aspect-[5/6]" ref={imageRef}>
             <Image
               src="/images/projects/kitchens/kitchen-cooke-01.jpg"
               alt="Custom kitchen renovation by Creative Remodeling and Design in Cherry Hill, NJ"
@@ -86,13 +120,14 @@ export function Hero() {
               sizes="(min-width: 1024px) 56vw, 100vw"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-charcoal-500/40 via-transparent to-transparent" aria-hidden />
-            <span className="absolute right-3 top-3 inline-flex items-center gap-2 bg-charcoal-500/85 px-2.5 py-1 font-sans text-[9px] uppercase tracking-eyebrow text-ivory sm:right-5 sm:top-5 sm:px-3 sm:py-1.5 sm:text-[10px]">
+            <div className="absolute inset-0 marble-grain" aria-hidden />
+            <span className="absolute right-3 top-3 inline-flex items-center gap-2 bg-charcoal-500/85 px-2.5 py-1 font-sans text-[9px] uppercase tracking-eyebrow text-ivory backdrop-blur-sm sm:right-5 sm:top-5 sm:px-3 sm:py-1.5 sm:text-[10px]">
               <span className="block h-1.5 w-1.5 rounded-full bg-gold-300" />
               Cherry Hill build, 2025
             </span>
           </div>
 
-          <figure className="mx-3 -mt-10 max-w-[20rem] border-l-2 border-gold-400 bg-ivory/95 px-4 py-3.5 shadow-soft backdrop-blur-sm sm:mx-0 sm:px-5 sm:py-4 lg:absolute lg:bottom-6 lg:left-6 lg:mt-0 lg:max-w-[18rem]">
+          <figure className="mx-3 -mt-10 max-w-[20rem] border-l-2 border-gold-400 bg-ivory/95 px-4 py-3.5 shadow-soft-lg backdrop-blur-sm sm:mx-0 sm:px-5 sm:py-4 lg:absolute lg:bottom-6 lg:left-6 lg:mt-0 lg:max-w-[18rem]">
             <blockquote className="font-serif text-[16px] leading-snug text-charcoal-500 sm:text-[18px]">
               &ldquo;Joe showed up regularly to check on projects. He wanted us to be happy and worked to make it so.&rdquo;
             </blockquote>

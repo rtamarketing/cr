@@ -22,7 +22,7 @@ export default function VoorheesPage() {
           </>
         ),
         lede: "Cherry Hill and Voorhees blur into each other on the map and on our schedule. We have been working both sides of Route 73 for as long as the studio has existed. If you have seen one of our trucks recently, there is a good chance it was on Eagle Plaza Way or somewhere off Burnt Mill Road.",
-        image: "/images/projects/kitchens/kitchen-wagner-02.jpg",
+        image: "/images/projects/kitchens/kitchen-silvestri-01.jpg",
         imageAlt: "A renovated kitchen in a Voorhees, NJ home",
       }}
       intro={{

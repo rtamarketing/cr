@@ -24,7 +24,7 @@ const services: Service[] = [
     title: "First-Floor Renovations",
     description:
       "Open the wall, take down the dropped ceiling, and let the rooms breathe. We rethink how the whole floor lives.",
-    image: "/images/projects/kitchens/kitchen-wagner-01.jpg",
+    image: "/images/projects/kitchens/kitchen-cotardo-01.jpg",
     imageAlt: "Open first-floor renovation with bright kitchen connecting to living space",
     href: "/services/first-floor",
   },
@@ -42,7 +42,7 @@ const services: Service[] = [
     title: "Basement Remodeling",
     description:
       "Dry, warm, finished. A floor of usable square footage that does not feel like a basement when you are standing in it.",
-    image: "/images/projects/basements/basement-vogel-01.jpg",
+    image: "/images/projects/basements/basement-silvestri-01.jpg",
     imageAlt: "Finished basement with built-in millwork and warm lighting",
     href: "/services/basement",
   },
@@ -51,7 +51,7 @@ const services: Service[] = [
     title: "Roofing",
     description:
       "Architectural shingle, copper detailing, full tear-off and replacement. Built to outlast the next two owners.",
-    image: "/images/projects/exteriors/exterior-cohen-01.jpg",
+    image: "/images/projects/kitchens/kitchen-cotardo-01.jpg",
     imageAlt: "Architectural roofing detail on a finished home",
     href: "/services/roofing",
   },
@@ -77,21 +77,27 @@ export function ServicesPreview() {
         </div>
 
         <div className="mt-10 grid grid-cols-1 gap-4 sm:mt-12 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3 lg:gap-6">
-          {services.map((service) => (
+          {services.map((service, idx) => (
             <article
               key={service.title}
-              className="group relative flex flex-col overflow-hidden border border-charcoal-100/60 bg-ivory shadow-soft transition-shadow duration-500 hover:shadow-soft-lg"
+              data-reveal
+              data-reveal-delay={Math.min(idx * 100, 400)}
+              className="group relative flex flex-col overflow-hidden border border-charcoal-100/60 bg-ivory shadow-soft tilt-card hover:shadow-soft-lg"
             >
-              <div className="relative aspect-[4/3] w-full overflow-hidden">
+              <div className="image-zoom relative aspect-[4/3] w-full overflow-hidden">
                 <Image
                   src={service.image}
                   alt={service.imageAlt}
                   fill
                   sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-                  className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                  className="object-cover"
                 />
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-charcoal-500/55 via-transparent to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" aria-hidden />
                 <span className="absolute left-4 top-4 font-serif text-[16px] text-ivory drop-shadow-[0_1px_2px_rgba(0,0,0,0.5)] sm:left-5 sm:top-5 sm:text-[18px]">
                   / {service.number}
+                </span>
+                <span className="pointer-events-none absolute bottom-4 left-4 right-4 translate-y-2 font-sans text-[10px] uppercase tracking-eyebrow text-ivory opacity-0 transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100 sm:bottom-5 sm:left-5 sm:right-5">
+                  <span className="block h-px w-8 bg-gold-300" /> {service.title}
                 </span>
               </div>
               <div className="flex flex-1 flex-col gap-3 px-5 pb-5 pt-4 sm:px-6 sm:pb-6">
