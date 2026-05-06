@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import LocationTemplate from "@/components/site/LocationTemplate";
 
 export const metadata: Metadata = {
-  title: "Voorhees, NJ — Design-Build Renovations",
+  title: "Voorhees, NJ. Design-Build Renovations",
   description:
     "Creative Remodeling and Design serves Voorhees, NJ from our Cherry Hill studio. Kitchen, first-floor, addition and basement projects across Voorhees neighborhoods.",
   alternates: { canonical: "/service-area/voorhees" },
@@ -21,9 +21,9 @@ export default function VoorheesPage() {
             <span className="italic text-gold-400">other half of our hometown.</span>
           </>
         ),
-        lede: "Cherry Hill and Voorhees blur into each other on the map and on our schedule. We&rsquo;ve been working both sides of Route 73 for as long as the studio has existed. If you&rsquo;ve seen one of our trucks recently, there&rsquo;s a good chance it was on Eagle Plaza Way or somewhere off Burnt Mill Road.",
-        image: "/images/project-marble-foyer.jpg",
-        imageAlt: "A renovated entry hall in a Voorhees, NJ home",
+        lede: "Cherry Hill and Voorhees blur into each other on the map and on our schedule. We have been working both sides of Route 73 for as long as the studio has existed. If you have seen one of our trucks recently, there is a good chance it was on Eagle Plaza Way or somewhere off Burnt Mill Road.",
+        image: "/images/projects/kitchens/kitchen-wagner-02.jpg",
+        imageAlt: "A renovated kitchen in a Voorhees, NJ home",
       }}
       intro={{
         headline: (
@@ -34,9 +34,9 @@ export default function VoorheesPage() {
           </>
         ),
         paragraphs: [
-          "Voorhees was built later than most of Cherry Hill. The dominant housing stock is 1980s and 1990s — large Colonials and Tudors on bigger lots, often with two-story foyers, formal dining and living rooms that nobody actually uses, and kitchens that were drawn before the open-plan kitchen was a thing.",
-          "Our most common Voorhees project is the conversion of that frozen formal layout into a floor that actually lives. The kitchen comes forward. The dining room becomes a flex space — a homework room, a second office, a music room. The family room opens up so the kids can be heard from the kitchen. The foyer comes off its pedestal.",
-          "Voorhees is a fifteen-minute run from the studio. We&rsquo;re on site daily, and the showroom in Cherry Hill is a quick drive when you want to feel a slab in person.",
+          "Voorhees was built later than most of Cherry Hill. The dominant housing stock is 1980s and 1990s. Large Colonials and Tudors on bigger lots, often with two-story foyers, formal dining and living rooms that nobody actually uses, and kitchens that were drawn before the open-plan kitchen was a thing.",
+          "Our most common Voorhees project is the conversion of that frozen formal layout into a floor that actually lives. The kitchen comes forward. The dining room becomes a flex space. A homework room, a second office, a music room. The family room opens up so the kids can be heard from the kitchen. The foyer comes off its pedestal.",
+          "Voorhees is a fifteen-minute run from the studio. We are on site daily, and the showroom in Cherry Hill is a quick drive when you want to feel a slab in person.",
         ],
       }}
       housingStock={[
@@ -46,10 +46,10 @@ export default function VoorheesPage() {
         },
         {
           title: "Two-story foyer Colonials",
-          body: "We re-think the foyer as part of the first floor — new staircase profile, redrawn sight-lines, sometimes a complete trim rebuild.",
+          body: "We rethink the foyer as part of the first floor. New staircase profile, redrawn sight-lines, sometimes a complete trim rebuild.",
         },
         {
-          title: "Centennial Mill / Sturbridge Lakes",
+          title: "Centennial Mill and Sturbridge Lakes",
           body: "1990s subdivisions with great lots. Common briefs: opening the kitchen, primary-suite additions, finished basements.",
         },
         {
@@ -57,11 +57,11 @@ export default function VoorheesPage() {
           body: "Older mid-century homes on bigger parcels. Roofs in need of full tear-offs, kitchens drawn for a different decade.",
         },
         {
-          title: "Pheasant Run / The Hunt area",
+          title: "Pheasant Run and The Hunt area",
           body: "Larger custom builds where the brief is whole-home renovation or a sympathetic primary-suite addition tied into an existing roof.",
         },
         {
-          title: "Townhomes in Centennial / Brittany",
+          title: "Townhomes in Centennial and Brittany",
           body: "Small-footprint kitchens that punch above their square footage with custom cabinetry, panel-ready appliances and clever storage.",
         },
       ]}
@@ -90,12 +90,16 @@ export default function VoorheesPage() {
       closing={{
         headline: (
           <>
-            We&rsquo;ve drawn enough Voorhees floor plans
+            We have drawn enough Voorhees floor plans
             <br />
             <span className="italic text-gold-200">to know what works.</span>
           </>
         ),
-        body: "When you call us about a Voorhees home, you almost certainly aren&rsquo;t the first kitchen we&rsquo;ve drawn on your street. We bring that pattern recognition into the first conversation — what your neighbors did, what we&rsquo;d have done differently, and which moves consistently make these homes feel new again.",
+        body: "When you call us about a Voorhees home, you almost certainly are not the first kitchen we have drawn on your street. We bring that pattern recognition into the first conversation. What your neighbors did, what we would have done differently, and which moves consistently make these homes feel new again.",
+        quote: {
+          text: "Joe and his team approached our project with professionalism, expertise, and a genuine commitment to excellence. Their attention to detail was impeccable.",
+          attribution: "Bill W., Voorhees, NJ",
+        },
       }}
       otherTowns={[
         { name: "Cherry Hill", href: "/service-area/cherry-hill" },

@@ -36,7 +36,7 @@ export function TrustStrip() {
           <li className="flex flex-col items-center gap-2">
             <Image
               src="/images/badge-bbb-aplus.jpg"
-              alt="BBB Accredited Business — A+ rating"
+              alt="BBB Accredited Business, A+ rating"
               width={120}
               height={84}
               className="h-10 w-auto rounded-sm object-contain opacity-90 sm:h-12"

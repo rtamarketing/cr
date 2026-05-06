@@ -42,14 +42,14 @@ export function LocationTemplate(props: LocationTemplateProps) {
         image={{ src: hero.image, alt: hero.imageAlt }}
       />
 
-      <section className="container-site py-16 sm:py-24 lg:py-28">
-        <div className="grid gap-10 sm:gap-12 lg:grid-cols-12 lg:gap-16">
+      <section className="container-site py-12 sm:py-20 lg:py-24">
+        <div className="grid gap-8 sm:gap-10 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-5">
             <p className="eyebrow flex items-center gap-3">
               <span className="gold-rule" aria-hidden />
               Working in {town}
             </p>
-            <h2 className="mt-5 text-[32px] leading-[1.05] sm:mt-6 sm:text-[44px] lg:text-[52px]">
+            <h2 className="balance mt-4 text-[28px] leading-[1.08] sm:mt-5 sm:text-[40px] lg:text-[48px]">
               {intro.headline}
             </h2>
           </div>
@@ -61,20 +61,20 @@ export function LocationTemplate(props: LocationTemplateProps) {
         </div>
       </section>
 
-      <section className="bg-ivory-200/40 py-16 sm:py-24 lg:py-28">
-        <div className="container-site grid gap-10 sm:gap-12 lg:grid-cols-12 lg:gap-16">
+      <section className="bg-ivory-200/40 py-12 sm:py-20 lg:py-24">
+        <div className="container-site grid gap-8 sm:gap-10 lg:grid-cols-12 lg:gap-12">
           <header className="lg:col-span-5">
             <p className="eyebrow flex items-center gap-3">
               <span className="gold-rule" aria-hidden />
               The Housing Stock
             </p>
-            <h2 className="mt-5 text-[32px] leading-[1.05] sm:mt-6 sm:text-[40px] lg:text-[48px]">
+            <h2 className="balance mt-4 text-[28px] leading-[1.08] sm:mt-5 sm:text-[36px] lg:text-[44px]">
               What {town} homes
               <br />
               <span className="italic text-gold-400">tend to need.</span>
             </h2>
             <p className="mt-6 max-w-xs font-sans text-[14px] leading-[1.7] text-charcoal-300 sm:mt-7 sm:leading-[1.75]">
-              We&rsquo;ve drawn enough {town} kitchens to know the way these floor plans were originally built — and the moves that consistently make them feel new again.
+              We have drawn enough {town} kitchens to know the way these floor plans were originally built, and the moves that consistently make them feel new again.
             </p>
           </header>
 
@@ -97,14 +97,14 @@ export function LocationTemplate(props: LocationTemplateProps) {
         </div>
       </section>
 
-      <section className="container-site py-16 sm:py-24 lg:py-28">
-        <div className="grid gap-10 sm:gap-12 lg:grid-cols-12 lg:gap-16">
+      <section className="container-site py-12 sm:py-20 lg:py-24">
+        <div className="grid gap-8 sm:gap-10 lg:grid-cols-12 lg:gap-12">
           <header className="lg:col-span-4">
             <p className="eyebrow flex items-center gap-3">
               <span className="gold-rule" aria-hidden />
               What We Build Here Most
             </p>
-            <h2 className="mt-5 text-[30px] leading-[1.05] sm:mt-6 sm:text-[40px] lg:text-[44px]">
+            <h2 className="balance mt-4 text-[26px] leading-[1.08] sm:mt-5 sm:text-[34px] lg:text-[40px]">
               Most-asked services
               <br />
               in <span className="italic text-gold-400">{town}.</span>
@@ -138,13 +138,13 @@ export function LocationTemplate(props: LocationTemplateProps) {
       </section>
 
       <section className="bg-charcoal-500 text-ivory">
-        <div className="container-site grid items-center gap-10 py-16 sm:gap-12 sm:py-24 lg:grid-cols-12 lg:gap-16 lg:py-28">
+        <div className="container-site grid items-center gap-8 py-12 sm:gap-10 sm:py-20 lg:grid-cols-12 lg:gap-12 lg:py-24">
           <div className="lg:col-span-7">
             <p className="eyebrow flex items-center gap-3 text-ivory/70">
               <span className="block h-px w-10 bg-gold-300 sm:w-12" aria-hidden />
               {town}, NJ
             </p>
-            <h2 className="mt-5 font-serif text-[32px] leading-[1.05] text-ivory sm:mt-6 sm:text-[44px] lg:text-[52px]">
+            <h2 className="balance mt-4 font-serif text-[28px] leading-[1.08] text-ivory sm:mt-5 sm:text-[40px] lg:text-[48px]">
               {closing.headline}
             </h2>
             <p
@@ -165,13 +165,14 @@ export function LocationTemplate(props: LocationTemplateProps) {
           </div>
 
           <div className="lg:col-span-5">
-            <Image
-              src="/images/project-modern-island.jpg"
-              alt={`A recent Creative Remodeling project near ${town}, NJ`}
-              width={800}
-              height={1000}
-              className="aspect-[4/5] w-full object-cover"
-            />
+            <div className="img-frame aspect-[4/5] w-full border-0 shadow-soft-lg">
+              <Image
+                src={hero.image}
+                alt={`A recent Creative Remodeling project near ${town}, NJ`}
+                fill
+                className="object-cover"
+              />
+            </div>
             <p className="mt-3 font-sans text-[11px] uppercase tracking-eyebrow text-ivory/55 sm:text-[12px]">
               Recent build · within {town} service radius
             </p>

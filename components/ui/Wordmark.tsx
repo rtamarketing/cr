@@ -10,11 +10,11 @@ export function Wordmark({ variant = "default", className = "" }: WordmarkProps)
     <a
       href="/"
       className={`group inline-block ${className}`}
-      aria-label="Creative Remodeling and Design — Home"
+      aria-label="Creative Remodeling and Design, Home"
     >
       <Image
         src="/images/brand-logo-horizontal.png"
-        alt="Creative Remodeling & Design — Design Build Company"
+        alt="Creative Remodeling and Design, Design Build Company"
         width={928}
         height={430}
         priority

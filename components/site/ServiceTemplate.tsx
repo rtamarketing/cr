@@ -56,14 +56,14 @@ export function ServiceTemplate(props: ServiceTemplateProps) {
         image={{ src: hero.image, alt: hero.imageAlt }}
       />
 
-      <section className="container-site py-16 sm:py-24 lg:py-28">
-        <div className="grid gap-10 sm:gap-12 lg:grid-cols-12 lg:gap-16">
+      <section className="container-site py-12 sm:py-20 lg:py-24">
+        <div className="grid gap-8 sm:gap-10 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-5">
             <p className="eyebrow flex items-center gap-3">
               <span className="gold-rule" aria-hidden />
               {intro.eyebrow}
             </p>
-            <h2 className="mt-5 text-[32px] leading-[1.05] sm:mt-6 sm:text-[44px] lg:text-[52px]">
+            <h2 className="balance mt-4 text-[28px] leading-[1.08] sm:mt-5 sm:text-[40px] lg:text-[48px]">
               {intro.headline}
             </h2>
           </div>
@@ -75,7 +75,7 @@ export function ServiceTemplate(props: ServiceTemplateProps) {
         </div>
       </section>
 
-      <section className="bg-ivory-200/40 py-16 sm:py-24 lg:py-28">
+      <section className="bg-ivory-200/40 py-12 sm:py-20 lg:py-24">
         <div className="container-site">
           <div className="grid gap-10 sm:gap-10 lg:grid-cols-12 lg:gap-16">
             <header className="lg:col-span-5">
@@ -83,7 +83,7 @@ export function ServiceTemplate(props: ServiceTemplateProps) {
                 <span className="gold-rule" aria-hidden />
                 {scope.eyebrow}
               </p>
-              <h2 className="mt-5 text-[32px] leading-[1.05] sm:mt-6 sm:text-[40px] lg:text-[48px]">
+              <h2 className="balance mt-4 text-[28px] leading-[1.08] sm:mt-5 sm:text-[36px] lg:text-[44px]">
                 {scope.headline}
               </h2>
             </header>
@@ -109,13 +109,13 @@ export function ServiceTemplate(props: ServiceTemplateProps) {
       </section>
 
       <section className="bg-charcoal-500 text-ivory">
-        <div className="container-site grid items-center gap-10 py-16 sm:gap-12 sm:py-24 lg:grid-cols-12 lg:gap-16 lg:py-28">
+        <div className="container-site grid items-center gap-8 py-12 sm:gap-10 sm:py-20 lg:grid-cols-12 lg:gap-12 lg:py-24">
           <div className="lg:col-span-5">
             <p className="eyebrow flex items-center gap-3 text-ivory/70">
               <span className="block h-px w-10 bg-gold-300 sm:w-12" aria-hidden />
               {story.eyebrow}
             </p>
-            <h2 className="mt-5 font-serif text-[32px] leading-[1.05] text-ivory sm:mt-6 sm:text-[40px] lg:text-[48px]">
+            <h2 className="balance mt-4 font-serif text-[28px] leading-[1.08] text-ivory sm:mt-5 sm:text-[36px] lg:text-[44px]">
               {story.headline}
             </h2>
             <p
@@ -136,7 +136,7 @@ export function ServiceTemplate(props: ServiceTemplateProps) {
           </div>
 
           <div className="relative lg:col-span-7">
-            <div className="relative aspect-[5/4] w-full overflow-hidden">
+            <div className="img-frame relative aspect-[5/4] w-full border-0">
               <Image
                 src={story.image}
                 alt={story.imageAlt}
@@ -150,8 +150,8 @@ export function ServiceTemplate(props: ServiceTemplateProps) {
       </section>
 
       {faqs && faqs.length > 0 && (
-        <section className="container-site py-16 sm:py-24 lg:py-28">
-          <div className="grid gap-10 sm:gap-12 lg:grid-cols-12 lg:gap-16">
+        <section className="container-site py-12 sm:py-20 lg:py-24">
+          <div className="grid gap-8 sm:gap-10 lg:grid-cols-12 lg:gap-12">
             <header className="lg:col-span-4">
               <p className="eyebrow flex items-center gap-3">
                 <span className="gold-rule" aria-hidden />

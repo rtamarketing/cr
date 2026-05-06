@@ -4,9 +4,9 @@ import PageHeader from "@/components/site/PageHeader";
 import CTABand from "@/components/site/CTABand";
 
 export const metadata: Metadata = {
-  title: "Services — Kitchens, Additions, First Floors & Roofing",
+  title: "Services. Kitchens, Additions, First Floors and Roofing",
   description:
-    "Creative Remodeling and Design is a Cherry Hill, NJ design-build firm. We focus on the work families spend their lives in: kitchens, first-floor renovations, additions, basements and roofing.",
+    "Creative Remodeling and Design is a Cherry Hill, NJ design-build firm. We focus on the work families spend their lives in. Kitchens, first-floor renovations, additions, basements and roofing.",
   alternates: { canonical: "/services" },
 };
 
@@ -16,15 +16,15 @@ const services = [
     title: "Kitchen Renovations",
     blurb:
       "From a tired galley to the room your family lives in. Custom cabinetry, hand-picked stone, lighting that flatters everything you cook.",
-    image: "/images/project-modern-island.jpg",
+    image: "/images/projects/kitchens/kitchen-cooke-01.jpg",
     href: "/services/kitchen-renovations",
   },
   {
     n: "02",
     title: "First-Floor Renovations",
     blurb:
-      "Open the wall, take down the dropped ceiling, let the rooms breathe. We re-plan how the whole floor lives.",
-    image: "/images/project-marble-foyer.jpg",
+      "Open the wall, take down the dropped ceiling, let the rooms breathe. We rethink how the whole floor lives.",
+    image: "/images/projects/kitchens/kitchen-wagner-01.jpg",
     href: "/services/first-floor",
   },
   {
@@ -32,15 +32,15 @@ const services = [
     title: "Home Additions",
     blurb:
       "Sunrooms, playrooms, home offices, dining rooms, garages. A new wing built so it looks like it always belonged.",
-    image: "/images/hero-kitchen-warm.jpg",
+    image: "/images/projects/additions/addition-tu-01.jpg",
     href: "/services/home-additions",
   },
   {
     n: "04",
     title: "Basement Remodeling",
     blurb:
-      "Dry, warm, finished. A floor of usable square footage that doesn&rsquo;t feel like a basement when you&rsquo;re standing in it.",
-    image: "/images/project-bathroom.jpg",
+      "Dry, warm, finished. A floor of usable square footage that does not feel like a basement when you are standing in it.",
+    image: "/images/projects/basements/basement-vogel-01.jpg",
     href: "/services/basement",
   },
   {
@@ -48,7 +48,7 @@ const services = [
     title: "Roofing",
     blurb:
       "Architectural shingle, copper detailing, full tear-off and replacement. Built to outlast the next two owners.",
-    image: "/images/project-marble-foyer.jpg",
+    image: "/images/projects/exteriors/exterior-cohen-01.jpg",
     href: "/services/roofing",
   },
 ];
@@ -64,21 +64,20 @@ export default function ServicesPage() {
         ]}
         title={
           <>
-            Five things we build,
-            <br />
+            Five things we build,{" "}
             <span className="italic text-gold-400">all the way through.</span>
           </>
         }
-        lede="We focus on the rooms families actually spend their lives in. Every project starts at our Cherry Hill showroom — drawn at our table, modeled in 3D, built by the same crew that signed for the materials. No handoffs."
+        lede="We focus on the rooms families actually spend their lives in. Every project starts at our Cherry Hill showroom. Drawn at our table, modeled in 3D, built by the same crew that signed for the materials. No handoffs."
       />
 
-      <section className="container-site py-14 sm:py-20 lg:py-28">
+      <section className="container-site py-12 sm:py-20 lg:py-24">
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3 lg:gap-6">
           {services.map((s) => (
             <a
               key={s.n}
               href={s.href}
-              className="group relative flex flex-col overflow-hidden border border-charcoal-100/60 bg-ivory transition-colors hover:bg-ivory-200/40"
+              className="group relative flex flex-col overflow-hidden border border-charcoal-100/60 bg-ivory shadow-soft transition-shadow duration-500 hover:shadow-soft-lg"
             >
               <div className="relative aspect-[4/3] w-full overflow-hidden">
                 <Image
@@ -92,12 +91,11 @@ export default function ServicesPage() {
                   / {s.n}
                 </span>
               </div>
-              <div className="flex flex-1 flex-col gap-3 px-6 py-6 sm:px-7 sm:py-7">
-                <h2 className="font-serif text-[24px] leading-tight text-charcoal-500 sm:text-[26px]">{s.title}</h2>
-                <p
-                  className="font-sans text-[14px] leading-[1.6] text-charcoal-300 sm:leading-[1.65]"
-                  dangerouslySetInnerHTML={{ __html: s.blurb }}
-                />
+              <div className="flex flex-1 flex-col gap-3 px-6 py-5 sm:px-7 sm:py-6">
+                <h2 className="font-serif text-[22px] leading-tight text-charcoal-500 sm:text-[24px]">{s.title}</h2>
+                <p className="font-sans text-[14px] leading-[1.6] text-charcoal-300 sm:leading-[1.65]">
+                  {s.blurb}
+                </p>
                 <span className="mt-auto inline-flex items-center gap-2 pt-3 font-sans text-[12px] uppercase tracking-eyebrow text-charcoal-500 transition-colors group-hover:text-gold-400">
                   <span className="border-b border-gold-400 pb-1">Explore service</span>
                   <svg width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden>
@@ -111,19 +109,19 @@ export default function ServicesPage() {
           <a
             href="/contact"
             aria-label="Schedule a showroom visit"
-            className="group relative flex flex-col justify-between border border-charcoal-100/60 bg-ivory-200/50 px-6 py-7 transition-colors hover:bg-ivory-200/80 sm:px-7 sm:py-8"
+            className="group relative flex flex-col justify-between border border-charcoal-100/60 bg-ivory-200/50 px-6 py-6 transition-colors hover:bg-ivory-200/80 sm:px-7 sm:py-7"
           >
             <p className="eyebrow flex items-center gap-3">
               <span className="gold-rule" aria-hidden />
               Start the Conversation
             </p>
-            <div className="mt-10 sm:mt-14">
-              <h2 className="font-serif text-[24px] leading-tight text-charcoal-500 sm:text-[28px]">
-                Don&rsquo;t see your project?
+            <div className="mt-8 sm:mt-10">
+              <h2 className="font-serif text-[22px] leading-tight text-charcoal-500 sm:text-[24px]">
+                Do not see your project?
                 <br />
-                <span className="italic text-gold-400">Let&rsquo;s talk anyway.</span>
+                <span className="italic text-gold-400">Let us talk anyway.</span>
               </h2>
-              <span className="mt-6 inline-flex items-center gap-2 font-sans text-[12px] uppercase tracking-eyebrow text-charcoal-500 transition-colors group-hover:text-gold-400 sm:mt-7">
+              <span className="mt-5 inline-flex items-center gap-2 font-sans text-[12px] uppercase tracking-eyebrow text-charcoal-500 transition-colors group-hover:text-gold-400 sm:mt-6">
                 <span className="border-b border-gold-400 pb-1">Schedule a showroom visit</span>
                 <svg width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden>
                   <path d="M1 5h12m0 0L9 1m4 4l-4 4" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
@@ -134,22 +132,25 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      <section className="bg-ivory-200/40 py-16 sm:py-24 lg:py-32">
-        <div className="container-site grid gap-10 sm:gap-12 lg:grid-cols-12 lg:gap-16">
+      <section className="bg-ivory-200/40 py-12 sm:py-20 lg:py-24">
+        <div className="container-site grid gap-8 sm:gap-10 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-5">
             <p className="eyebrow flex items-center gap-3">
               <span className="gold-rule" aria-hidden />
-              How a Project Starts
+              One Team. Every Phase.
             </p>
-            <h2 className="mt-5 text-[32px] leading-[1.05] sm:mt-6 sm:text-[40px] lg:text-[48px]">
+            <h2 className="balance mt-4 text-[28px] leading-[1.08] sm:mt-5 sm:text-[36px] lg:text-[44px]">
               Every project begins
               <br />
               at the <span className="italic text-gold-400">showroom table.</span>
             </h2>
-            <p className="mt-6 max-w-md font-sans text-[15px] leading-[1.7] text-charcoal-300 sm:mt-7 sm:leading-[1.75]">
-              Whatever room you&rsquo;re renovating, the first hour is the same. Sit down with Joe, walk through the space on the 3D modeling table, sort out scope from wish-list, and leave with a real number you can plan around.
+            <p className="mt-5 max-w-md font-sans text-[15px] leading-[1.7] text-charcoal-300 sm:mt-6 sm:leading-[1.75]">
+              Whatever room you are renovating, the first hour is the same. Sit down with Joe, walk through the space on the 3D modeling table, sort out scope from wish-list, and leave with a real number you can plan around.
             </p>
-            <a href="/process" className="mt-7 inline-flex items-center gap-2 border-b border-gold-400 pb-1 font-sans text-[12px] uppercase tracking-eyebrow text-charcoal-500 hover:text-gold-400 sm:mt-8">
+            <p className="mt-4 max-w-md font-sans text-[15px] leading-[1.7] text-charcoal-300 sm:leading-[1.75]">
+              At Creative Remodeling, every phase of your project lives under one roof. Our designers, project managers, and trade teams work from the same plan, in the same software, toward the same finish. You meet with one team. You approve one vision. You hold one company responsible.
+            </p>
+            <a href="/process" className="mt-6 inline-flex items-center gap-2 border-b border-gold-400 pb-1 font-sans text-[12px] uppercase tracking-eyebrow text-charcoal-500 hover:text-gold-400 sm:mt-7">
               See the full process
               <svg width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden>
                 <path d="M1 5h12m0 0L9 1m4 4l-4 4" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
@@ -157,7 +158,7 @@ export default function ServicesPage() {
             </a>
           </div>
 
-          <ol className="grid gap-7 sm:gap-8 lg:col-span-7 sm:grid-cols-2">
+          <ol className="grid gap-6 sm:gap-7 lg:col-span-7 sm:grid-cols-2">
             {[
               { n: "I", t: "Discovery", d: "60-min showroom conversation" },
               { n: "II", t: "Design", d: "Drawings, 3D walkthrough, materials" },
@@ -180,7 +181,7 @@ export default function ServicesPage() {
           <>
             Tell us which room
             <br />
-            you&rsquo;re thinking about.
+            you are thinking about.
           </>
         }
       />

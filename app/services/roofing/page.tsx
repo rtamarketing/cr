@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import ServiceTemplate from "@/components/site/ServiceTemplate";
 
 export const metadata: Metadata = {
-  title: "Roofing — Cherry Hill, NJ Design-Build",
+  title: "Custom Roofing in Cherry Hill, NJ",
   description:
-    "Architectural shingle, copper detailing, full tear-off and replacement. Roofing built by Creative Remodeling and Design to outlast the next two owners.",
+    "Design-build roofing in Cherry Hill, Voorhees, and Moorestown. A quiet architectural envelope built to protect your home and complement its character for decades.",
   alternates: { canonical: "/services/roofing" },
 };
 
@@ -17,90 +17,95 @@ export default function RoofingPage() {
         eyebrow: "Service · Roofing",
         title: (
           <>
-            Built to outlast
+            A roof deserves the same
             <br />
-            <span className="italic text-gold-400">the next two owners.</span>
+            <span className="italic text-gold-400">design discipline as the home.</span>
           </>
         ),
-        lede: "We treat the roof the way we treat the kitchen — it&rsquo;s a piece of architecture, not a commodity install. Full tear-off, proper underlayment, ice and water shield where the code asks for it (and a foot or two further), flashings detailed by hand.",
-        image: "/images/project-marble-foyer.jpg",
-        imageAlt: "Architectural detailing on a custom-built home",
+        lede: "A well-built roof is one of the most consequential and least celebrated parts of a home. It disappears visually when it is done right, performs silently for decades, and quietly protects every investment living underneath it.",
+        image: "/images/projects/exteriors/exterior-cohen-01.jpg",
+        imageAlt: "Refined roofline with crisp ridge and architectural shingle work",
       }}
       intro={{
-        eyebrow: "Why Most Roofs Fail Early",
+        eyebrow: "Roofing Is Architecture",
         headline: (
           <>
-            It&rsquo;s usually <span className="italic text-charcoal-300">not the shingle.</span>
+            Roofing is architecture,
             <br />
-            <span className="italic text-gold-400">It&rsquo;s the detail underneath.</span>
+            <span className="italic text-gold-400">not a commodity.</span>
           </>
         ),
         paragraphs: [
-          "Almost every roof we replace was put on with the right shingle and the wrong details. Skimped underlayment. Step-flashing reused from the old roof. Pipe boots that age twice as fast as the field. Valleys cut tight. Drip edge missing on the gable ends.",
-          "We do full tear-offs to the deck. We replace any rotten sheathing, drum-tight. We run synthetic underlayment over the whole roof, ice-and-water shield in the eaves, the valleys and around every penetration. We bend and step-flash every wall and chimney by hand. And we use architectural-grade shingles — or, where the home asks for it, copper, slate or metal.",
-          "On historic homes around Moorestown and the old part of Cherry Hill, we match the original profile. On newer homes, we open the conversation up: there&rsquo;s a class of architectural shingle now that gives a slate look at a fraction of the cost.",
+          "Most roofing conversations begin and end with the same question. How much will it cost, and how quickly can it be done? That framing is exactly why so many roofs look and behave like afterthoughts.",
+          "We design and build roofs with the same discipline we bring to a kitchen, a first floor, or an addition. Pitch, proportion, material selection, ridge and valley geometry, ventilation, underlayment, flashing, and fastener detail are considered together.",
+          "The goal is quiet. A roof that protects without failing, performs without noise, and complements without calling attention to itself.",
         ],
       }}
       scope={{
-        eyebrow: "What's Included",
+        eyebrow: "What We Consider",
         headline: (
           <>
-            A roof done<br />
-            <span className="italic text-gold-400">to the deck.</span>
+            What a Creative Remodeling
+            <br />
+            <span className="italic text-gold-400">roof considers.</span>
           </>
         ),
         items: [
           {
-            title: "Full tear-off + sheathing",
-            body: "Down to the deck. Any rotten or soft sheathing replaced. We don&rsquo;t shingle over.",
+            title: "Architectural integration",
+            body: "A roof is part of the face of the house. Pitch, overhang, ridge detail, and shingle profile are treated as design decisions rather than defaults. The finished roof should feel native to the home.",
           },
           {
-            title: "Underlayment + ice & water",
-            body: "Synthetic underlayment over the entire field, ice-and-water shield in the eaves, valleys and around every penetration.",
+            title: "Structural confidence",
+            body: "Decking condition, structural framing, fastener pull-out, and deflection are evaluated early. Where deficiencies exist, they are addressed and resolved before the new system goes on.",
           },
           {
-            title: "Flashings + chimneys",
-            body: "Step-flashing replaced (not reused). Counter-flashing cut into mortar joints where chimneys meet. Pipe boots replaced.",
+            title: "Weather barrier strategy",
+            body: "Underlayment, ice and water shield at vulnerable zones, drip edge detailing, and valley lining specified and installed with the attention that quietly determines how a roof performs in its twentieth year.",
           },
           {
-            title: "Architectural shingle",
-            body: "GAF, CertainTeed, Owens Corning architectural-grade shingles with a manufacturer warranty. Color matched to the home.",
+            title: "Flashing as craftsmanship",
+            body: "Chimneys, walls, skylights, vents, and dormers are where most roofs fail. We treat flashing as a craft rather than a checkbox, with step and counter detailing executed honestly.",
           },
           {
-            title: "Copper / metal where asked",
-            body: "Standing-seam metal, copper bay roofs, copper gutters and downspouts on historic homes — built by hand.",
+            title: "Ventilation and longevity",
+            body: "A properly ventilated attic protects the roof system, the framing below it, and the climate inside the home. Intake and exhaust balanced intentionally.",
           },
           {
-            title: "Ventilation + intake",
-            body: "Ridge venting and proper intake at the soffits so the attic actually breathes — extends the life of the roof and keeps the upstairs cool.",
+            title: "Architectural shingle, copper or metal",
+            body: "Architectural-grade shingles with a manufacturer warranty, or standing-seam metal and copper where the home asks for it. Color matched to the home.",
           },
         ],
       }}
       story={{
-        eyebrow: "How We Sequence It",
+        eyebrow: "Roofs We Love to Build",
         headline: (
           <>
-            One day on,
+            Full replacements
             <br />
-            <span className="italic text-gold-200">most roofs sealed by sundown.</span>
+            <span className="italic text-gold-200">to problem-solving roofs.</span>
           </>
         ),
-        body: "Most single-family roofs in our service area get torn off in the morning, dried-in by midday with synthetic underlayment, and finished within two to three working days. We tarp around the house overnight, ground-protect the landscaping, and clean up with a magnetic nail sweeper at the end of every day. Roofing rarely interrupts how you live in the house.",
-        image: "/images/hero-kitchen-warm.jpg",
-        imageAlt: "Detail of finished home craftsmanship",
+        body: "Our roofing work serves a wide range of homes. Complete roof system replacements where the existing roof has reached the end of its service life. Roof work coordinated with a larger first-floor renovation, home addition, or full-home remodel. Architectural upgrades that take the opportunity to improve the home&rsquo;s presence. And problem-solving roofs inherited with previous errors, chronic leaks, or improvised flashing.",
+        image: "/images/projects/exteriors/exterior-cohen-03.jpg",
+        imageAlt: "Detail of finished home roof and exterior craftsmanship",
+        quote: {
+          text: "His thought process is impeccable and he has never led us down the wrong path. His craftsmanship lives up to the standard of perfection.",
+          attribution: "Michael H., Burlington, NJ",
+        },
       }}
       faqs={[
         {
           q: "Do you offer warranties?",
-          a: "Yes. Manufacturer warranties on the shingle (typically lifetime limited) and a Creative Remodeling workmanship warranty on the install. We&rsquo;re still answering the phone for roofs we put on a decade ago.",
+          a: "Yes. Manufacturer warranties on the shingle (typically lifetime limited) and a Creative Remodeling workmanship warranty on the install. We are still answering the phone for roofs we put on a decade ago.",
         },
         {
           q: "Will I need to replace gutters too?",
-          a: "Sometimes. If the gutters are sagging, undersized for the roof area, or pulling away from the fascia, we&rsquo;ll quote them with the roof. Often it&rsquo;s the right time to upgrade to oversized 6-inch or to copper.",
+          a: "Sometimes. If the gutters are sagging, undersized for the roof area, or pulling away from the fascia, we will quote them with the roof. Often it is the right time to upgrade to oversized 6-inch or to copper.",
         },
         {
           q: "Can you handle insurance claims after a storm?",
-          a: "We can document the damage and work with your adjuster, but we don&rsquo;t do storm-chaser work. If the roof needs replacement, we replace it on its merits.",
+          a: "We can document the damage and work with your adjuster, but we do not do storm-chaser work. If the roof needs replacement, we replace it on its merits.",
         },
       ]}
       cta={{

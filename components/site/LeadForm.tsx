@@ -41,7 +41,7 @@ export function LeadForm({ bare = false }: LeadFormProps = {}) {
       event.currentTarget.reset();
     } catch (err) {
       setStatus("error");
-      setError("Something went wrong. Please call us at 856-234-7789 and we&rsquo;ll pick up.");
+      setError("Something went wrong. Please call us at 856-234-7789 and we will pick up.");
     }
   }
 
@@ -49,20 +49,20 @@ export function LeadForm({ bare = false }: LeadFormProps = {}) {
     <section
       id="contact"
       aria-labelledby="contact-heading"
-      className={bare ? "" : "container-site py-16 sm:py-24 lg:py-32"}
+      className={bare ? "" : "container-site py-12 sm:py-20 lg:py-24"}
     >
-      <div className={bare ? "" : "grid gap-10 sm:gap-12 lg:grid-cols-12 lg:gap-16"}>
+      <div className={bare ? "" : "grid gap-8 sm:gap-10 lg:grid-cols-12 lg:gap-12"}>
         {!bare && (
           <div className="lg:col-span-5">
             <p className="eyebrow flex items-center gap-3">
               <span className="gold-rule" aria-hidden />
               Tell Us About Your Project
             </p>
-            <h2 id="contact-heading" className="mt-5 text-[32px] leading-[1.05] sm:mt-6 sm:text-[44px] lg:text-[52px]">
+            <h2 id="contact-heading" className="balance mt-4 text-[28px] leading-[1.08] sm:mt-5 sm:text-[40px] lg:text-[48px]">
               Let&rsquo;s talk about <span className="italic text-gold-400">your home.</span>
             </h2>
-            <p className="mt-6 max-w-md font-sans text-[15px] leading-[1.7] text-charcoal-300 sm:mt-7 sm:leading-[1.75]">
-              Send us a few details and we&rsquo;ll get back to you within one business day. We don&rsquo;t share your information with anyone — full stop.
+            <p className="mt-5 max-w-md font-sans text-[15px] leading-[1.7] text-charcoal-300 sm:mt-6 sm:leading-[1.75]">
+              Send us a few details and we will get back to you within one business day. We do not share your information with anyone. Full stop.
             </p>
 
             <dl className="mt-8 space-y-5 border-t border-charcoal-100/60 pt-7 font-sans text-[14px] text-charcoal-300 sm:mt-10 sm:pt-8">
@@ -84,7 +84,7 @@ export function LeadForm({ bare = false }: LeadFormProps = {}) {
               </div>
               <div className="flex items-baseline gap-4">
                 <dt className="w-20 shrink-0 text-[10px] uppercase tracking-eyebrow text-charcoal-200">Visit</dt>
-                <dd>Cherry Hill showroom — by appointment</dd>
+                <dd>Cherry Hill showroom, by appointment</dd>
               </div>
             </dl>
           </div>
@@ -107,7 +107,7 @@ export function LeadForm({ bare = false }: LeadFormProps = {}) {
               name="timing"
               options={[
                 "Within 3 months",
-                "3 – 6 months out",
+                "3 to 6 months out",
                 "Later this year",
                 "Just gathering ideas",
               ]}
@@ -118,7 +118,7 @@ export function LeadForm({ bare = false }: LeadFormProps = {}) {
 
           <div className="mt-8 flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:justify-between">
             <p className="font-sans text-[12px] italic text-charcoal-300">
-              We&rsquo;ll never share your info. Project timelines and results may vary.
+              We will never share your info. Project timelines and results may vary.
             </p>
             <button
               type="submit"
@@ -134,7 +134,7 @@ export function LeadForm({ bare = false }: LeadFormProps = {}) {
               role="status"
               className="mt-6 border-l-2 border-gold-400 bg-ivory px-5 py-4 font-serif text-[18px] text-charcoal-500"
             >
-              Thank you. We&rsquo;ve got it — Yafit or Christopher will be in touch within one business day.
+              Thank you. We have got it. Yafit or Christopher will be in touch within one business day.
             </p>
           )}
 

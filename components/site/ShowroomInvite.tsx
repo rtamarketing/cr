@@ -9,7 +9,7 @@ export function ShowroomInvite() {
     >
       <div className="absolute inset-0 -z-10">
         <Image
-          src="/images/project-marble-foyer.jpg"
+          src="/images/showroom/showroom-bar-01.jpg"
           alt=""
           fill
           sizes="100vw"
@@ -19,22 +19,22 @@ export function ShowroomInvite() {
         <div className="absolute inset-0 bg-gradient-to-r from-charcoal-500/95 via-charcoal-500/80 to-transparent" aria-hidden />
       </div>
 
-      <div className="container-site grid items-center gap-10 py-16 text-ivory sm:gap-12 sm:py-24 lg:grid-cols-12 lg:gap-16 lg:py-32">
+      <div className="container-site grid items-center gap-8 py-12 text-ivory sm:gap-10 sm:py-20 lg:grid-cols-12 lg:gap-12 lg:py-24">
         <div className="lg:col-span-7">
           <p className="eyebrow flex items-center gap-3 text-ivory/70">
             <span className="block h-px w-10 bg-gold-300 sm:w-12" aria-hidden />
             The Showroom · By Appointment
           </p>
-          <h2 id="showroom-heading" className="mt-5 font-serif text-[32px] leading-[1.05] sm:mt-6 sm:text-[44px] lg:text-[56px]">
+          <h2 id="showroom-heading" className="balance mt-4 font-serif text-[28px] leading-[1.08] sm:mt-5 sm:text-[40px] lg:text-[48px]">
             Step into the design
             <br />
             <span className="italic text-gold-200">before a hammer is swung.</span>
           </h2>
-          <p className="mt-6 max-w-2xl font-sans text-[15px] leading-[1.7] text-ivory/80 sm:mt-7 sm:text-[16px] sm:leading-[1.75]">
-            Our consultations happen at our Cherry Hill showroom — where you can walk through your kitchen on the 3D modeling table, hold the cabinet door, and see the stone in your light. Most clients leave with answers to questions they didn&rsquo;t know they had.
+          <p className="mt-5 max-w-2xl font-sans text-[15px] leading-[1.7] text-ivory/80 sm:mt-6 sm:text-[16px] sm:leading-[1.75]">
+            Our consultations happen at our Cherry Hill showroom, where you can walk through your kitchen on the 3D modeling table, hold the cabinet door, and see the stone in your light. Most clients leave with answers to questions they did not know they had.
           </p>
 
-          <ul className="mt-8 grid grid-cols-1 gap-x-10 gap-y-3 font-sans text-[14px] text-ivory/85 sm:mt-10 sm:grid-cols-2 sm:gap-x-12">
+          <ul className="mt-7 grid grid-cols-1 gap-x-10 gap-y-3 font-sans text-[14px] text-ivory/85 sm:mt-8 sm:grid-cols-2 sm:gap-x-12">
             <li className="flex items-start gap-3">
               <span aria-hidden className="mt-2 h-px w-3 shrink-0 bg-gold-300" />
               Walk through your project in 3D
@@ -53,12 +53,12 @@ export function ShowroomInvite() {
             </li>
           </ul>
 
-          <div className="mt-8 flex flex-col gap-3 sm:mt-10 sm:flex-row sm:items-center">
+          <div className="mt-7 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:items-center">
             <a href="/contact" className="btn-primary w-full border-ivory bg-ivory text-charcoal-500 hover:bg-gold-50 sm:w-auto">
               Schedule a Showroom Visit
             </a>
             <a href="tel:+18562347789" className="btn-ghost self-start text-ivory decoration-gold-300 sm:self-center">
-              Or call · 856-234-7789
+              Or call. 856-234-7789
             </a>
           </div>
         </div>
@@ -95,7 +95,7 @@ export function ShowroomInvite() {
             </ul>
 
             <p className="mt-6 font-sans text-[12px] italic leading-[1.6] text-ivory/60">
-              Prefer to be visited at home? We do that too — a small consultation fee, fully credited back when we&rsquo;re hired.
+              Prefer to be visited at home? We do that too. A small consultation fee, fully credited back when we are hired.
             </p>
           </div>
         </div>

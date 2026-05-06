@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Creative Remodeling and Design — Three generations of craftsmen, in Cherry Hill, NJ";
+export const alt = "Creative Remodeling and Design. Three generations of craftsmen, in Cherry Hill, NJ";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 export const runtime = "edge";
@@ -65,7 +65,7 @@ export default async function OG() {
               color: "#A67B2A",
             }}
           >
-            One team — from concept to completion.
+            One team, from concept to completion.
           </div>
         </div>
 

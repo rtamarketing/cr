@@ -15,7 +15,7 @@ const reviews: Review[] = [
   },
   {
     quote:
-      "Creative Remodeling completely remodeled my kitchen and living room, and also renovated my den and bedrooms. Their work quality is exceptional. They finished the project on schedule and within the budget we agreed upon — a rarity in the industry. The whole process was smooth and transparent.",
+      "Creative Remodeling completely remodeled my kitchen and living room, and also renovated my den and bedrooms. Their work quality is exceptional. They finished the project on schedule and within the budget we agreed upon, a rarity in the industry. The whole process was smooth and transparent.",
     name: "Michael Tobia",
     location: "Cherry Hill, NJ",
     scope: "First-floor renovation",
@@ -48,14 +48,14 @@ function QuoteMark() {
 
 export function Testimonials() {
   return (
-    <section aria-labelledby="testimonials-heading" className="container-site py-16 sm:py-24 lg:py-32">
+    <section aria-labelledby="testimonials-heading" className="container-site py-12 sm:py-20 lg:py-24">
       <div className="mx-auto max-w-2xl text-center">
         <p className="eyebrow inline-flex items-center gap-3">
           <span className="gold-rule" aria-hidden />
           What Clients Say
           <span className="gold-rule" aria-hidden />
         </p>
-        <h2 id="testimonials-heading" className="mt-5 text-[32px] leading-[1.05] sm:mt-6 sm:text-[44px] lg:text-[52px]">
+        <h2 id="testimonials-heading" className="balance mt-4 text-[28px] leading-[1.08] sm:mt-5 sm:text-[40px] lg:text-[48px]">
           Read what families <span className="italic text-gold-400">actually wrote</span> about us.
         </h2>
         <p className="mt-5 font-sans text-[15px] leading-[1.7] text-charcoal-300 sm:mt-6 sm:text-[16px] sm:leading-[1.75]">
@@ -63,7 +63,7 @@ export function Testimonials() {
         </p>
       </div>
 
-      <div className="mt-12 grid gap-px bg-charcoal-100/50 sm:mt-16 lg:grid-cols-3">
+      <div className="mt-10 grid gap-px bg-charcoal-100/50 sm:mt-12 lg:grid-cols-3">
         {reviews.map((r, i) => (
           <figure
             key={r.name}

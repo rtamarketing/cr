@@ -49,6 +49,8 @@ const config: Config = {
       },
       boxShadow: {
         edge: "0 1px 0 0 rgba(31, 27, 22, 0.08)",
+        soft: "0 8px 24px -8px rgba(31, 27, 22, 0.18)",
+        "soft-lg": "0 12px 32px -10px rgba(31, 27, 22, 0.22)",
       },
     },
   },

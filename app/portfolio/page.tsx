@@ -5,7 +5,7 @@ import CTABand from "@/components/site/CTABand";
 import LionDivider from "@/components/ui/LionDivider";
 
 export const metadata: Metadata = {
-  title: "Portfolio — Recent Renovations & Additions",
+  title: "Portfolio. Recent Renovations and Additions",
   description:
     "A selection of Creative Remodeling and Design projects across South Jersey. Before-and-after kitchens, first-floor renovations, additions and more.",
   alternates: { canonical: "/portfolio" },
@@ -17,15 +17,16 @@ const FILTERS = [
   "First-Floor",
   "Additions",
   "Basements",
+  "Bathrooms",
   "Roofing",
 ] as const;
 
 const projects = [
   {
     slug: "marlton-split-level",
-    image: "/images/project-modern-island.jpg",
+    image: "/images/projects/before-after/cooke-kitchen-after.jpg",
     category: "First-Floor",
-    title: "A 1990s split-level, opened end to end",
+    title: "A 1990s split-level, opened up from front to back",
     location: "Marlton, NJ",
     year: "2025",
     timeline: "11 weeks on site",
@@ -35,7 +36,7 @@ const projects = [
   },
   {
     slug: "cherry-hill-warm-kitchen",
-    image: "/images/hero-kitchen-warm.jpg",
+    image: "/images/projects/kitchens/kitchen-cooke-02.jpg",
     category: "Kitchens",
     title: "From galley to gathering room",
     location: "Cherry Hill, NJ",
@@ -45,48 +46,114 @@ const projects = [
     materials: "Painted shaker, granite, pendant brass",
   },
   {
-    slug: "moorestown-foyer",
-    image: "/images/project-marble-foyer.jpg",
-    category: "First-Floor",
-    title: "A redrawn foyer for a 1990s Colonial",
-    location: "Moorestown, NJ",
+    slug: "voorhees-wagner-kitchen",
+    image: "/images/projects/kitchens/kitchen-wagner-01.jpg",
+    category: "Kitchens",
+    title: "Wagner family open kitchen",
+    location: "Voorhees, NJ",
     year: "2024",
-    timeline: "6 weeks on site",
-    sqft: "First floor + entry",
-    materials: "Marble inlay, custom millwork, gold leaf",
+    timeline: "10 weeks on site",
+    sqft: "First floor",
+    materials: "White oak, marble island, brass",
   },
   {
     slug: "voorhees-primary-suite",
-    image: "/images/project-bathroom.jpg",
-    category: "Additions",
-    title: "Primary-suite addition off the back",
+    image: "/images/projects/bathrooms/bathroom-niv-01.jpg",
+    category: "Bathrooms",
+    title: "Primary bath with frameless shower",
     location: "Voorhees, NJ",
     year: "2024",
-    timeline: "16 weeks on site",
-    sqft: "640 sq ft addition",
+    timeline: "6 weeks on site",
+    sqft: "240 sq ft",
     materials: "Calacatta, matte black, walnut",
   },
   {
-    slug: "cherry-hill-basement",
-    image: "/images/project-modern-island.jpg",
-    category: "Basements",
-    title: "A finished basement that doesn't feel like one",
+    slug: "wang-bathroom",
+    image: "/images/projects/bathrooms/bathroom-wang-01.jpg",
+    category: "Bathrooms",
+    title: "Wang family primary bath",
     location: "Cherry Hill, NJ",
+    year: "2024",
+    timeline: "5 weeks on site",
+    sqft: "180 sq ft",
+    materials: "Marble, brushed nickel, oak vanity",
+  },
+  {
+    slug: "tu-rear-addition",
+    image: "/images/projects/additions/addition-tu-01.jpg",
+    category: "Additions",
+    title: "Tu family rear addition",
+    location: "Mt Laurel, NJ",
+    year: "2024",
+    timeline: "16 weeks on site",
+    sqft: "640 sq ft addition",
+    materials: "Matching siding, black-framed windows",
+  },
+  {
+    slug: "garde-addition",
+    image: "/images/projects/additions/addition-garde-01.jpg",
+    category: "Additions",
+    title: "Garde family family-room addition",
+    location: "Marlton, NJ",
     year: "2023",
+    timeline: "14 weeks on site",
+    sqft: "520 sq ft",
+    materials: "White oak floors, vaulted ceiling",
+  },
+  {
+    slug: "vogel-basement",
+    image: "/images/projects/basements/basement-vogel-01.jpg",
+    category: "Basements",
+    title: "Vogel basement, fully reimagined",
+    location: "Cherry Hill, NJ",
+    year: "2024",
     timeline: "12 weeks on site",
     sqft: "1,400 sq ft",
     materials: "Hardwood-look tile, walnut millwork",
   },
   {
-    slug: "marlton-roof",
-    image: "/images/project-marble-foyer.jpg",
+    slug: "sleeper-basement",
+    image: "/images/projects/basements/basement-sleeper-01.jpg",
+    category: "Basements",
+    title: "Sleeper basement bar and lounge",
+    location: "Voorhees, NJ",
+    year: "2023",
+    timeline: "10 weeks on site",
+    sqft: "1,100 sq ft",
+    materials: "Stained oak, stone counters, recessed lighting",
+  },
+  {
+    slug: "cohen-roofing",
+    image: "/images/projects/exteriors/exterior-cohen-01.jpg",
     category: "Roofing",
-    title: "Architectural shingle, full tear-off",
-    location: "Marlton, NJ",
+    title: "Cohen exterior, full siding and roof",
+    location: "Cherry Hill, NJ",
     year: "2025",
-    timeline: "3 days on site",
+    timeline: "3 weeks on site",
     sqft: "3,800 sq ft roof",
-    materials: "GAF Timberline HDZ, copper detail",
+    materials: "Hardie siding, GAF Timberline HDZ",
+  },
+  {
+    slug: "budic-before-after",
+    image: "/images/projects/before-after/budic-04.jpg",
+    category: "First-Floor",
+    title: "Budic family whole-floor renovation",
+    location: "Cherry Hill, NJ",
+    year: "2023",
+    timeline: "18 weeks on site",
+    sqft: "First floor + entry",
+    materials: "Marble inlay, custom millwork, brass",
+  },
+  {
+    slug: "niv-bathroom",
+    image: "/images/projects/before-after/niv-bath-after.jpg",
+    category: "Bathrooms",
+    title: "Niv primary bathroom",
+    location: "Moorestown, NJ",
+    year: "2024",
+    timeline: "5 weeks on site",
+    sqft: "200 sq ft",
+    materials: "Honed marble, brushed gold",
   },
 ];
 
@@ -108,12 +175,11 @@ export default function PortfolioPage() {
         ]}
         title={
           <>
-            What it looked like.
-            <br />
+            What it looked like.{" "}
             <span className="italic text-gold-400">What we built.</span>
           </>
         }
-        lede="A small selection of recent Creative Remodeling projects across South Jersey. We lead with before-and-afters because the finished room only tells half the story — the other half is the room we started with."
+        lede="A small selection of recent Creative Remodeling projects across South Jersey. We lead with before-and-afters because the finished room only tells half the story. The other half is the room we started with."
       />
 
       <section aria-label="Studio statistics" className="border-y border-charcoal-100/60 bg-ivory-200/40">
@@ -138,7 +204,7 @@ export default function PortfolioPage() {
         </div>
       </section>
 
-      <section className="container-site py-10 sm:py-12 lg:py-16">
+      <section className="container-site py-8 sm:py-10 lg:py-12">
         <div className="flex flex-wrap items-center gap-2 border-b border-charcoal-100/60 pb-5 sm:pb-6">
           <span className="hidden font-sans text-[10px] uppercase tracking-eyebrow text-charcoal-300 sm:inline">
             Filter ·
@@ -168,7 +234,7 @@ export default function PortfolioPage() {
             <a
               key={p.slug}
               href={`/portfolio/${p.slug}`}
-              className="group relative flex flex-col overflow-hidden border border-charcoal-100/60 bg-ivory transition-colors hover:bg-ivory-200/40"
+              className="group relative flex flex-col overflow-hidden border border-charcoal-100/60 bg-ivory shadow-soft transition-shadow duration-500 hover:shadow-soft-lg"
             >
               <div className="relative aspect-[4/3] w-full overflow-hidden">
                 <Image
@@ -188,11 +254,11 @@ export default function PortfolioPage() {
                   {p.year}
                 </span>
               </div>
-              <div className="flex flex-1 flex-col gap-4 px-6 py-6 sm:px-7 sm:py-7">
+              <div className="flex flex-1 flex-col gap-3 px-6 py-5 sm:px-7 sm:py-6">
                 <p className="font-sans text-[10px] uppercase tracking-eyebrow text-gold-500">
                   {p.category} · {p.location}
                 </p>
-                <h2 className="font-serif text-[22px] leading-tight text-charcoal-500 sm:text-[24px]">
+                <h2 className="font-serif text-[20px] leading-tight text-charcoal-500 sm:text-[22px]">
                   {p.title}
                 </h2>
                 <dl className="mt-1 grid grid-cols-2 gap-x-4 gap-y-2 border-t border-charcoal-100/60 pt-4 font-sans text-[11px]">
@@ -221,10 +287,10 @@ export default function PortfolioPage() {
         </div>
       </section>
 
-      <section className="bg-ivory py-16 sm:py-20">
+      <section className="bg-ivory py-12 sm:py-16">
         <div className="container-site">
           <LionDivider />
-          <p className="mx-auto mt-7 max-w-3xl text-center font-serif text-[18px] italic leading-[1.45] text-charcoal-400 sm:mt-8 sm:text-[22px]">
+          <p className="mx-auto mt-6 max-w-3xl text-center font-serif text-[18px] italic leading-[1.45] text-charcoal-400 sm:mt-7 sm:text-[22px]">
             More work lives on{" "}
             <a className="link-underline not-italic text-charcoal-500" href="https://www.houzz.com/professionals/design-build-firms/creative-remodeling-and-design-pfvwus-pf~402676355" target="_blank" rel="noreferrer">
               Houzz
@@ -233,7 +299,7 @@ export default function PortfolioPage() {
             <a className="link-underline not-italic text-charcoal-500" href="https://www.instagram.com/luxurydesignbuild1/" target="_blank" rel="noreferrer">
               Instagram
             </a>
-            . The behind-the-scenes — demolition, framing, time-lapses — lives on{" "}
+            . The behind-the-scenes, demolition, framing, time-lapses, lives on{" "}
             <a className="link-underline not-italic text-charcoal-500" href="/process">
               our process page
             </a>

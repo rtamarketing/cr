@@ -17,7 +17,7 @@ const STROKE = {
 const pillars: Pillar[] = [
   {
     title: "Joe leads every project",
-    body: "Joe Sananes is the third generation of his family to do this work. He&rsquo;s on every job site that bears our name — not just at the start, not just at the end.",
+    body: "Joe Sananes is the third generation of his family to do this work. He is on every job site that bears our name. Not just at the start, not just at the end.",
     icon: (
       <svg viewBox="0 0 64 64" className="h-10 w-10" {...STROKE}>
         <circle cx="32" cy="22" r="9" />
@@ -64,21 +64,21 @@ const pillars: Pillar[] = [
 
 export function WhyUs() {
   return (
-    <section aria-labelledby="why-us" className="container-site py-16 sm:py-24 lg:py-32">
-      <div className="grid gap-10 sm:gap-12 lg:grid-cols-12 lg:gap-16">
+    <section aria-labelledby="why-us" className="container-site py-12 sm:py-20 lg:py-24">
+      <div className="grid gap-8 sm:gap-10 lg:grid-cols-12 lg:gap-12">
         <div className="lg:col-span-5">
           <p className="eyebrow flex items-center gap-3">
             <span className="gold-rule" aria-hidden />
             Why Families Come Back
           </p>
-          <h2 id="why-us" className="mt-5 text-[32px] leading-[1.05] sm:mt-6 sm:text-[44px] lg:text-[52px]">
+          <h2 id="why-us" className="balance mt-4 text-[28px] leading-[1.08] sm:mt-5 sm:text-[40px] lg:text-[48px]">
             What you actually get,
             <br />
             <span className="italic text-gold-400">in plain language.</span>
           </h2>
 
-          <p className="mt-6 max-w-md font-sans text-[15px] leading-[1.7] text-charcoal-300 sm:mt-7 sm:leading-[1.75]">
-            We don&rsquo;t spend a lot of time on slogans. Here are the four things our clients keep telling their friends about us — and the four things we promise on day one.
+          <p className="mt-5 max-w-md font-sans text-[15px] leading-[1.7] text-charcoal-300 sm:mt-6 sm:leading-[1.75]">
+            We do not spend a lot of time on slogans. Here are the four things our clients keep telling their friends about us, and the four things we promise on day one.
           </p>
 
           <div className="relative mt-8 max-w-sm sm:mt-10">

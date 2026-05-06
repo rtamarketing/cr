@@ -4,7 +4,7 @@ import PageHeader from "@/components/site/PageHeader";
 import CTABand from "@/components/site/CTABand";
 
 export const metadata: Metadata = {
-  title: "Testimonials — What Clients Say",
+  title: "Testimonials. What Clients Say",
   description:
     "Verified reviews of Creative Remodeling and Design from families across South Jersey. Verbatim from Houzz, Google and Angi.",
   alternates: { canonical: "/testimonials" },
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 const reviews = [
   {
     quote:
-      "Creative Remodeling & Design recently completed a large project for us and I have to say we couldn't be happier. We recently purchased an older home that needed to be updated. I worked with their designer (Chris) who listened to what I was looking for and made suggestions about how to accomplish my goals. It turned out better than I could have imagined. The thing I appreciated most was their work ethic. I was worried about how much time they would spend working at our house while they were working on other jobs as well. I have experienced this with other builders. That did not happen. Remarkably they showed up at 8 a.m. and worked every day with a team of dedicated and skilled workers for ten weeks until the job was complete. Joe showed up regularly to check on projects and materials. He wanted us to be happy and worked to make it so. Creative Remodeling & Design is an excellent choice for your next remodel. We highly recommend them.",
+      "Creative Remodeling and Design recently completed a large project for us and I have to say we couldn't be happier. We recently purchased an older home that needed to be updated. I worked with their designer (Chris) who listened to what I was looking for and made suggestions about how to accomplish my goals. It turned out better than I could have imagined. The thing I appreciated most was their work ethic. I was worried about how much time they would spend working at our house while they were working on other jobs as well. I have experienced this with other builders. That did not happen. Remarkably they showed up at 8 a.m. and worked every day with a team of dedicated and skilled workers for ten weeks until the job was complete. Joe showed up regularly to check on projects and materials. He wanted us to be happy and worked to make it so. Creative Remodeling and Design is an excellent choice for your next remodel. We highly recommend them.",
     name: "Merideth Dautel",
     location: "Marlton, NJ",
     project: "Whole-home renovation",
@@ -29,7 +29,7 @@ const reviews = [
   },
   {
     quote:
-      "I had an incredible experience with Creative Remodeling. They completely remodeled my kitchen and living room, and also renovated my den and bedrooms. Their work quality is exceptional, and they take immense pride in what they do. What sets Creative Remodeling apart is their commitment to timelines and budgets. They finished the project on schedule and within the budget we agreed upon, which is a rarity in the industry. I also appreciated their attention to compliance. They handled all the necessary permits and were transparent about any unexpected issues that came up. This level of professionalism and communication made the whole process smooth. In conclusion, if you're looking for a remodeling company that delivers top-notch results, sticks to timelines, and ensures compliance, Creative Remodeling is the perfect choice. My home has been transformed into a place of beauty and functionality, all thanks to their expertise.",
+      "I had an incredible experience with Creative Remodeling. They completely remodeled my kitchen and living room, and also renovated my den and bedrooms. Their work quality is exceptional, and they take immense pride in what they do. What sets Creative Remodeling apart is their commitment to timelines and budgets. They finished the project on schedule and within the budget we agreed upon, which is a rarity in the industry. I also appreciated their attention to compliance. They handled all the necessary permits and were transparent about any unexpected issues that came up. This level of professionalism and communication made the whole process smooth. In conclusion, if you are looking for a remodeling company that delivers top-notch results, sticks to timelines, and ensures compliance, Creative Remodeling is the perfect choice. My home has been transformed into a place of beauty and functionality, all thanks to their expertise.",
     name: "Michael Tobia",
     location: "Cherry Hill, NJ",
     project: "Whole-home renovation",
@@ -45,7 +45,7 @@ const shorter = [
     source: "Google",
   },
   {
-    quote: "We&rsquo;ve hired them three times now. The crew on year five is the same crew we met on year one.",
+    quote: "We have hired them three times now. The crew on year five is the same crew we met on year one.",
     name: "The Cohen family",
     location: "Cherry Hill, NJ",
     source: "Houzz",
@@ -92,15 +92,14 @@ export default function TestimonialsPage() {
         ]}
         title={
           <>
-            Read what families
-            <br />
+            Read what families{" "}
             <span className="italic text-gold-400">actually wrote about us.</span>
           </>
         }
-        lede="Hundreds of reviews on Houzz, Google and Angi. Below is a small selection — verbatim, with first and last names where the original review used them. Nothing here is paraphrased."
+        lede="Hundreds of reviews on Houzz, Google and Angi. Below is a small selection. Verbatim, with first and last names where the original review used them. Nothing here is paraphrased."
       />
 
-      <section className="container-site py-16 sm:py-24 lg:py-28">
+      <section className="container-site py-12 sm:py-20 lg:py-24">
         <div className="space-y-14 sm:space-y-20">
           {reviews.map((r, i) => (
             <article
@@ -142,15 +141,15 @@ export default function TestimonialsPage() {
         </div>
       </section>
 
-      <section className="bg-ivory-200/40 py-16 sm:py-24 lg:py-28">
+      <section className="bg-ivory-200/40 py-12 sm:py-20 lg:py-24">
         <div className="container-site">
           <div className="max-w-2xl">
             <p className="eyebrow flex items-center gap-3">
               <span className="gold-rule" aria-hidden />
               In Their Own Words
             </p>
-            <h2 className="mt-5 text-[32px] leading-[1.05] sm:mt-6 sm:text-[40px] lg:text-[48px]">
-              A few one-liners we&rsquo;re
+            <h2 className="balance mt-4 text-[28px] leading-[1.08] sm:mt-5 sm:text-[36px] lg:text-[44px]">
+              A few one-liners we are
               <br />
               <span className="italic text-gold-400">particularly proud of.</span>
             </h2>

@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import ServiceTemplate from "@/components/site/ServiceTemplate";
 
 export const metadata: Metadata = {
-  title: "Basement Remodeling — Cherry Hill, NJ Design-Build",
+  title: "Basement Remodeling in Cherry Hill, NJ",
   description:
-    "Finished basements by Creative Remodeling and Design — dry, warm, planned room by room, with the same finish quality as the rest of the house.",
+    "Design-build basement renovations in Cherry Hill, Voorhees, and Moorestown. Transform your lower level into a refined, durable, and truly livable part of your home.",
   alternates: { canonical: "/services/basement" },
 };
 
@@ -17,66 +17,68 @@ export default function BasementPage() {
         eyebrow: "Service · Basement Remodeling",
         title: (
           <>
-            A floor of usable space
+            Basements designed
             <br />
-            <span className="italic text-gold-400">that doesn&rsquo;t feel like a basement.</span>
+            <span className="italic text-gold-400">to be loved.</span>
           </>
         ),
-        lede: "Most basements get finished as one room with a TV and beige carpet. We treat the basement the way we treat the rest of the floor — proper rooms, proper proportions, proper light, and the same finish quality as the level above.",
-        image: "/images/project-bathroom.jpg",
-        imageAlt: "Bright finished interior with marble tile and modern fixtures",
+        lede: "An unfinished basement is potential space waiting for direction. We treat the lower level with the same architectural discipline we bring to the main floor, so the basement becomes one of the most used and most flexible rooms in the home.",
+        image: "/images/projects/basements/basement-vogel-01.jpg",
+        imageAlt: "Finished basement with built-in millwork and warm layered lighting",
       }}
       intro={{
-        eyebrow: "What a Finished Basement Should Be",
+        eyebrow: "More Than Finished",
         headline: (
           <>
-            Dry first.<br />
-            <span className="italic text-gold-400">Beautiful second.</span>
+            More than finished.
+            <br />
+            <span className="italic text-gold-400">Fully considered.</span>
           </>
         ),
         paragraphs: [
-          "A basement renovation that ignores moisture is a basement renovation that gets re-done in five years. The first thing we do is read the basement honestly — sump pump, drainage, vapor barriers, water-table history, foundation cracks, mechanicals.",
-          "Then we plan the rooms. A media zone, a play zone, a guest suite, a workout room, a wet bar, a pantry annex, sometimes a guest bath. Real rooms, with real walls, real ceiling heights and real lighting plans — not one large room divided by an area rug.",
-          "And then we finish it the way we finish the rest of the house. Hardwood-look engineered flooring or large-format tile. Built-in millwork. Trim that matches the upstairs. Recessed lighting drawn into the ceiling plan. The upstairs and the downstairs read as one home.",
+          "Most basements feel like basements long after they are technically complete. Ceilings sit too low because mechanicals were never planned around. Lighting compensates for a lack of daylight rather than embracing it. Moisture is treated as a surprise rather than a given. Finishes are chosen defensively, as if the room expects to disappoint.",
+          "We design basements that do none of those things. We plan around structural and mechanical reality from day one, we choose materials that thrive in a lower-level environment, and we build rooms you would genuinely choose to spend time in, even when the rest of the house is empty.",
+          "Your project begins inside our Cherry Hill showroom. Using 3D design software, our designers walk you through your future lower level before a single line is scored into the existing slab.",
         ],
       }}
       scope={{
-        eyebrow: "Typical Scope",
+        eyebrow: "What We Consider",
         headline: (
           <>
-            What a basement build<br />
-            <span className="italic text-gold-400">includes, end to end.</span>
+            What a Creative Remodeling
+            <br />
+            <span className="italic text-gold-400">basement considers.</span>
           </>
         ),
         items: [
           {
-            title: "Moisture + waterproofing",
-            body: "Honest read of the existing condition, recommendations for waterproofing, drainage tie-ins, sump and dehumidifier sizing if needed.",
+            title: "Ceiling planning around reality",
+            body: "Ductwork, beams, sprinklers, and plumbing rarely cooperate with a perfectly flat ceiling. We study your mechanicals early and design ceilings that resolve those realities into something intentional.",
           },
           {
-            title: "Layout + framing",
-            body: "Proper rooms with engineered wall heights, sound-rated separations between media and play, structural sign-off on any beam relocations.",
+            title: "Moisture and envelope strategy",
+            body: "A lower level that stays dry and quiet is the product of decisions made inside the walls long before the finishes go on. Vapor management, insulation, sump coordination, and subfloor systems handled during construction.",
           },
           {
-            title: "Electrical + lighting plan",
-            body: "Recessed lighting plan drawn into the ceiling, dedicated circuits for media, gym equipment, sub-panel upgrade if the existing service is light.",
+            title: "Lighting that behaves like daylight",
+            body: "Recessed ambient, wall washers, cove detailing, task lighting for work and play zones, and feature fixtures that anchor each area. The room should feel good at any hour without reminding you where you are.",
           },
           {
-            title: "HVAC + comfort",
-            body: "Either tied into existing system with new returns and supplies, or a dedicated zone. Insulation behind walls so the floor doesn&rsquo;t feel cold under foot.",
+            title: "Acoustic and thermal comfort",
+            body: "Insulation between floors, attention to HVAC zoning, and honest material choices make the difference between a basement that is used occasionally and one that is used daily.",
           },
           {
-            title: "Finish + millwork",
-            body: "Engineered hardwood or large-format tile, built-in storage, wet bar cabinetry from our showroom, trim profiles that match the upstairs.",
+            title: "Durable finishes with design integrity",
+            body: "Flooring that resists moisture without looking defensive about it. Wall systems that detail cleanly. Millwork engineered for where it lives. Cabinetry chosen for longevity first.",
           },
           {
-            title: "Egress + safety",
-            body: "Egress windows where required, smoke and CO planning, code-correct stair detailing — pulled in your township by our PM.",
+            title: "Egress and safety",
+            body: "Egress windows where required, smoke and CO planning, code-correct stair detailing, all coordinated with your township by our project manager.",
           },
         ],
       }}
       story={{
-        eyebrow: "A Recent Build",
+        eyebrow: "Basements We Love to Build",
         headline: (
           <>
             From a beige rec room
@@ -84,22 +86,26 @@ export default function BasementPage() {
             <span className="italic text-gold-200">to a real second floor.</span>
           </>
         ),
-        body: "An older Voorhees Colonial had a 1,400 sq ft basement with one fluorescent fixture and a TV on a wall. We re-planned it as four rooms — media, play, gym, wet bar — added an egress window, brought in a new HVAC zone, and finished it with hardwood-look tile and built-in millwork.",
-        image: "/images/project-modern-island.jpg",
-        imageAlt: "Custom built-in millwork detail",
+        body: "Our lower-level work serves a wide range of homes. Full second living rooms with refined seating and architectural millwork. Private guest suites with comfortable bedrooms and well-designed baths. Home theaters with proper acoustics and sightlines. Recreation and game spaces. Flexible multi-use basements that quietly serve as a playroom today, a home gym in the morning, and a hosting space on weekends.",
+        image: "/images/projects/basements/basement-vogel-03.jpg",
+        imageAlt: "Custom built-in millwork detail in a finished basement",
+        quote: {
+          text: "Their work quality is exceptional, and they take immense pride in what they do. They finished the project on schedule and within the budget we agreed upon, a rarity in the industry.",
+          attribution: "Michael T., Cherry Hill, NJ",
+        },
       }}
       faqs={[
         {
           q: "What if my basement has had water before?",
-          a: "We&rsquo;ll tell you honestly whether it&rsquo;s ready to finish or whether waterproofing comes first. Some basements need exterior drainage or interior remediation before any framing goes in. We won&rsquo;t finish over a problem.",
+          a: "We will tell you honestly whether it is ready to finish or whether waterproofing comes first. Some basements need exterior drainage or interior remediation before any framing goes in. We will not finish over a problem.",
         },
         {
           q: "How long does a basement take?",
-          a: "Typical timelines are 10–14 weeks on site, plus 4–6 weeks of design and permits. Project timelines may vary.",
+          a: "Typical timelines are 10 to 14 weeks on site, plus 4 to 6 weeks of design and permits. Project timelines may vary.",
         },
         {
           q: "Can you build a guest suite or in-law setup?",
-          a: "Yes — full bedrooms (with code-correct egress), guest baths, kitchenettes and dedicated entrances are common. Code requirements vary by township; we sort them out before drawings are finalized.",
+          a: "Yes. Full bedrooms with code-correct egress, guest baths, kitchenettes and dedicated entrances are common. Code requirements vary by township. We sort them out before drawings are finalized.",
         },
       ]}
       cta={{
@@ -108,7 +114,7 @@ export default function BasementPage() {
           <>
             Show us your basement.
             <br />
-            <span className="italic text-gold-200">We&rsquo;ll tell you what it could be.</span>
+            <span className="italic text-gold-200">We will tell you what it could be.</span>
           </>
         ),
       }}

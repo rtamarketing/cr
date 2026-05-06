@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import LocationTemplate from "@/components/site/LocationTemplate";
 
 export const metadata: Metadata = {
-  title: "Moorestown, NJ — Design-Build Renovations",
+  title: "Moorestown, NJ. Design-Build Renovations",
   description:
-    "Period-correct renovations and additions in Moorestown, NJ — historic homes drawn carefully so the original character holds.",
+    "Period-correct renovations and additions in Moorestown, NJ. Historic homes drawn carefully so the original character holds.",
   alternates: { canonical: "/service-area/moorestown" },
 };
 
@@ -21,9 +21,9 @@ export default function MoorestownPage() {
             <span className="italic text-gold-400">a quieter hand.</span>
           </>
         ),
-        lede: "Moorestown&rsquo;s housing stock runs from 18th-century farmhouses to mid-century capes to recent custom builds. The common thread is character. We draw additions and renovations that hold the original architecture rather than overwrite it — period-correct trim profiles, rooflines that match the original pitch, materials that read as if they&rsquo;ve always been there.",
-        image: "/images/project-marble-foyer.jpg",
-        imageAlt: "A historically detailed foyer with period-correct millwork",
+        lede: "Moorestown is a town where architectural character carries real weight. Mature landscapes, period homes, and a deep respect for how renovations relate to original architecture are all part of the conversation before a single sketch is drawn. We approach Moorestown projects the way the town rewards. Working with the building rather than against it.",
+        image: "/images/projects/exteriors/exterior-cohen-02.jpg",
+        imageAlt: "A refined Moorestown home exterior with period-correct trim",
       }}
       intro={{
         headline: (
@@ -35,22 +35,22 @@ export default function MoorestownPage() {
         ),
         paragraphs: [
           "A bad addition on a Moorestown Victorian is visible from across the street. So is a kitchen rebuilt without thinking about how it sits in a 1920s Colonial, or a roof replacement that ignored the original pitch.",
-          "We start every Moorestown project with the original drawings if we can find them, the original trim profiles if we can match them, and a careful read of what the home was originally built to be. Then we draw the new work to honor that — not to imitate it, but to belong with it.",
-          "Where the home is younger or the brief is broader, we open the conversation up. Moorestown also has a great inventory of 1990s and 2000s Colonials whose rooms are ready to be re-thought.",
+          "We start every Moorestown project with the original drawings if we can find them, the original trim profiles if we can match them, and a careful read of what the home was originally built to be. Then we draw the new work to honor that. Not to imitate it, but to belong with it.",
+          "Where the home is younger or the brief is broader, we open the conversation up. Moorestown also has a great inventory of 1990s and 2000s Colonials whose rooms are ready to be rethought.",
         ],
       }}
       housingStock={[
         {
-          title: "Center Street / Main Street homes",
-          body: "Late 1800s and early 1900s homes with original millwork. Renovations here protect the original character — period trim, plaster repair, narrow-plank floors.",
+          title: "Center Street and Main Street homes",
+          body: "Late 1800s and early 1900s homes with original millwork. Renovations here protect the original character. Period trim, plaster repair, narrow-plank floors.",
         },
         {
-          title: "Stanwick Road / Westfield Road",
-          body: "Mid-century homes with strong bones. Common briefs: kitchen re-plans, sympathetic additions tied into the existing rooflines, full-tear-off architectural roofing.",
+          title: "Stanwick Road and Westfield Road",
+          body: "Mid-century homes with strong bones. Common briefs: kitchen redesigns, sympathetic additions tied into the existing rooflines, full-tear-off architectural roofing.",
         },
         {
           title: "1990s and 2000s Colonials",
-          body: "Larger Colonials where the layout is fine but the finish has plateaued. Often a kitchen re-plan + first-floor refresh.",
+          body: "Larger Colonials where the layout is fine but the finish has plateaued. Often a kitchen redesign plus first-floor refresh.",
         },
         {
           title: "Custom homes near Strawbridge Lake",
@@ -69,7 +69,7 @@ export default function MoorestownPage() {
         {
           label: "Home Additions",
           href: "/services/home-additions",
-          note: "Sympathetic additions on older homes — rooflines that read as original, trim that picks up the existing profile.",
+          note: "Sympathetic additions on older homes. Rooflines that read as original, trim that picks up the existing profile.",
         },
         {
           label: "Kitchen Renovations",
@@ -79,12 +79,12 @@ export default function MoorestownPage() {
         {
           label: "Roofing",
           href: "/services/roofing",
-          note: "Architectural shingle, copper and slate — common on older Moorestown homes that ask for the right roof profile.",
+          note: "Architectural shingle, copper and slate. Common on older Moorestown homes that ask for the right roof profile.",
         },
         {
           label: "First-Floor Renovations",
           href: "/services/first-floor",
-          note: "Whole-floor re-plans of 1990s and 2000s homes whose layout no longer fits how the family lives.",
+          note: "Whole-floor redesigns of 1990s and 2000s homes whose layout no longer fits how the family lives.",
         },
       ]}
       closing={{
@@ -95,7 +95,7 @@ export default function MoorestownPage() {
             <span className="italic text-gold-200">with a careful pencil.</span>
           </>
         ),
-        body: "If your home has any age on it, the first conversation is about how to add value without erasing the character. We&rsquo;ll tell you which parts of the original we&rsquo;d preserve, which we&rsquo;d rebuild, and where we&rsquo;d draw the line.",
+        body: "If your home has any age on it, the first conversation is about how to add value without erasing the character. We will tell you which parts of the original we would preserve, which we would rebuild, and where we would draw the line.",
       }}
       otherTowns={[
         { name: "Cherry Hill", href: "/service-area/cherry-hill" },

@@ -81,10 +81,10 @@ export function Header() {
 
   return (
     <header
-      className={`sticky top-0 z-40 border-b transition-colors ${
+      className={`sticky top-0 z-40 border-b transition-all duration-300 ${
         scrolled || mobileOpen
-          ? "border-charcoal-100/70 bg-ivory/95 backdrop-blur-sm"
-          : "border-transparent bg-ivory"
+          ? "border-gold-300/30 bg-ivory/95 shadow-soft backdrop-blur-md"
+          : "border-transparent bg-transparent"
       }`}
     >
       <div className="container-site flex items-center justify-between gap-4 py-3.5 sm:py-4">

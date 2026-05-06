@@ -36,7 +36,7 @@ export function Footer() {
           <div className="lg:col-span-4">
             <Wordmark variant="footer" />
             <p className="mt-6 max-w-xs font-sans text-[14px] leading-relaxed text-ivory/70">
-              A third-generation design-build firm in Cherry Hill, New Jersey. Drawn, planned and built by one team — from the first sketch to the last finished detail.
+              A third-generation design-build firm in Cherry Hill, New Jersey. Drawn, planned and built by one team, from the first sketch to the last finished detail.
             </p>
             <p className="mt-6 font-sans text-[12px] uppercase tracking-eyebrow text-gold-200">
               Family-owned · Since 2007

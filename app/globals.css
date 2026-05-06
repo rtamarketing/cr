@@ -108,6 +108,18 @@ body {
   .link-underline {
     @apply underline decoration-gold-400 decoration-1 underline-offset-[5px] hover:decoration-charcoal-500;
   }
+
+  .img-frame {
+    @apply relative overflow-hidden border border-charcoal-100/50 bg-ivory shadow-soft transition-shadow duration-500;
+  }
+
+  .img-frame:hover {
+    @apply shadow-soft-lg;
+  }
+
+  .balance {
+    text-wrap: balance;
+  }
 }
 
 .fade-in {

@@ -17,14 +17,14 @@ export default function NotFound() {
             <span className="gold-rule" aria-hidden />
             404 · Page Not Found
           </p>
-          <h1 className="mt-7 text-[64px] leading-[1.05] sm:text-[96px] lg:text-[120px]">
+          <h1 className="balance mt-6 text-[56px] leading-[1.05] sm:text-[80px] lg:text-[100px]">
             <span className="text-gold-400">/ </span>
             Lost.
             <br />
             <span className="italic text-charcoal-300">But still in good company.</span>
           </h1>
-          <p className="mt-7 max-w-md font-sans text-[16px] leading-[1.75] text-charcoal-300">
-            The page you&rsquo;re looking for has either moved, been re-drawn, or never existed in our blueprints. Try one of these instead.
+          <p className="mt-6 max-w-md font-sans text-[16px] leading-[1.75] text-charcoal-300">
+            The page you are looking for has either moved, been redrawn, or never existed in our blueprints. Try one of these instead.
           </p>
 
           <ul className="mt-10 grid grid-cols-1 gap-px bg-charcoal-100/40 sm:grid-cols-2">

@@ -14,12 +14,12 @@ type CTABandProps = {
 export function CTABand({
   eyebrow = "Schedule a Visit",
   title,
-  body = "Bring your floor plan, your Pinterest board, your wish list. Or just bring your questions. The first conversation is at our showroom in Cherry Hill — by appointment.",
-  image = "/images/project-marble-foyer.jpg",
+  body = "Bring your floor plan, your Pinterest board, your wish list. Or just bring your questions. The first conversation is at our showroom in Cherry Hill, by appointment.",
+  image = "/images/projects/exteriors/exterior-cohen-01.jpg",
   primaryHref = "/contact",
   primaryLabel = "Schedule a Showroom Visit",
   secondaryHref = "tel:+18562347789",
-  secondaryLabel = "Or call · 856-234-7789",
+  secondaryLabel = "Or call. 856-234-7789",
 }: CTABandProps) {
   return (
     <section aria-labelledby="cta-heading" className="relative isolate overflow-hidden">
@@ -29,21 +29,21 @@ export function CTABand({
         <div className="absolute inset-0 bg-gradient-to-r from-charcoal-500/95 via-charcoal-500/80 to-transparent" aria-hidden />
       </div>
 
-      <div className="container-site py-24 text-ivory lg:py-32">
+      <div className="container-site py-16 text-ivory lg:py-24">
         <div className="max-w-3xl">
           <p className="eyebrow flex items-center gap-3 text-ivory/70">
             <span className="block h-px w-12 bg-gold-300" aria-hidden />
             {eyebrow}
           </p>
-          <h2 id="cta-heading" className="mt-6 font-serif text-[36px] leading-tight sm:text-[48px] lg:text-[56px]">
+          <h2 id="cta-heading" className="balance mt-5 font-serif text-[32px] leading-tight sm:text-[44px] lg:text-[52px]">
             {title}
           </h2>
           <p
-            className="mt-7 max-w-2xl font-sans text-[16px] leading-[1.75] text-ivory/80"
+            className="mt-6 max-w-2xl font-sans text-[16px] leading-[1.75] text-ivory/80"
             dangerouslySetInnerHTML={{ __html: body }}
           />
 
-          <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center">
+          <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
             <a href={primaryHref} className="btn-primary border-ivory bg-ivory text-charcoal-500 hover:bg-gold-50">
               {primaryLabel}
             </a>

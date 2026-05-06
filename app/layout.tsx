@@ -21,18 +21,18 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.creativerd.com"),
   title: {
-    default: "Creative Remodeling and Design — Design-Build in Cherry Hill, NJ",
+    default: "Creative Remodeling and Design. Design-Build in Cherry Hill, NJ",
     template: "%s · Creative Remodeling and Design",
   },
   description:
-    "A third-generation design-build firm in Cherry Hill, NJ. Kitchen renovations, first-floor remodels, home additions and roofing — drawn, planned and built by one team.",
+    "A third-generation design-build firm in Cherry Hill, NJ. Kitchen renovations, first-floor remodels, home additions and roofing, drawn, planned and built by one team.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Creative Remodeling and Design — Design-Build in Cherry Hill, NJ",
+    title: "Creative Remodeling and Design. Design-Build in Cherry Hill, NJ",
     description:
-      "Three generations of craftsmen. One team — from concept to completion.",
+      "Three generations of craftsmen. One team, from concept to completion.",
     url: "https://www.creativerd.com",
     siteName: "Creative Remodeling and Design",
     locale: "en_US",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Creative Remodeling and Design",
     description:
-      "Three generations of craftsmen. One team — from concept to completion.",
+      "Three generations of craftsmen. One team, from concept to completion.",
   },
   robots: { index: true, follow: true },
 };

@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import ServiceTemplate from "@/components/site/ServiceTemplate";
 
 export const metadata: Metadata = {
-  title: "Kitchen Renovations — Cherry Hill, NJ Design-Build",
+  title: "Kitchen Renovations in Cherry Hill, NJ",
   description:
-    "Custom kitchen renovations by Creative Remodeling and Design in Cherry Hill, NJ. One design-build team from layout planning through final trim.",
+    "Design-build kitchen renovations in Cherry Hill, Voorhees, and Moorestown. 3D design, showroom material selection, and full project management under one roof.",
   alternates: { canonical: "/services/kitchen-renovations" },
 };
 
@@ -17,61 +17,65 @@ export default function KitchenRenovationsPage() {
         eyebrow: "Service · Kitchen Renovations",
         title: (
           <>
-            The room your family
+            Kitchens designed
             <br />
-            <span className="italic text-gold-400">actually lives in.</span>
+            <span className="italic text-gold-400">to be lived in.</span>
           </>
         ),
         lede:
-          "We redesign kitchens to work at 7 a.m., at dinner, and on weekends with people over. Layout first, materials second, craftsmanship all the way through.",
-        image: "/images/project-modern-island.jpg",
-        imageAlt: "Custom kitchen with navy island, stone counters and warm pendant lighting",
+          "A great kitchen handles weekday mornings without friction, holds the weight of holiday gatherings without strain, and quietly rewards the people who use it most. We design and build kitchens as the architectural heart of the home.",
+        image: "/images/projects/kitchens/kitchen-cooke-01.jpg",
+        imageAlt: "Custom kitchen with white oak floors and bright cabinetry by Creative Remodeling and Design",
       }}
       intro={{
-        eyebrow: "How We Design Kitchens",
+        eyebrow: "More Than a Remodel",
         headline: (
           <>
-            Function first,
+            More than a remodel.
             <br />
-            <span className="italic text-gold-400">beauty locked in.</span>
+            <span className="italic text-gold-400">A rethinking.</span>
           </>
         ),
         paragraphs: [
-          "Before we talk door styles, we map movement: prep zone, cook zone, clean-up zone, coffee zone, storage, and sight lines to the rest of the house.",
-          "Then we dial in the finishes. Cabinet construction, stone selection, appliance integration, lighting layers and millwork detail are coordinated as one system.",
-          "Because we design and build in one team, there&rsquo;s no gap between what gets drawn and what gets installed on site.",
+          "Most kitchens are not failing because they are outdated. They are failing because they were designed around a floor plan rather than the people living inside it. The dishwasher opens into the walkway. The pantry is three steps too far. The island is beautiful but cannot seat anyone comfortably.",
+          "We begin every kitchen renovation by studying how you actually cook, entertain, and gather, then designing the room around those patterns. The result is a kitchen that feels almost intuitive to use, because every decision inside it was made on purpose.",
+          "Because we design and build in one team, the kitchen you visualize in our showroom is the kitchen you receive.",
         ],
       }}
       scope={{
-        eyebrow: "Typical Scope",
+        eyebrow: "What We Consider",
         headline: (
           <>
-            What a full kitchen
+            What a Creative Remodeling
             <br />
-            <span className="italic text-gold-400">renovation includes.</span>
+            <span className="italic text-gold-400">kitchen considers.</span>
           </>
         ),
         items: [
-          { title: "Layout + traffic planning", body: "Reworked floor plan, circulation, island sizing and seating depth based on how your household actually uses the room." },
-          { title: "Cabinetry + millwork", body: "Custom or semi-custom cabinetry packages, interior organizers, panels and trim details aligned to the architecture of your home." },
-          { title: "Electrical + lighting", body: "Task, ambient and accent layers, under-cabinet lighting, dedicated appliance circuits and switch planning that makes sense in daily use." },
-          { title: "Plumbing + appliance integration", body: "Sink placement, pot filler planning, venting strategy and built-in appliance integration coordinated before rough-in." },
-          { title: "Surfaces + finishes", body: "Countertop and backsplash pairing, flooring transitions and hardware schedules so every finish feels intentional, not pieced together." },
-          { title: "Build + final punch", body: "Demolition to final trim with one PM and one accountable crew, including closeout walk and post-completion follow-up." },
+          { title: "Flow and ergonomics", body: "We study the working triangle, the prep routes, the traffic patterns during gatherings, and the places where two cooks will cross paths. Counter depths and walkway clearances are designed to feel effortless." },
+          { title: "Honest materials", body: "Cabinetry, stone, tile, wood, and metal that look like what they are. We favor materials that age with grace and finishes that hold up to real family life." },
+          { title: "Storage that thinks ahead", body: "Deep drawers sized for what you actually own. Interior fittings for spices, oils, tray storage, and small appliances. A pantry that organizes itself because it was planned around the way you shop." },
+          { title: "Lighting in layers", body: "Ambient, task, and accent lighting designed together, so your kitchen feels like a room at every hour of the day. Under-cabinet illumination for precision work. Pendants placed to frame the island." },
+          { title: "Detail at every seam", body: "Where cabinetry meets ceiling. Where countertops meet backsplash. Where a range hood integrates into a wall of panels. The moments that separate a renovated kitchen from a crafted one." },
+          { title: "Build and final punch", body: "Demolition through final trim with one project manager and one accountable crew, including a closeout walkthrough and follow-up after move-in." },
         ],
       }}
       story={{
-        eyebrow: "A Recent Build",
+        eyebrow: "Kitchens We Love to Build",
         headline: (
           <>
-            From closed-off galley
+            Full gut renovations
             <br />
-            <span className="italic text-gold-200">to center of the home.</span>
+            <span className="italic text-gold-200">to butler&rsquo;s pantries.</span>
           </>
         ),
-        body: "For a Cherry Hill family, we removed two partitions, shifted the sink wall, and built a new island that anchors the entire first floor. The result: cleaner circulation, better storage, and a kitchen that finally matches how they live.",
-        image: "/images/hero-kitchen-warm.jpg",
-        imageAlt: "Warm kitchen remodel with custom cabinetry and stone island",
+        body: "Our kitchen work spans full gut renovations that rework the footprint from the studs out, open-plan kitchens that relate honestly to a living and dining space, classic kitchens with modern function, entertainer&rsquo;s kitchens with generous islands, and butler&rsquo;s pantries that quietly carry the workload of a beautifully kept main kitchen. Every project, regardless of scope, is handled by the same integrated team from first concept to final walkthrough.",
+        image: "/images/projects/kitchens/kitchen-wagner-01.jpg",
+        imageAlt: "Open-plan kitchen by Creative Remodeling with custom millwork and stone island",
+        quote: {
+          text: "We went from a dingy old-fashioned kitchen to a bright modern high-tech kitchen in exactly four weeks. They promised three to four weeks and that is what they delivered.",
+          attribution: "Rae M., Cherry Hill, NJ",
+        },
       }}
       faqs={[
         {
@@ -80,7 +84,15 @@ export default function KitchenRenovationsPage() {
         },
         {
           q: "How long does a kitchen renovation take?",
-          a: "Most full kitchen projects run 8-12 weeks on site after design and permits are approved. Project timelines may vary.",
+          a: "Most full kitchen projects run 8 to 12 weeks on site after design and permits are approved. Project timelines may vary.",
+        },
+        {
+          q: "Do I need permits for a kitchen remodel in Cherry Hill?",
+          a: "Structural changes, electrical work, plumbing modifications, and gas line work typically require permits through the Township. We handle the permitting process as part of our project management, so you are not chasing paperwork.",
+        },
+        {
+          q: "How is a design-build firm different from a regular contractor?",
+          a: "A design-build firm handles both the design and the construction of your project. Instead of hiring a designer, a cabinet shop, and a builder separately, you work with one team that owns the entire process from concept to completion.",
         },
       ]}
       cta={{
@@ -89,7 +101,7 @@ export default function KitchenRenovationsPage() {
           <>
             Bring your current layout.
             <br />
-            <span className="italic text-gold-200">We&rsquo;ll map the better one.</span>
+            <span className="italic text-gold-200">We will map the better one.</span>
           </>
         ),
       }}

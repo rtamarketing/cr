@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import LocationTemplate from "@/components/site/LocationTemplate";
 
 export const metadata: Metadata = {
-  title: "Mt Laurel, NJ — Design-Build Renovations",
+  title: "Mt Laurel, NJ. Design-Build Renovations",
   description:
-    "Whole-home renovations and additions in Mt Laurel, NJ — by Creative Remodeling and Design, the third-generation design-build firm headquartered in Cherry Hill.",
+    "Whole-home renovations and additions in Mt Laurel, NJ. By Creative Remodeling and Design, the third-generation design-build firm headquartered in Cherry Hill.",
   alternates: { canonical: "/service-area/mt-laurel" },
 };
 
@@ -21,9 +21,9 @@ export default function MtLaurelPage() {
             <span className="italic text-gold-400">when the whole home is ready.</span>
           </>
         ),
-        lede: "Mt Laurel sits at the edge of our regular service radius. The work that brings us out here tends to be larger — whole-home renovations, additions and re-roofs on homes that have outgrown their original plan.",
-        image: "/images/project-modern-island.jpg",
-        imageAlt: "A whole-home kitchen renovation in Mt Laurel, NJ",
+        lede: "Mt Laurel sits at the edge of our regular service radius. The work that brings us out here tends to be larger. Whole-home renovations, additions and re-roofs on homes that have outgrown their original plan.",
+        image: "/images/projects/additions/addition-tu-02.jpg",
+        imageAlt: "A whole-home renovation in Mt Laurel, NJ",
       }}
       intro={{
         headline: (
@@ -34,22 +34,22 @@ export default function MtLaurelPage() {
           </>
         ),
         paragraphs: [
-          "The Mt Laurel calls we get usually start as a kitchen and become whole-home conversations by the second meeting. Often there&rsquo;s a primary-suite addition on the back, a redrawn first floor, and a re-roof scheduled in the same year.",
-          "We approach those bigger briefs the same way we approach a kitchen — drawn first, modeled in 3D, every trade scoped before demo. The advantage of taking it all at once is that the materials and the trim profiles line up across the whole home, so the finish reads as one project, not five.",
-          "Mt Laurel is a thirty-minute run from the studio. The crew is on site daily, the project manager is there every working day, and we run the same schedule and clean-up cadence we&rsquo;d run on a Cherry Hill build.",
+          "The Mt Laurel calls we get usually start as a kitchen and become whole-home conversations by the second meeting. Often there is a primary-suite addition on the back, a redrawn first floor, and a re-roof scheduled in the same year.",
+          "We approach those bigger briefs the same way we approach a kitchen. Drawn first, modeled in 3D, every trade scoped before demo. The advantage of taking it all at once is that the materials and the trim profiles line up across the whole home, so the finish reads as one project, not five.",
+          "Mt Laurel is a thirty-minute run from the studio. The crew is on site daily, the project manager is there every working day, and we run the same schedule and clean-up cadence we would run on a Cherry Hill build.",
         ],
       }}
       housingStock={[
         {
-          title: "Larkin / Mews / Holiday Village",
-          body: "1980s and 90s Colonials. Whole-floor re-plans, kitchen + family + foyer drawn together.",
+          title: "Larkin, Mews and Holiday Village",
+          body: "1980s and 90s Colonials. Whole-floor redesigns, kitchen, family and foyer drawn together.",
         },
         {
-          title: "Larchmont / Saddle Brook",
+          title: "Larchmont and Saddle Brook",
           body: "Mature subdivisions on bigger lots. Common briefs: primary-suite additions, sunroom additions, new garage with bonus space above.",
         },
         {
-          title: "Greentree / Country Pointe",
+          title: "Greentree and Country Pointe",
           body: "Larger custom builds. Whole-home renovation and exterior re-finish frequently scheduled together.",
         },
         {
@@ -58,10 +58,10 @@ export default function MtLaurelPage() {
         },
         {
           title: "Centerton area homes",
-          body: "Older homes on larger parcels — additions, full re-roofs, and exterior trim work.",
+          body: "Older homes on larger parcels. Additions, full re-roofs, and exterior trim work.",
         },
         {
-          title: "Townhomes off Briggs / Hartford",
+          title: "Townhomes off Briggs and Hartford",
           body: "Compact kitchen and finish work where the layout is set and the brief is purely about quality.",
         },
       ]}
@@ -69,7 +69,7 @@ export default function MtLaurelPage() {
         {
           label: "First-Floor Renovations",
           href: "/services/first-floor",
-          note: "Whole-floor re-plans are the most common Mt Laurel project.",
+          note: "Whole-floor redesigns are the most common Mt Laurel project.",
         },
         {
           label: "Home Additions",
@@ -95,7 +95,7 @@ export default function MtLaurelPage() {
             <span className="italic text-gold-200">draw it bigger.</span>
           </>
         ),
-        body: "If you&rsquo;re thinking about Mt Laurel work, our advice on the first call is almost always the same — bring us the whole brief. Even if you only intend to do part of it now, drawing the full home up front means phase two doesn&rsquo;t fight phase one.",
+        body: "If you are thinking about Mt Laurel work, our advice on the first call is almost always the same. Bring us the whole brief. Even if you only intend to do part of it now, drawing the full home up front means phase two does not fight phase one.",
       }}
       otherTowns={[
         { name: "Cherry Hill", href: "/service-area/cherry-hill" },

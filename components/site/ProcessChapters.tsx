@@ -34,7 +34,7 @@ export function ProcessChapters({ chapters }: { chapters: Chapter[] }) {
   }, []);
 
   return (
-    <section className="container-site py-16 sm:py-24 lg:py-28">
+    <section className="container-site py-12 sm:py-20 lg:py-24">
       {/* Mobile chapter rail (horizontal scroll) */}
       <div className="lg:hidden">
         <p className="eyebrow flex items-center gap-3">
@@ -65,7 +65,7 @@ export function ProcessChapters({ chapters }: { chapters: Chapter[] }) {
         </ol>
       </div>
 
-      <div className="mt-8 grid gap-12 lg:mt-0 lg:grid-cols-12 lg:gap-16">
+      <div className="mt-6 grid gap-10 lg:mt-0 lg:grid-cols-12 lg:gap-12">
         <aside className="hidden lg:col-span-3 lg:block">
           <div className="lg:sticky lg:top-32">
             <p className="eyebrow flex items-center gap-3">
@@ -112,7 +112,7 @@ export function ProcessChapters({ chapters }: { chapters: Chapter[] }) {
           </div>
         </aside>
 
-        <div className="space-y-16 sm:space-y-24 lg:col-span-9 lg:space-y-32">
+        <div className="space-y-12 sm:space-y-16 lg:col-span-9 lg:space-y-20">
           {chapters.map((c, i) => (
             <article
               key={c.n}
@@ -128,7 +128,7 @@ export function ProcessChapters({ chapters }: { chapters: Chapter[] }) {
                   <span className="gold-rule" aria-hidden />
                   Chapter {c.n}
                 </p>
-                <h2 className="mt-4 font-serif text-[34px] leading-[1.04] sm:mt-5 sm:text-[44px] lg:text-[56px]">
+                <h2 className="balance mt-4 font-serif text-[28px] leading-[1.08] sm:mt-5 sm:text-[36px] lg:text-[44px]">
                   <span className="text-gold-400/80">{c.n}.</span> {c.title}
                 </h2>
                 <p className="mt-3 font-sans text-[11px] uppercase tracking-eyebrow text-charcoal-300 sm:text-[12px]">
@@ -148,7 +148,7 @@ export function ProcessChapters({ chapters }: { chapters: Chapter[] }) {
               </div>
 
               <div>
-                <div className="relative aspect-[5/4] w-full overflow-hidden">
+                <div className="img-frame relative aspect-[5/4] w-full">
                   <Image
                     src={c.image}
                     alt=""
@@ -158,7 +158,7 @@ export function ProcessChapters({ chapters }: { chapters: Chapter[] }) {
                   />
                   <span className="absolute left-4 top-4 inline-flex items-center gap-2 bg-charcoal-500/85 px-2.5 py-1 font-sans text-[9px] uppercase tracking-eyebrow text-ivory sm:left-5 sm:top-5 sm:px-3 sm:py-1.5 sm:text-[10px]">
                     <span className="block h-1.5 w-1.5 rounded-full bg-gold-300" />
-                    Step {String(i + 1).padStart(2, "0")} · in motion
+                    Step {String(i + 1).padStart(2, "0")}
                   </span>
                 </div>
               </div>

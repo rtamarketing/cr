@@ -7,7 +7,6 @@ type Service = {
   image: string;
   imageAlt: string;
   href: string;
-  span?: "wide" | "tall" | "default";
 };
 
 const services: Service[] = [
@@ -15,19 +14,18 @@ const services: Service[] = [
     number: "01",
     title: "Kitchen Renovations",
     description:
-      "From a tired galley to the room your family lives in. Custom cabinetry, hand-picked stone, lighting that flatters everything you cook.",
-    image: "/images/project-modern-island.jpg",
-    imageAlt: "Modern kitchen with deep navy island, marble countertops and pendant lighting",
+      "From a tired galley to the room your family actually lives in. Custom cabinetry, hand-picked stone, and lighting that flatters everything you cook.",
+    image: "/images/projects/kitchens/kitchen-cooke-02.jpg",
+    imageAlt: "Custom kitchen with white cabinetry and stone counters by Creative Remodeling and Design",
     href: "/services/kitchen-renovations",
-    span: "tall",
   },
   {
     number: "02",
     title: "First-Floor Renovations",
     description:
-      "Open the wall, take down the dropped ceiling, and let the rooms breathe. We re-plan how the whole floor lives.",
-    image: "/images/project-marble-foyer.jpg",
-    imageAlt: "Bright two-story foyer with arched window, double doors and polished marble floor",
+      "Open the wall, take down the dropped ceiling, and let the rooms breathe. We rethink how the whole floor lives.",
+    image: "/images/projects/kitchens/kitchen-wagner-01.jpg",
+    imageAlt: "Open first-floor renovation with bright kitchen connecting to living space",
     href: "/services/first-floor",
   },
   {
@@ -35,17 +33,17 @@ const services: Service[] = [
     title: "Home Additions",
     description:
       "Sunroom, playroom, home office, dining room, garage. A new wing built so it looks like it always belonged.",
-    image: "/images/hero-kitchen-warm.jpg",
-    imageAlt: "Warm kitchen extension with custom millwork, granite counters and pendant lighting",
+    image: "/images/projects/additions/addition-tu-01.jpg",
+    imageAlt: "Seamless home addition matching the original architecture",
     href: "/services/home-additions",
   },
   {
     number: "04",
     title: "Basement Remodeling",
     description:
-      "Dry, warm, finished. A floor of usable square footage that doesn\u2019t feel like a basement when you\u2019re standing in it.",
-    image: "/images/project-bathroom.jpg",
-    imageAlt: "Finished interior space with marble tile, modern fixtures and warm lighting",
+      "Dry, warm, finished. A floor of usable square footage that does not feel like a basement when you are standing in it.",
+    image: "/images/projects/basements/basement-vogel-01.jpg",
+    imageAlt: "Finished basement with built-in millwork and warm lighting",
     href: "/services/basement",
   },
   {
@@ -53,36 +51,36 @@ const services: Service[] = [
     title: "Roofing",
     description:
       "Architectural shingle, copper detailing, full tear-off and replacement. Built to outlast the next two owners.",
-    image: "/images/project-marble-foyer.jpg",
-    imageAlt: "Architectural detailing on a custom-built home",
+    image: "/images/projects/exteriors/exterior-cohen-01.jpg",
+    imageAlt: "Architectural roofing detail on a finished home",
     href: "/services/roofing",
   },
 ];
 
 export function ServicesPreview() {
   return (
-    <section id="services" aria-labelledby="services-heading" className="bg-ivory-200/40 py-16 sm:py-24 lg:py-32">
+    <section id="services" aria-labelledby="services-heading" className="bg-ivory-200/40 py-12 sm:py-20 lg:py-24">
       <div className="container-site">
-        <div className="grid items-end gap-7 sm:gap-8 lg:grid-cols-12 lg:gap-16">
+        <div className="grid items-end gap-6 sm:gap-7 lg:grid-cols-12 lg:gap-12">
           <header className="lg:col-span-7">
             <p className="eyebrow flex items-center gap-3">
               <span className="gold-rule" aria-hidden />
               What We Build
             </p>
-            <h2 id="services-heading" className="mt-5 text-[32px] leading-[1.05] sm:mt-6 sm:text-[44px] lg:text-[52px]">
+            <h2 id="services-heading" className="balance mt-4 text-[28px] leading-[1.08] sm:mt-5 sm:text-[40px] lg:text-[48px]">
               Larger projects, <span className="italic text-gold-400">handled in full.</span>
             </h2>
           </header>
           <p className="font-sans text-[15px] leading-[1.7] text-charcoal-300 sm:text-[16px] sm:leading-[1.75] lg:col-span-5">
-            We focus on the rooms families spend their lives in — kitchens, additions, whole first floors. Every project is drawn at our table, modeled in 3D in our showroom, and built by the same crew that signed for the materials.
+            We focus on the rooms families spend their lives in. Kitchens, additions, whole first floors. Every project is drawn at our table, modeled in 3D in our showroom, and built by the same crew that signed for the materials.
           </p>
         </div>
 
-        <div className="mt-12 grid grid-cols-1 gap-4 sm:mt-14 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3 lg:gap-6">
+        <div className="mt-10 grid grid-cols-1 gap-4 sm:mt-12 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3 lg:gap-6">
           {services.map((service) => (
             <article
               key={service.title}
-              className="group relative flex flex-col overflow-hidden border border-charcoal-100/60 bg-ivory transition-colors hover:bg-ivory-200/40"
+              className="group relative flex flex-col overflow-hidden border border-charcoal-100/60 bg-ivory shadow-soft transition-shadow duration-500 hover:shadow-soft-lg"
             >
               <div className="relative aspect-[4/3] w-full overflow-hidden">
                 <Image
@@ -96,7 +94,7 @@ export function ServicesPreview() {
                   / {service.number}
                 </span>
               </div>
-              <div className="flex flex-1 flex-col gap-3 px-5 pb-6 pt-5 sm:px-6 sm:pb-7">
+              <div className="flex flex-1 flex-col gap-3 px-5 pb-5 pt-4 sm:px-6 sm:pb-6">
                 <h3 className="font-serif text-[22px] leading-tight text-charcoal-500">
                   {service.title}
                 </h3>
@@ -119,19 +117,19 @@ export function ServicesPreview() {
           <a
             href="/services"
             aria-label="View all services"
-            className="group relative flex flex-col justify-between border border-charcoal-100/60 bg-ivory-200/50 px-6 py-7 transition-colors hover:bg-ivory-200/80 sm:px-7 sm:py-8"
+            className="group relative flex flex-col justify-between border border-charcoal-100/60 bg-ivory-200/50 px-6 py-6 transition-colors hover:bg-ivory-200/80 sm:px-7 sm:py-7"
           >
             <p className="eyebrow flex items-center gap-3">
               <span className="gold-rule" aria-hidden />
               The Full Catalog
             </p>
-            <div className="mt-10 sm:mt-14">
-              <h3 className="font-serif text-[24px] leading-tight text-charcoal-500 sm:text-[28px]">
+            <div className="mt-8 sm:mt-10">
+              <h3 className="font-serif text-[24px] leading-tight text-charcoal-500 sm:text-[26px]">
                 See every renovation
                 <br />
-                <span className="italic text-gold-400">we&rsquo;re built for.</span>
+                <span className="italic text-gold-400">we are built for.</span>
               </h3>
-              <span className="mt-6 inline-flex items-center gap-2 font-sans text-[12px] uppercase tracking-eyebrow text-charcoal-500 transition-colors group-hover:text-gold-400 sm:mt-7">
+              <span className="mt-5 inline-flex items-center gap-2 font-sans text-[12px] uppercase tracking-eyebrow text-charcoal-500 transition-colors group-hover:text-gold-400 sm:mt-6">
                 <span className="border-b border-gold-400 pb-1">View all services</span>
                 <svg width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden>
                   <path d="M1 5h12m0 0L9 1m4 4l-4 4" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />

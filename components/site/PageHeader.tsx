@@ -32,7 +32,7 @@ export function PageHeader({
     >
       {image && (
         <>
-          <div className="absolute inset-0 -z-10">
+          <div className="img-frame absolute inset-0 -z-10 border-0">
             <Image src={image.src} alt={image.alt} fill className="object-cover" priority />
           </div>
           <div
@@ -46,7 +46,7 @@ export function PageHeader({
         </>
       )}
 
-      <div className={`container-site py-16 sm:py-20 lg:py-28 ${align === "center" ? "text-center" : ""}`}>
+      <div className={`container-site py-12 sm:py-16 lg:py-20 ${align === "center" ? "text-center" : ""}`}>
         {crumbs && crumbs.length > 0 && (
           <nav aria-label="Breadcrumb" className="mb-6 sm:mb-8">
             <ol className={`flex flex-wrap items-center gap-2 font-sans text-[11px] uppercase tracking-eyebrow ${isDark ? "text-ivory/60" : "text-charcoal-300"} ${align === "center" ? "justify-center" : ""}`}>
@@ -74,7 +74,7 @@ export function PageHeader({
 
         <h1
           id="page-title"
-          className={`mt-5 max-w-4xl break-words text-[32px] leading-[1.04] sm:mt-6 sm:text-[48px] lg:text-[60px] xl:text-[72px] ${align === "center" ? "mx-auto" : ""} ${isDark ? "text-ivory" : ""}`}
+          className={`balance mt-4 max-w-3xl break-words text-[28px] leading-[1.1] sm:mt-5 sm:text-[40px] lg:text-[52px] xl:text-[60px] ${align === "center" ? "mx-auto" : ""} ${isDark ? "text-ivory" : ""}`}
         >
           {title}
         </h1>
