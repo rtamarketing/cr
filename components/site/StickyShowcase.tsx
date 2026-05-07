@@ -64,21 +64,16 @@ export function StickyShowcase() {
       className="relative bg-charcoal-500 text-ivory"
     >
       <div className="container-site pt-12 sm:pt-20 lg:pt-24">
-        <div className="grid items-end gap-6 lg:grid-cols-12 lg:gap-12">
-          <div className="lg:col-span-7">
-            <p className="eyebrow flex items-center gap-3 text-ivory/70">
-              <span className="block h-px w-12 bg-gold-300" aria-hidden />
-              How We Work
-            </p>
-            <h2 id="showcase-heading" className="balance mt-4 font-serif text-[28px] leading-[1.08] text-ivory sm:mt-5 sm:text-[40px] lg:text-[48px]">
-              One project. <span className="italic text-gold-200">Four chapters.</span>
-              <br />
-              <span className="text-ivory">Zero handoffs.</span>
-            </h2>
-          </div>
-          <p className="max-w-md font-sans text-[15px] leading-[1.7] text-ivory/70 sm:text-[16px] lg:col-span-5">
-            Scroll through the four phases of a Creative Remodeling project, the way they actually unfold in your home.
+        <div className="max-w-3xl">
+          <p className="eyebrow flex items-center gap-3 text-ivory/70">
+            <span className="block h-px w-12 bg-gold-300" aria-hidden />
+            How We Work
           </p>
+          <h2 id="showcase-heading" className="balance mt-4 font-serif text-[28px] leading-[1.08] text-ivory sm:mt-5 sm:text-[40px] lg:text-[48px]">
+            One project. <span className="italic text-gold-200">Four chapters.</span>
+            <br />
+            <span className="text-ivory">Zero handoffs.</span>
+          </h2>
         </div>
       </div>
 
