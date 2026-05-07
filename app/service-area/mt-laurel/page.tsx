@@ -4,7 +4,7 @@ import LocationTemplate from "@/components/site/LocationTemplate";
 export const metadata: Metadata = {
   title: "Mt Laurel, NJ. Design-Build Renovations",
   description:
-    "Whole-home renovations and additions in Mt Laurel, NJ. By Creative Remodeling and Design, the third-generation design-build firm headquartered in Cherry Hill.",
+    "Whole-home renovations and additions in Mt Laurel, NJ. Older split-levels and colonials near Laurel Acres Park, newer construction near Ramblewood Farms, and homes around Spencer Park and Elbo Park.",
   alternates: { canonical: "/service-area/mt-laurel" },
 };
 
@@ -21,7 +21,7 @@ export default function MtLaurelPage() {
             <span className="italic text-gold-400">when the whole home is ready.</span>
           </>
         ),
-        lede: "Mt Laurel sits at the edge of our regular service radius. The work that brings us out here tends to be larger. Whole-home renovations, additions and re-roofs on homes that have outgrown their original plan.",
+        lede: "Mt Laurel Township has a wide mix of home styles, from older split-levels and colonials in the neighborhoods near Laurel Acres Park to newer construction closer to Ramblewood Farms. We renovate kitchens throughout the township, including homes around Spencer Park and Elbo Park.",
         image: "/images/projects/additions/addition-tu-02.jpg",
         imageAlt: "A whole-home renovation in Mt Laurel, NJ",
       }}
@@ -34,31 +34,31 @@ export default function MtLaurelPage() {
           </>
         ),
         paragraphs: [
+          "Each era of Mt Laurel home brings its own challenges. Load-bearing walls in unexpected places, older plumbing stacks, tight galley layouts, and closed-off floor plans that no longer suit the way families live today. We plan for all of it.",
           "The Mt Laurel calls we get usually start as a kitchen and become whole-home conversations by the second meeting. Often there is a primary-suite addition on the back, a redrawn first floor, and a re-roof scheduled in the same year.",
-          "We approach those bigger briefs the same way we approach a kitchen. Drawn first, modeled in 3D, every trade scoped before demo. The advantage of taking it all at once is that the materials and the trim profiles line up across the whole home, so the finish reads as one project, not five.",
           "Mt Laurel is a thirty-minute run from the studio. The crew is on site daily, the project manager is there every working day, and we run the same schedule and clean-up cadence we would run on a Cherry Hill build.",
         ],
       }}
       housingStock={[
         {
-          title: "Larkin, Mews and Holiday Village",
-          body: "1980s and 90s Colonials. Whole-floor redesigns, kitchen, family and foyer drawn together.",
+          title: "Laurel Acres Park area",
+          body: "Older split-levels and colonials. Whole-floor redesigns, kitchen, family and foyer drawn together.",
         },
         {
-          title: "Larchmont and Saddle Brook",
-          body: "Mature subdivisions on bigger lots. Common briefs: primary-suite additions, sunroom additions, new garage with bonus space above.",
-        },
-        {
-          title: "Greentree and Country Pointe",
-          body: "Larger custom builds. Whole-home renovation and exterior re-finish frequently scheduled together.",
-        },
-        {
-          title: "Birchfield",
+          title: "Ramblewood Farms",
           body: "Newer construction with strong bones. Kitchen, first-floor and primary-suite work to bring finish to a higher standard.",
         },
         {
+          title: "Spencer Park neighborhoods",
+          body: "Mature subdivisions on bigger lots. Common briefs: primary-suite additions, sunroom additions, new garage with bonus space above.",
+        },
+        {
+          title: "Elbo Park area",
+          body: "Established family neighborhoods. Whole-home renovations and exterior re-finish frequently scheduled together.",
+        },
+        {
           title: "Centerton area homes",
-          body: "Older homes on larger parcels. Additions, full re-roofs, and exterior trim work.",
+          body: "Older homes on larger parcels. Additions, full re-roofs, and exterior trim work coordinated as one project.",
         },
         {
           title: "Townhomes off Briggs and Hartford",
@@ -97,6 +97,20 @@ export default function MtLaurelPage() {
         ),
         body: "If you are thinking about Mt Laurel work, our advice on the first call is almost always the same. Bring us the whole brief. Even if you only intend to do part of it now, drawing the full home up front means phase two does not fight phase one.",
       }}
+      faqs={[
+        {
+          q: "Do I need permits for a kitchen remodel in Mt Laurel Township?",
+          a: "Most kitchen projects that involve plumbing, electrical, structural changes, or gas work require permits through Mt Laurel Township. Cosmetic-only work sometimes does not. We handle the permit process for you as part of our project management.",
+        },
+        {
+          q: "What is the difference between a design-build firm and a regular contractor?",
+          a: "A standard contractor typically builds from plans someone else created, which can mean gaps between what you imagined and what gets built. A design-build firm like ours brings design, material selection, and construction together under one roof.",
+        },
+        {
+          q: "What other projects do you work on besides kitchens?",
+          a: "While kitchen renovations are one of our flagship offerings, we also handle first-floor additions, large-scale whole-home design-build projects, basements, and roofing for homeowners across Mt Laurel and the surrounding area.",
+        },
+      ]}
       otherTowns={[
         { name: "Cherry Hill", href: "/service-area/cherry-hill" },
         { name: "Voorhees", href: "/service-area/voorhees" },

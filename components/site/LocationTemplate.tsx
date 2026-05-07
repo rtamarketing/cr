@@ -22,11 +22,12 @@ export type LocationTemplateProps = {
     body: string;
     quote?: { text: string; attribution: string };
   };
+  faqs?: { q: string; a: string }[];
   otherTowns: { name: string; href: string }[];
 };
 
 export function LocationTemplate(props: LocationTemplateProps) {
-  const { town, hero, intro, housingStock, popularServices, closing, otherTowns } = props;
+  const { town, hero, intro, housingStock, popularServices, closing, faqs, otherTowns } = props;
 
   return (
     <>
@@ -136,6 +137,36 @@ export function LocationTemplate(props: LocationTemplateProps) {
           </ul>
         </div>
       </section>
+
+      {faqs && faqs.length > 0 && (
+        <section className="container-site py-12 sm:py-20 lg:py-24">
+          <div className="grid gap-8 sm:gap-10 lg:grid-cols-12 lg:gap-12">
+            <header className="lg:col-span-4">
+              <p className="eyebrow flex items-center gap-3">
+                <span className="gold-rule" aria-hidden />
+                Asked, Answered
+              </p>
+              <h2 className="balance mt-4 text-[26px] leading-[1.08] sm:mt-5 sm:text-[34px] lg:text-[40px]">
+                {town} questions,
+                <br />
+                <span className="italic text-gold-400">answered.</span>
+              </h2>
+            </header>
+            <dl className="lg:col-span-8">
+              {faqs.map((faq, i) => (
+                <div key={i} data-reveal data-reveal-delay={i * 80} className="border-t border-charcoal-100/60 py-5 first:border-t-0 first:pt-0 sm:py-6">
+                  <dt className="font-serif text-[18px] leading-tight text-charcoal-500 sm:text-[20px]">
+                    {faq.q}
+                  </dt>
+                  <dd className="mt-2 font-sans text-[14px] leading-[1.7] text-charcoal-300 sm:text-[15px]">
+                    {faq.a}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        </section>
+      )}
 
       <section className="bg-charcoal-500 text-ivory">
         <div className="container-site grid items-center gap-8 py-12 sm:gap-10 sm:py-20 lg:grid-cols-12 lg:gap-12 lg:py-24">

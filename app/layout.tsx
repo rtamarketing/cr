@@ -6,6 +6,7 @@ import Header from "@/components/site/Header";
 import Footer from "@/components/site/Footer";
 import RevealOnScroll from "@/components/ui/RevealOnScroll";
 import CursorSpotlight from "@/components/ui/CursorSpotlight";
+import ScrollProgress from "@/components/ui/ScrollProgress";
 
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
@@ -99,6 +100,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         >
           Skip to main content
         </a>
+        <ScrollProgress />
         <CursorSpotlight />
         <TopBar />
         <Header />

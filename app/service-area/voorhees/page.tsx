@@ -4,7 +4,7 @@ import LocationTemplate from "@/components/site/LocationTemplate";
 export const metadata: Metadata = {
   title: "Voorhees, NJ. Design-Build Renovations",
   description:
-    "Creative Remodeling and Design serves Voorhees, NJ from our Cherry Hill studio. Kitchen, first-floor, addition and basement projects across Voorhees neighborhoods.",
+    "Creative Remodeling and Design serves Voorhees Township from our Cherry Hill studio. Kitchens, first-floor and addition projects across The Ritz Center area, Lake Hazel, Brooke Mulford Pond and surrounding neighborhoods.",
   alternates: { canonical: "/service-area/voorhees" },
 };
 
@@ -21,7 +21,7 @@ export default function VoorheesPage() {
             <span className="italic text-gold-400">other half of our hometown.</span>
           </>
         ),
-        lede: "Cherry Hill and Voorhees blur into each other on the map and on our schedule. We have been working both sides of Route 73 for as long as the studio has existed. If you have seen one of our trucks recently, there is a good chance it was on Eagle Plaza Way or somewhere off Burnt Mill Road.",
+        lede: "Cherry Hill and Voorhees blur into each other on the map and on our schedule. We work with homeowners across the township, from the streets near The Ritz Center and the neighborhoods close to Sandpiper Drive Playground, to the communities around Lake Hazel and the quieter pockets near Brooke Mulford Pond.",
         image: "/images/projects/kitchens/kitchen-silvestri-01.jpg",
         imageAlt: "A renovated kitchen in a Voorhees, NJ home",
       }}
@@ -34,35 +34,35 @@ export default function VoorheesPage() {
           </>
         ),
         paragraphs: [
-          "Voorhees was built later than most of Cherry Hill. The dominant housing stock is 1980s and 1990s. Large Colonials and Tudors on bigger lots, often with two-story foyers, formal dining and living rooms that nobody actually uses, and kitchens that were drawn before the open-plan kitchen was a thing.",
-          "Our most common Voorhees project is the conversion of that frozen formal layout into a floor that actually lives. The kitchen comes forward. The dining room becomes a flex space. A homework room, a second office, a music room. The family room opens up so the kids can be heard from the kitchen. The foyer comes off its pedestal.",
+          "Voorhees is a mix of established colonials, townhomes, and newer construction, and every style calls for a slightly different approach to kitchen design. Most homes here were drawn before the open-plan kitchen was a thing. Sealed-off kitchens, formal dining and living rooms that nobody actually uses, and family rooms with a wall in the wrong place.",
+          "Our most common Voorhees project is the conversion of that frozen formal layout into a floor that actually lives. The kitchen comes forward. The dining room becomes a flex space. A homework room, a second office, a music room. The family room opens up so the kids can be heard from the kitchen.",
           "Voorhees is a fifteen-minute run from the studio. We are on site daily, and the showroom in Cherry Hill is a quick drive when you want to feel a slab in person.",
         ],
       }}
       housingStock={[
         {
-          title: "1980s Tudors and Colonials",
-          body: "Big bones, dated kitchens. Most start as a kitchen project and become first-floor projects by the second meeting.",
+          title: "Streets near The Ritz Center",
+          body: "Established colonials with sealed-off kitchens. Most start as a kitchen project and become first-floor projects by the second meeting.",
         },
         {
-          title: "Two-story foyer Colonials",
-          body: "We rethink the foyer as part of the first floor. New staircase profile, redrawn sight-lines, sometimes a complete trim rebuild.",
+          title: "Sandpiper Drive Playground area",
+          body: "Family neighborhoods where opening the kitchen to the family room is the most-asked move. Often paired with mudroom and back-door reworks.",
         },
         {
-          title: "Centennial Mill and Sturbridge Lakes",
-          body: "1990s subdivisions with great lots. Common briefs: opening the kitchen, primary-suite additions, finished basements.",
+          title: "Lake Hazel community",
+          body: "Larger lots and bigger homes. Common briefs: primary-suite additions, sunroom additions, finished basements with media and guest zones.",
         },
         {
-          title: "Echelon Lake area",
-          body: "Older mid-century homes on bigger parcels. Roofs in need of full tear-offs, kitchens drawn for a different decade.",
+          title: "Brooke Mulford Pond pockets",
+          body: "Quieter mature neighborhoods. Whole-home renovations and additions tied into existing rooflines.",
         },
         {
-          title: "Pheasant Run and The Hunt area",
-          body: "Larger custom builds where the brief is whole-home renovation or a sympathetic primary-suite addition tied into an existing roof.",
+          title: "Townhomes across Voorhees",
+          body: "Compact kitchens that punch above their square footage with custom cabinetry, panel-ready appliances and clever storage.",
         },
         {
-          title: "Townhomes in Centennial and Brittany",
-          body: "Small-footprint kitchens that punch above their square footage with custom cabinetry, panel-ready appliances and clever storage.",
+          title: "Newer custom builds",
+          body: "Selective millwork and finish upgrades on post-2000 homes whose layout works but whose finish has plateaued.",
         },
       ]}
       popularServices={[
@@ -101,6 +101,20 @@ export default function VoorheesPage() {
           attribution: "Bill W., Voorhees, NJ",
         },
       }}
+      faqs={[
+        {
+          q: "Do I need a permit for a kitchen renovation in Voorhees Township?",
+          a: "Most significant kitchen renovations that involve plumbing, electrical, or structural changes require permits through Voorhees Township. We manage that paperwork as part of our project management service so you do not have to navigate it alone.",
+        },
+        {
+          q: "Will you help me pick cabinets, counters, and finishes?",
+          a: "Absolutely. That is one of the biggest reasons clients choose a design-build firm. You meet with our designer at the Cherry Hill showroom, see everything in person, and finalize selections with expert guidance. No running from store to store.",
+        },
+        {
+          q: "How do I get started?",
+          a: "The best first step is scheduling a consultation at our Cherry Hill design showroom so you can see materials, meet the team, and begin the 3D design conversation.",
+        },
+      ]}
       otherTowns={[
         { name: "Cherry Hill", href: "/service-area/cherry-hill" },
         { name: "Moorestown", href: "/service-area/moorestown" },

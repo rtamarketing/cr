@@ -4,7 +4,7 @@ import LocationTemplate from "@/components/site/LocationTemplate";
 export const metadata: Metadata = {
   title: "Marlton, NJ. Design-Build Renovations",
   description:
-    "Kitchen, first-floor and addition projects in Marlton (Evesham Township), NJ. By Creative Remodeling and Design, the third-generation design-build firm in Cherry Hill.",
+    "Kitchen, first-floor and addition projects in Marlton (Evesham Township), NJ. Established neighborhoods near Evesboro Downs, Black Run Preserve, and the Heritage Park area.",
   alternates: { canonical: "/service-area/marlton" },
 };
 
@@ -21,9 +21,9 @@ export default function MarltonPage() {
             <span className="italic text-gold-400">our most-drawn floor plan.</span>
           </>
         ),
-        lede: "Marlton, in Evesham Township, sits twenty minutes from the studio and is one of the towns we get the most kitchen and first-floor calls from. Mature subdivisions, great bones, and a generation of homeowners ready to rethink a layout that has not changed since the original closing.",
+        lede: "Marlton sits at the heart of Evesham Township, and we know the area well. From the established neighborhoods near Evesboro Downs to the wooded edges around Black Run Preserve, the housing stock varies widely. We are also familiar with the newer developments near Heritage Park and the building styles documented by the Evesham Historical Society.",
         image: "/images/projects/kitchens/kitchen-cooke-03.jpg",
-        imageAlt: "A warm kitchen with custom cabinetry and pendant lighting in Marlton, NJ",
+        imageAlt: "A warm kitchen with custom cabinetry in a Marlton, NJ home",
       }}
       intro={{
         headline: (
@@ -34,35 +34,35 @@ export default function MarltonPage() {
           </>
         ),
         paragraphs: [
-          "The Marlton subdivisions of the 80s and 90s were drawn for a different generation. Sealed-off kitchens, formal dining rooms that nobody eats in, family rooms with a wall in the wrong place. Twenty years on, those rooms are ready to be rethought.",
+          "Some of the homes near Evesboro Downs are mid-century builds with closed-off layouts that feel cramped by today's standards. The newer constructions closer to Heritage Park often have open layouts but builder-grade finishes that start to feel generic after a few years. We handle both, and everything in between.",
           "Our most common Marlton brief is a kitchen and family room redesign. That means opening the kitchen wall, redrawing sight-lines into the family room, often re-doing the back door and mudroom along the way. We finish with one continuous hardwood floor and one trim profile so the floor reads as a single floor.",
           "Marlton clients tend to have a strong sense of what they want. We come into the first meeting with drawings, options and trade-offs. Not a sales pitch.",
         ],
       }}
       housingStock={[
         {
-          title: "Kings Grant and Heritage Village",
-          body: "1980s Colonials with sealed-off kitchens. Almost universally the project is a kitchen and family-room redesign.",
+          title: "Evesboro Downs neighborhoods",
+          body: "Mid-century builds with closed-off layouts. Almost universally the project is a kitchen and family-room redesign with a wall opened to the dining area.",
         },
         {
-          title: "Sanctuary and Sturbridge",
-          body: "1990s subdivisions with two-story foyers. Foyer and first-floor re-trim, kitchen open-up, often a primary-suite addition later.",
+          title: "Heritage Park area",
+          body: "Newer construction with open layouts but builder-grade finishes. Selective re-trim, kitchen redesign, and millwork upgrades to bring the home to a higher standard.",
         },
         {
-          title: "Crispin Square and Marlton Lakes",
-          body: "Older homes on great lots. Whole-home renovations and additions tied into existing rooflines.",
+          title: "Black Run Preserve edges",
+          body: "Wooded lots and larger homes. Whole-home renovations and additions tied into existing rooflines. Sympathetic to the natural setting.",
         },
         {
-          title: "Tarnsfield and Greentree",
-          body: "Mid-sized Colonials. Kitchen and first-floor with a basement finish in year two is a common two-phase brief.",
-        },
-        {
-          title: "Newer custom builds near Brookfield",
-          body: "Selective millwork and finish upgrades on post-2000 homes whose layout works but whose finish has plateaued.",
+          title: "Established Marlton subdivisions",
+          body: "1980s and 90s Colonials. Whole-floor redesigns drawn around a new central kitchen with a primary-suite addition often added in year two.",
         },
         {
           title: "Townhomes near 70 and 73",
           body: "Compact kitchen and bath work inside larger projects, custom cabinetry where every inch is fought for.",
+        },
+        {
+          title: "Custom builds across Evesham",
+          body: "Larger custom homes where the brief is whole-home renovation or a sympathetic primary-suite addition.",
         },
       ]}
       popularServices={[
@@ -101,6 +101,24 @@ export default function MarltonPage() {
           attribution: "Merideth Dautel, Marlton, NJ",
         },
       }}
+      faqs={[
+        {
+          q: "Do I need permits for a kitchen renovation in Evesham Township?",
+          a: "Yes, most kitchen renovations in Marlton require permits, especially if you are moving plumbing, electrical, or load-bearing walls. We handle the permit process with Evesham Township as part of our project management.",
+        },
+        {
+          q: "What is the benefit of using a design-build firm over a designer plus a separate contractor?",
+          a: "One team, one contract, one point of accountability. You avoid the common problem of a beautiful design that the contractor later says is not buildable, or a contractor blaming the designer when something does not fit. We design what we build and build what we design.",
+        },
+        {
+          q: "What areas do you serve besides Marlton?",
+          a: "We serve Marlton and the rest of Evesham Township, along with Cherry Hill, Voorhees, Moorestown, and nearby South Jersey communities.",
+        },
+        {
+          q: "How do I get started?",
+          a: "The first step is a consultation at our Cabinet Design Center in Cherry Hill. You can schedule through our website or reach out to our team directly.",
+        },
+      ]}
       otherTowns={[
         { name: "Cherry Hill", href: "/service-area/cherry-hill" },
         { name: "Voorhees", href: "/service-area/voorhees" },

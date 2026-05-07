@@ -6,6 +6,9 @@ import ServicesPreview from "@/components/site/ServicesPreview";
 import WhyUs from "@/components/site/WhyUs";
 import FeaturedProject from "@/components/site/FeaturedProject";
 import MaterialsPalette from "@/components/site/MaterialsPalette";
+import ImageMarquee from "@/components/site/ImageMarquee";
+import ImageMosaic from "@/components/site/ImageMosaic";
+import StickyShowcase from "@/components/site/StickyShowcase";
 import ProcessPreview from "@/components/site/ProcessPreview";
 import Testimonials from "@/components/site/Testimonials";
 import ServiceArea from "@/components/site/ServiceArea";
@@ -16,12 +19,15 @@ export default function HomePage() {
   return (
     <>
       <Hero />
+      <ImageMarquee />
       <RecognitionMarquee />
       <TrustStrip />
       <DesignBuildDifference />
       <ServicesPreview />
+      <ImageMosaic />
       <WhyUs />
       <FeaturedProject />
+      <StickyShowcase />
       <MaterialsPalette />
       <ProcessPreview />
       <Testimonials />

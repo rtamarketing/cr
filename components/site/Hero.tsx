@@ -4,6 +4,7 @@ import Image from "next/image";
 import { useEffect, useRef } from "react";
 import Reveal from "@/components/ui/Reveal";
 import Counter from "@/components/ui/Counter";
+import MagneticButton from "@/components/ui/MagneticButton";
 
 export function Hero() {
   const imageRef = useRef<HTMLDivElement | null>(null);
@@ -75,9 +76,9 @@ export function Hero() {
 
           <Reveal delay={300}>
             <div className="mt-7 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:items-center">
-              <a href="/contact" className="btn-primary glow-pulse w-full sm:w-auto">
-                Schedule a Showroom Visit
-              </a>
+              <MagneticButton href="/contact" className="w-full sm:w-auto" strength={0.18}>
+                <span className="btn-primary glow-pulse w-full sm:w-auto">Schedule a Showroom Visit</span>
+              </MagneticButton>
               <a href="#featured" className="btn-ghost self-start sm:self-center">
                 See Recent Work
                 <svg width="18" height="10" viewBox="0 0 18 10" fill="none" aria-hidden>

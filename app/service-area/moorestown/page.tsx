@@ -4,7 +4,7 @@ import LocationTemplate from "@/components/site/LocationTemplate";
 export const metadata: Metadata = {
   title: "Moorestown, NJ. Design-Build Renovations",
   description:
-    "Period-correct renovations and additions in Moorestown, NJ. Historic homes drawn carefully so the original character holds.",
+    "Period-correct renovations and additions in Moorestown, NJ. Historic homes near Boundary Creek, Esther Yanai Preserve, Little Woods on the Rancocas, and Swede Run Fields, drawn carefully so the original character holds.",
   alternates: { canonical: "/service-area/moorestown" },
 };
 
@@ -21,9 +21,9 @@ export default function MoorestownPage() {
             <span className="italic text-gold-400">a quieter hand.</span>
           </>
         ),
-        lede: "Moorestown is a town where architectural character carries real weight. Mature landscapes, period homes, and a deep respect for how renovations relate to original architecture are all part of the conversation before a single sketch is drawn. We approach Moorestown projects the way the town rewards. Working with the building rather than against it.",
+        lede: "Moorestown has a great mix of historic homes, mid-century properties, and newer builds, and every style needs a slightly different approach. Our team has worked on homes near Boundary Creek Natural Resource Area, on quiet streets close to the Esther Yanai Preserve, and in communities near Little Woods on the Rancocas and Swede Run Fields and Dog Park.",
         image: "/images/projects/kitchens/kitchen-silvestri-04.jpg",
-        imageAlt: "A refined Moorestown home exterior with period-correct trim",
+        imageAlt: "A refined Moorestown home interior with period-correct trim",
       }}
       intro={{
         headline: (
@@ -36,33 +36,33 @@ export default function MoorestownPage() {
         paragraphs: [
           "A bad addition on a Moorestown Victorian is visible from across the street. So is a kitchen rebuilt without thinking about how it sits in a 1920s Colonial, or a roof replacement that ignored the original pitch.",
           "We start every Moorestown project with the original drawings if we can find them, the original trim profiles if we can match them, and a careful read of what the home was originally built to be. Then we draw the new work to honor that. Not to imitate it, but to belong with it.",
-          "Where the home is younger or the brief is broader, we open the conversation up. Moorestown also has a great inventory of 1990s and 2000s Colonials whose rooms are ready to be rethought.",
+          "A kitchen in a century-old home has different framing, electrical, and structural considerations than one in a home built twenty years ago, and we plan for both.",
         ],
       }}
       housingStock={[
         {
-          title: "Center Street and Main Street homes",
-          body: "Late 1800s and early 1900s homes with original millwork. Renovations here protect the original character. Period trim, plaster repair, narrow-plank floors.",
+          title: "Boundary Creek Natural Resource Area",
+          body: "Mature homes on quiet streets. Renovations here protect the original character. Period trim, plaster repair, narrow-plank floors.",
         },
         {
-          title: "Stanwick Road and Westfield Road",
-          body: "Mid-century homes with strong bones. Common briefs: kitchen redesigns, sympathetic additions tied into the existing rooflines, full-tear-off architectural roofing.",
+          title: "Esther Yanai Preserve neighborhood",
+          body: "Mid-century homes with strong bones. Common briefs: kitchen redesigns, sympathetic additions tied into existing rooflines, full-tear-off architectural roofing.",
         },
         {
-          title: "1990s and 2000s Colonials",
+          title: "Little Woods on the Rancocas",
           body: "Larger Colonials where the layout is fine but the finish has plateaued. Often a kitchen redesign plus first-floor refresh.",
         },
         {
-          title: "Custom homes near Strawbridge Lake",
-          body: "Whole-home renovations and primary-suite additions on larger parcels. Roof, exterior trim, interior finish all coordinated.",
+          title: "Swede Run Fields and Dog Park area",
+          body: "Newer construction and family neighborhoods. Selective trim, millwork and kitchen work to bring the home to a higher finish standard.",
         },
         {
-          title: "Lenola area homes",
+          title: "Center Street and Main Street",
+          body: "Late 1800s and early 1900s homes with original millwork. Whole-home renovations that protect what should be protected and rebuild what should not.",
+        },
+        {
+          title: "Older neighborhoods east of Lenola",
           body: "Mid-century capes and ranches with original kitchens. We open them up where the structure allows, hold the rooms where the bones are good.",
-        },
-        {
-          title: "Newer construction off East Main",
-          body: "Recent builds where the brief is selective trim, millwork and kitchen work to bring the home to a higher finish standard.",
         },
       ]}
       popularServices={[
@@ -97,6 +97,24 @@ export default function MoorestownPage() {
         ),
         body: "If your home has any age on it, the first conversation is about how to add value without erasing the character. We will tell you which parts of the original we would preserve, which we would rebuild, and where we would draw the line.",
       }}
+      faqs={[
+        {
+          q: "Do I need a permit for a kitchen remodel in Moorestown?",
+          a: "In most cases, yes. Moorestown Township typically requires permits for work involving plumbing, electrical, structural changes, or gas line relocation. We handle permit coordination as part of our project management.",
+        },
+        {
+          q: "What is the difference between a design-build firm and a regular contractor?",
+          a: "A regular contractor builds from plans drawn by someone else. A design-build firm handles both the design and the construction in one place. That means fewer miscommunications, one accountable team, and a smoother project overall.",
+        },
+        {
+          q: "Will I see my kitchen before construction begins?",
+          a: "Yes. We use 3D design software at our Cabinet Design Center showroom so you can walk through your future kitchen virtually. You will see cabinets, counters, layout, and finishes together before any materials are ordered.",
+        },
+        {
+          q: "Do you only do kitchens?",
+          a: "Kitchens are one of our most requested projects, and we also take on first-floor additions, whole-home design-build projects, basements, and roofing.",
+        },
+      ]}
       otherTowns={[
         { name: "Cherry Hill", href: "/service-area/cherry-hill" },
         { name: "Voorhees", href: "/service-area/voorhees" },

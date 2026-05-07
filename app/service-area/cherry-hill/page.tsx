@@ -4,7 +4,7 @@ import LocationTemplate from "@/components/site/LocationTemplate";
 export const metadata: Metadata = {
   title: "Cherry Hill, NJ. Design-Build Renovations",
   description:
-    "Creative Remodeling and Design is headquartered in Cherry Hill, NJ. Kitchen, first-floor and addition projects across Old Cherry Hill, Erlton, Barclay, Kingston Estates and Wexford Leas.",
+    "Creative Remodeling and Design is headquartered in Cherry Hill, NJ. Kitchen, first-floor and addition projects across the Cherry Hill Mall corridor, Wallworth Pond, Kresson Trails, Cherry Valley Park and surrounding neighborhoods.",
   alternates: { canonical: "/service-area/cherry-hill" },
 };
 
@@ -21,7 +21,7 @@ export default function CherryHillPage() {
             <span className="italic text-gold-400">Two decades of building here.</span>
           </>
         ),
-        lede: "Our office and showroom sit in the middle of Cherry Hill. We have drawn kitchens in Erlton, Barclay, Kingston Estates, Wexford Leas, Woodcrest and Old Cherry Hill. The crew is local, the materials are local, and Joe knows the back roads better than your GPS.",
+        lede: "Our office and showroom sit in the middle of Cherry Hill. We have drawn kitchens near the Cherry Hill Mall corridor, around Wallworth Pond, on the quieter streets near Kresson Trails, and over by Cherry Valley Park. The crew is local, the materials are local, and Joe knows the back roads better than your GPS.",
         image: "/images/projects/kitchens/kitchen-cooke-02.jpg",
         imageAlt: "A finished kitchen renovation in Cherry Hill, NJ",
       }}
@@ -34,35 +34,35 @@ export default function CherryHillPage() {
           </>
         ),
         paragraphs: [
-          "From the 1950s ranches in Erlton to the 1970s splits in Barclay to the 1990s Colonials in Wexford Leas, Cherry Hill has a housing stock with a clear pattern. Rooms that were sized for the way families lived two generations ago. The kitchen is its own room. The dining room is its own room. The family room sits behind a wall. The foyer fights the front door.",
+          "From mid-century splits and colonials near the Cherry Hill Mall corridor to mature footprints around Wallworth Pond, Cherry Hill has a housing stock with a clear pattern. Rooms that were sized for the way families lived two generations ago. The kitchen is its own room. The dining room is its own room. The family room sits behind a wall.",
           "Almost every Cherry Hill project we draw is a redesign, not a refresh. We open the floor where it can be opened, hold the rooms where it should not be, and bring the materials into one family so the home reads as a single home, not a stack of upgrades.",
-          "The advantage of being in Cherry Hill is simple. We can be on your site for a quick look in twenty minutes. The project manager swings by twice a day during the build. The showroom is a five-minute drive when you want to look at one more cabinet sample.",
+          "The advantage of being in Cherry Hill: we can be on your site for a quick look in twenty minutes. The project manager swings by twice a day during the build. The Cabinet Design Center showroom is a five-minute drive when you want to look at one more cabinet sample.",
         ],
       }}
       housingStock={[
         {
-          title: "Old Cherry Hill and Erlton",
-          body: "1950s ranches and split-levels with original kitchens, low ceiling heights and walls in places that no longer make sense. Most calls here become first-floor redesigns.",
+          title: "Cherry Hill Mall corridor",
+          body: "Mid-century splits and colonials that benefit from opened-up layouts and smarter storage. The most common project here becomes a first-floor redesign anchored by a new kitchen.",
         },
         {
-          title: "Barclay and Kingston Estates",
-          body: "1970s and 80s Colonials with sealed-off kitchens. We open them to the family room, redraw the foyer, and bring the trim into one consistent profile across the floor.",
+          title: "Wallworth Pond and Kresson Trails",
+          body: "Mature footprints that respond well to thoughtful additions and a reworked kitchen core. Quiet streets, established landscapes, and homes ready to fit the next generation.",
         },
         {
-          title: "Wexford Leas and Woodcrest",
-          body: "Larger 1990s Colonials with two-story foyers. Often the first project is a kitchen refresh, but the conversation usually grows into a full first-floor renovation.",
+          title: "Cherry Valley Park",
+          body: "A mix of traditional and transitional styles that give us plenty of room to create distinctive, livable kitchens. Often paired with first-floor flow improvements.",
         },
         {
-          title: "Greentree and Cherrybrook",
-          body: "Mature subdivisions with great bones and original 80s finishes. Kitchens, baths within larger projects, and basements that quietly become a second floor of usable space.",
+          title: "1960s ranches",
+          body: "Original kitchens, low ceiling heights, and walls in places that no longer make sense. Most calls here become first-floor redesigns with a new central kitchen.",
         },
         {
-          title: "New construction near Springdale",
-          body: "Post-2000 builds where the layout works but the finish quality plateaus. Selective re-trim, kitchen redesign and millwork upgrades.",
+          title: "Newer Cherry Hill builds",
+          body: "Layout works but finish quality has plateaued. Selective re-trim, kitchen redesign, and millwork upgrades to bring the home to a higher standard.",
         },
         {
-          title: "Custom homes near the Saddler Woods area",
-          body: "Larger custom builds where the brief is whole-home renovation or a sympathetic addition tied into existing rooflines.",
+          title: "Custom homes across Cherry Hill",
+          body: "Larger custom builds where the brief is whole-home renovation or a sympathetic addition tied into existing rooflines and trim language.",
         },
       ]}
       popularServices={[
@@ -101,6 +101,24 @@ export default function CherryHillPage() {
           attribution: "Michael Tobia, Cherry Hill, NJ",
         },
       }}
+      faqs={[
+        {
+          q: "Do I need permits for a kitchen remodel in Cherry Hill Township?",
+          a: "Structural changes, electrical work, plumbing modifications, and gas line work typically require permits through the Township. We handle the permitting process as part of our project management, so you are not chasing paperwork.",
+        },
+        {
+          q: "What is a design-build company, and how is it different from a standard contractor?",
+          a: "A design-build firm handles both the design and the construction of your project. Instead of hiring a designer, a cabinet shop, and a builder separately, you work with one team that owns the entire process from concept to completion.",
+        },
+        {
+          q: "Do you work on projects beyond the kitchen?",
+          a: "We do. Along with kitchens, we handle first-floor additions, large-scale design-build projects, basements, and roofing. Many kitchen renovations naturally connect with broader layout changes.",
+        },
+        {
+          q: "How do I get started?",
+          a: "The first step is a showroom consultation. You will see cabinet samples, walk through finish options, and meet the team who will design and build your kitchen.",
+        },
+      ]}
       otherTowns={[
         { name: "Voorhees", href: "/service-area/voorhees" },
         { name: "Moorestown", href: "/service-area/moorestown" },

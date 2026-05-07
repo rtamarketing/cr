@@ -1,0 +1,64 @@
+import Image from "next/image";
+
+const marqueeImages: { src: string; alt: string; tag: string }[] = [
+  { src: "/images/projects/kitchens/kitchen-cooke-01.jpg", alt: "White cabinetry kitchen with stone island", tag: "Kitchen / Cherry Hill" },
+  { src: "/images/projects/kitchens/kitchen-cotardo-01.jpg", alt: "Luxury marble waterfall island kitchen", tag: "Kitchen / Voorhees" },
+  { src: "/images/projects/bathrooms/bathroom-silvestri-01.jpg", alt: "Primary bathroom with frameless shower", tag: "Bathroom / Moorestown" },
+  { src: "/images/projects/additions/addition-tu-01.jpg", alt: "Butler's pantry with brass hardware", tag: "Addition / Mt Laurel" },
+  { src: "/images/projects/basements/basement-silvestri-01.jpg", alt: "Finished basement bar lounge", tag: "Basement / Marlton" },
+  { src: "/images/projects/kitchens/kitchen-silvestri-04.jpg", alt: "Architectural kitchen detail", tag: "Kitchen / Cherry Hill" },
+  { src: "/images/projects/additions/addition-silvestri-02.jpg", alt: "Master bedroom suite", tag: "Suite / Voorhees" },
+  { src: "/images/projects/kitchens/kitchen-cooke-02.jpg", alt: "Kitchen island with bar seating", tag: "Kitchen / Cherry Hill" },
+];
+
+const marqueeSet = [...marqueeImages, ...marqueeImages];
+
+export function ImageMarquee() {
+  return (
+    <section
+      aria-label="Recent renovations"
+      className="relative overflow-hidden border-y border-charcoal-100/60 bg-ivory-200/30 py-8 sm:py-10"
+    >
+      <div className="container-site mb-6 flex items-baseline justify-between">
+        <p className="eyebrow flex items-center gap-3">
+          <span className="gold-rule" aria-hidden />
+          Recent Builds
+        </p>
+        <p className="font-sans text-[11px] uppercase tracking-eyebrow text-charcoal-300 sm:text-[12px]">
+          South Jersey · 2024–2025
+        </p>
+      </div>
+
+      <div className="relative">
+        {/* Edge fade overlays */}
+        <div aria-hidden className="pointer-events-none absolute inset-y-0 left-0 z-10 w-16 bg-gradient-to-r from-ivory-200/80 to-transparent sm:w-32" />
+        <div aria-hidden className="pointer-events-none absolute inset-y-0 right-0 z-10 w-16 bg-gradient-to-l from-ivory-200/80 to-transparent sm:w-32" />
+
+        <div className="marquee-track flex w-max gap-3 sm:gap-4">
+          {marqueeSet.map((img, i) => (
+            <a
+              key={i}
+              href="/portfolio"
+              className="image-zoom group relative block h-[240px] w-[200px] shrink-0 overflow-hidden border border-charcoal-100/60 shadow-soft transition-shadow duration-500 hover:shadow-soft-lg sm:h-[300px] sm:w-[260px] lg:h-[340px] lg:w-[300px]"
+            >
+              <Image
+                src={img.src}
+                alt={img.alt}
+                fill
+                sizes="(min-width: 1024px) 300px, (min-width: 640px) 260px, 200px"
+                className="object-cover"
+              />
+              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-charcoal-500/60 via-transparent to-transparent" aria-hidden />
+              <span className="absolute bottom-3 left-3 right-3 flex items-end justify-between text-ivory">
+                <span className="font-serif text-[12px] uppercase tracking-eyebrow opacity-90 sm:text-[13px]">{img.tag}</span>
+                <span className="text-[14px] opacity-0 transition-opacity duration-300 group-hover:opacity-100" aria-hidden>→</span>
+              </span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export default ImageMarquee;
