@@ -1,4 +1,7 @@
+"use client";
+
 import Image from "next/image";
+import { motion, useReducedMotion } from "motion/react";
 
 type Service = {
   number: string;
@@ -57,7 +60,25 @@ const services: Service[] = [
   },
 ];
 
+const containerVariants = {
+  hidden: {},
+  show: {
+    transition: { staggerChildren: 0.08, delayChildren: 0.05 },
+  },
+};
+
+const cardVariants = {
+  hidden: { opacity: 0, y: 32 },
+  show: {
+    opacity: 1,
+    y: 0,
+    transition: { type: "spring" as const, damping: 22, stiffness: 110, mass: 0.7 },
+  },
+};
+
 export function ServicesPreview() {
+  const reduce = useReducedMotion();
+
   return (
     <section id="services" aria-labelledby="services-heading" className="bg-ivory-200/40 py-10 sm:py-16 lg:py-20">
       <div className="container-site">
@@ -76,13 +97,23 @@ export function ServicesPreview() {
           </p>
         </div>
 
-        <div className="mt-10 grid grid-cols-1 gap-4 sm:mt-12 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3 lg:gap-6">
-          {services.map((service, idx) => (
-            <article
+        <motion.div
+          className="mt-10 grid grid-cols-1 gap-4 sm:mt-12 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3 lg:gap-6"
+          variants={reduce ? undefined : containerVariants}
+          initial={reduce ? false : "hidden"}
+          whileInView={reduce ? undefined : "show"}
+          viewport={{ once: true, margin: "0px 0px -8% 0px" }}
+        >
+          {services.map((service) => (
+            <motion.article
               key={service.title}
-              data-reveal
-              data-reveal-delay={Math.min(idx * 100, 400)}
-              className="group relative flex flex-col overflow-hidden rounded-2xl border border-charcoal-100/60 bg-ivory shadow-soft tilt-card hover:shadow-soft-lg"
+              variants={reduce ? undefined : cardVariants}
+              whileHover={
+                reduce
+                  ? undefined
+                  : { y: -6, transition: { type: "spring", damping: 18, stiffness: 220 } }
+              }
+              className="group relative flex flex-col overflow-hidden rounded-2xl border border-charcoal-100/60 bg-ivory shadow-soft hover:shadow-soft-lg"
             >
               <div className="image-zoom relative aspect-[4/3] w-full overflow-hidden rounded-t-2xl">
                 <Image
@@ -117,13 +148,19 @@ export function ServicesPreview() {
                   </svg>
                 </a>
               </div>
-            </article>
+            </motion.article>
           ))}
 
-          <a
+          <motion.a
             href="/services"
             aria-label="View all services"
-            className="group relative flex flex-col justify-between border border-charcoal-100/60 bg-ivory-200/50 px-6 py-6 transition-colors hover:bg-ivory-200/80 sm:px-7 sm:py-7"
+            variants={reduce ? undefined : cardVariants}
+            whileHover={
+              reduce
+                ? undefined
+                : { y: -6, transition: { type: "spring", damping: 18, stiffness: 220 } }
+            }
+            className="group relative flex flex-col justify-between rounded-2xl border border-charcoal-100/60 bg-ivory-200/50 px-6 py-6 transition-colors hover:bg-ivory-200/80 sm:px-7 sm:py-7"
           >
             <p className="eyebrow flex items-center gap-3">
               <span className="gold-rule" aria-hidden />
@@ -142,8 +179,8 @@ export function ServicesPreview() {
                 </svg>
               </span>
             </div>
-          </a>
-        </div>
+          </motion.a>
+        </motion.div>
       </div>
     </section>
   );

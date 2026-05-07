@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
+import { motion, useReducedMotion } from "motion/react";
 
 type Chapter = {
   n: string;
@@ -15,6 +16,7 @@ type Chapter = {
 export function ProcessChapters({ chapters }: { chapters: Chapter[] }) {
   const [active, setActive] = useState(0);
   const refs = useRef<(HTMLElement | null)[]>([]);
+  const reduce = useReducedMotion();
 
   useEffect(() => {
     const obs = new IntersectionObserver(
@@ -123,7 +125,12 @@ export function ProcessChapters({ chapters }: { chapters: Chapter[] }) {
               }}
               className="grid scroll-mt-32 items-center gap-8 sm:gap-10 lg:grid-cols-2 lg:gap-12"
             >
-              <div>
+              <motion.div
+                initial={reduce ? false : { opacity: 0, x: -28 }}
+                whileInView={reduce ? undefined : { opacity: 1, x: 0 }}
+                viewport={{ once: true, margin: "0px 0px -10% 0px" }}
+                transition={{ type: "spring", damping: 22, stiffness: 110, mass: 0.7 }}
+              >
                 <p className="eyebrow flex items-center gap-3">
                   <span className="gold-rule" aria-hidden />
                   Chapter {c.n}
@@ -137,17 +144,32 @@ export function ProcessChapters({ chapters }: { chapters: Chapter[] }) {
                 <p className="mt-6 font-sans text-[15px] leading-[1.8] text-charcoal-300 sm:mt-7 sm:text-[16px] sm:leading-[1.85]">
                   {c.body}
                 </p>
-                <ul className="mt-6 space-y-3 font-sans text-[14px] leading-[1.65] text-charcoal-500 sm:mt-7">
+                <motion.ul
+                  className="mt-6 space-y-3 font-sans text-[14px] leading-[1.65] text-charcoal-500 sm:mt-7"
+                  initial="hidden"
+                  whileInView="show"
+                  viewport={{ once: true, margin: "0px 0px -8% 0px" }}
+                  variants={reduce ? undefined : { hidden: {}, show: { transition: { staggerChildren: 0.06, delayChildren: 0.1 } } }}
+                >
                   {c.bullets.map((b, j) => (
-                    <li key={j} className="flex items-start gap-3">
+                    <motion.li
+                      key={j}
+                      variants={reduce ? undefined : { hidden: { opacity: 0, x: -10 }, show: { opacity: 1, x: 0, transition: { type: "spring", damping: 22, stiffness: 130 } } }}
+                      className="flex items-start gap-3"
+                    >
                       <span className="mt-2 inline-block h-px w-3 shrink-0 bg-gold-400" aria-hidden />
                       <span>{b}</span>
-                    </li>
+                    </motion.li>
                   ))}
-                </ul>
-              </div>
+                </motion.ul>
+              </motion.div>
 
-              <div>
+              <motion.div
+                initial={reduce ? false : { opacity: 0, x: 28, scale: 0.96 }}
+                whileInView={reduce ? undefined : { opacity: 1, x: 0, scale: 1 }}
+                viewport={{ once: true, margin: "0px 0px -10% 0px" }}
+                transition={{ type: "spring", damping: 22, stiffness: 110, mass: 0.7, delay: 0.1 }}
+              >
                 <div className="img-frame relative aspect-[5/4] w-full">
                   <Image
                     src={c.image}
@@ -161,7 +183,7 @@ export function ProcessChapters({ chapters }: { chapters: Chapter[] }) {
                     Step {String(i + 1).padStart(2, "0")}
                   </span>
                 </div>
-              </div>
+              </motion.div>
             </article>
           ))}
         </div>

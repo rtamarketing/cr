@@ -1,7 +1,24 @@
+"use client";
+
 import Image from "next/image";
 import PageHeader from "@/components/site/PageHeader";
 import CTABand from "@/components/site/CTABand";
 import ImageStrip from "@/components/site/ImageStrip";
+import { motion, useReducedMotion } from "motion/react";
+
+const containerVariants = {
+  hidden: {},
+  show: { transition: { staggerChildren: 0.07, delayChildren: 0.05 } },
+};
+
+const itemVariants = {
+  hidden: { opacity: 0, y: 24 },
+  show: {
+    opacity: 1,
+    y: 0,
+    transition: { type: "spring" as const, damping: 22, stiffness: 110, mass: 0.7 },
+  },
+};
 
 export type LocationTemplateProps = {
   town: string;
@@ -30,6 +47,7 @@ export type LocationTemplateProps = {
 
 export function LocationTemplate(props: LocationTemplateProps) {
   const { town, hero, intro, housingStock, popularServices, closing, faqs, gallery, otherTowns } = props;
+  const reduce = useReducedMotion();
 
   return (
     <>
@@ -81,9 +99,19 @@ export function LocationTemplate(props: LocationTemplateProps) {
             </p>
           </header>
 
-          <ul className="grid gap-5 sm:gap-6 lg:col-span-7 sm:grid-cols-2">
+          <motion.ul
+            className="grid gap-5 sm:gap-6 lg:col-span-7 sm:grid-cols-2"
+            variants={reduce ? undefined : containerVariants}
+            initial={reduce ? false : "hidden"}
+            whileInView={reduce ? undefined : "show"}
+            viewport={{ once: true, margin: "0px 0px -8% 0px" }}
+          >
             {housingStock.map((item, i) => (
-              <li key={i} className="border-t border-charcoal-100/60 pt-5 sm:pt-6">
+              <motion.li
+                key={i}
+                variants={reduce ? undefined : itemVariants}
+                className="border-t border-charcoal-100/60 pt-5 sm:pt-6"
+              >
                 <p className="font-serif text-[12px] uppercase tracking-eyebrow text-gold-500 sm:text-[14px]">
                   / 0{i + 1}
                 </p>
@@ -94,9 +122,9 @@ export function LocationTemplate(props: LocationTemplateProps) {
                   className="mt-2 font-sans text-[14px] leading-[1.65] text-charcoal-300 sm:leading-[1.7]"
                   dangerouslySetInnerHTML={{ __html: item.body }}
                 />
-              </li>
+              </motion.li>
             ))}
-          </ul>
+          </motion.ul>
         </div>
       </section>
 
@@ -114,9 +142,19 @@ export function LocationTemplate(props: LocationTemplateProps) {
             </h2>
           </header>
 
-          <ul className="grid gap-px self-start bg-charcoal-100/40 lg:col-span-8 sm:grid-cols-2">
+          <motion.ul
+            className="grid gap-px self-start bg-charcoal-100/40 lg:col-span-8 sm:grid-cols-2"
+            variants={reduce ? undefined : containerVariants}
+            initial={reduce ? false : "hidden"}
+            whileInView={reduce ? undefined : "show"}
+            viewport={{ once: true, margin: "0px 0px -8% 0px" }}
+          >
             {popularServices.map((service) => (
-              <li key={service.href}>
+              <motion.li
+                key={service.href}
+                variants={reduce ? undefined : itemVariants}
+                whileHover={reduce ? undefined : { y: -4, transition: { type: "spring", damping: 18, stiffness: 220 } }}
+              >
                 <a
                   href={service.href}
                   className="group flex h-full flex-col bg-ivory p-6 transition-colors hover:bg-ivory-200/60 sm:p-7"
@@ -134,9 +172,9 @@ export function LocationTemplate(props: LocationTemplateProps) {
                     </svg>
                   </span>
                 </a>
-              </li>
+              </motion.li>
             ))}
-          </ul>
+          </motion.ul>
         </div>
       </section>
 
@@ -169,18 +207,28 @@ export function LocationTemplate(props: LocationTemplateProps) {
                 <span className="italic text-gold-400">answered.</span>
               </h2>
             </header>
-            <dl className="lg:col-span-8">
+            <motion.dl
+              className="lg:col-span-8"
+              variants={reduce ? undefined : containerVariants}
+              initial={reduce ? false : "hidden"}
+              whileInView={reduce ? undefined : "show"}
+              viewport={{ once: true, margin: "0px 0px -8% 0px" }}
+            >
               {faqs.map((faq, i) => (
-                <div key={i} data-reveal data-reveal-delay={i * 80} className="border-t border-charcoal-100/60 py-5 first:border-t-0 first:pt-0 sm:py-6">
+                <motion.div
+                  key={i}
+                  variants={reduce ? undefined : itemVariants}
+                  className="border-t border-charcoal-100/60 py-5 first:border-t-0 first:pt-0 sm:py-6"
+                >
                   <dt className="font-serif text-[18px] leading-tight text-charcoal-500 sm:text-[20px]">
                     {faq.q}
                   </dt>
                   <dd className="mt-2 font-sans text-[14px] leading-[1.7] text-charcoal-300 sm:text-[15px]">
                     {faq.a}
                   </dd>
-                </div>
+                </motion.div>
               ))}
-            </dl>
+            </motion.dl>
           </div>
         </section>
       )}

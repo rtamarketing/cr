@@ -1,3 +1,7 @@
+"use client";
+
+import { motion, useReducedMotion } from "motion/react";
+
 const STROKE = {
   fill: "none" as const,
   stroke: "currentColor",
@@ -6,6 +10,12 @@ const STROKE = {
   strokeLinejoin: "round" as const,
 };
 
+/**
+ * Six unique selling points sourced from the client survey, condensed so the
+ * grid renders symmetrically (3x2 desktop, 2x3 tablet, 1 col mobile).
+ * "Concept to completion" is folded into "One stop shop, A to Z" since they
+ * communicate the same end-to-end ownership.
+ */
 const usps = [
   {
     title: "Three generations of craft",
@@ -18,7 +28,7 @@ const usps = [
   },
   {
     title: "One stop shop, A to Z",
-    body: "Design, materials, permits, demolition, framing, finish carpentry. Every step lives under one roof. You sign one contract, with one team.",
+    body: "Design, materials, permits, demolition, framing, finish carpentry. Every step lives under one roof. One contract. One team. Concept to completion.",
     icon: (
       <svg viewBox="0 0 48 48" className="h-7 w-7" {...STROKE}>
         <path d="M6 24l8-12h20l8 12v18H6z" />
@@ -40,18 +50,8 @@ const usps = [
     ),
   },
   {
-    title: "Concept to completion",
-    body: "We design every project we build, and build every project we design. The drawing you approve is the drawing the crew works from. No handoff, no telephone game.",
-    icon: (
-      <svg viewBox="0 0 48 48" className="h-7 w-7" {...STROKE}>
-        <path d="M9 38l4-12 16-16 8 8-16 16-12 4z" />
-        <path d="M27 12l8 8" />
-      </svg>
-    ),
-  },
-  {
     title: "High-end construction experience",
-    body: "Generations of hands-on building. Fewer surprises once the walls come open. Cleaner detailing where finishes meet. The quiet things only experience can deliver.",
+    body: "Generations of hands-on building. Fewer surprises once the walls come open, cleaner detailing where finishes meet, the quiet things only experience can deliver.",
     icon: (
       <svg viewBox="0 0 48 48" className="h-7 w-7" {...STROKE}>
         <path d="M14 36l8-22 8 22" />
@@ -72,7 +72,7 @@ const usps = [
   },
   {
     title: "Exceptional craftsmanship",
-    body: "Trim that sits flush. Cabinetry that lines up at every seam. Stone that lands where the eye expects it to. The kind of finish that holds up after the move-in week.",
+    body: "Trim that sits flush. Cabinetry that lines up at every seam. Stone that lands where the eye expects it to. The kind of finish that holds up after move-in week.",
     icon: (
       <svg viewBox="0 0 48 48" className="h-7 w-7" {...STROKE}>
         <path d="M24 6l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z" />
@@ -82,13 +82,37 @@ const usps = [
   },
 ];
 
+const containerVariants = {
+  hidden: {},
+  show: {
+    transition: { staggerChildren: 0.07, delayChildren: 0.05 },
+  },
+};
+
+const cardVariants = {
+  hidden: { opacity: 0, y: 28 },
+  show: {
+    opacity: 1,
+    y: 0,
+    transition: { type: "spring" as const, damping: 22, stiffness: 110, mass: 0.7 },
+  },
+};
+
 export function USPs() {
+  const reduce = useReducedMotion();
+
   return (
     <section
       aria-labelledby="usps-heading"
       className="container-site py-10 sm:py-16 lg:py-20"
     >
-      <div className="mx-auto max-w-2xl text-center" data-reveal>
+      <motion.div
+        className="mx-auto max-w-2xl text-center"
+        initial={reduce ? false : { opacity: 0, y: 18 }}
+        whileInView={reduce ? undefined : { opacity: 1, y: 0 }}
+        viewport={{ once: true, margin: "0px 0px -8% 0px" }}
+        transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+      >
         <p className="eyebrow inline-flex items-center gap-3">
           <span className="gold-rule" aria-hidden />
           Why Families Hire Us
@@ -98,21 +122,32 @@ export function USPs() {
           id="usps-heading"
           className="balance mt-4 text-[28px] leading-[1.08] sm:mt-5 sm:text-[40px] lg:text-[48px]"
         >
-          Seven reasons our clients
+          Six reasons our clients
           <br />
           <span className="italic text-gold-400">keep coming back.</span>
         </h2>
-      </div>
+      </motion.div>
 
-      <ul className="mt-10 grid grid-cols-1 gap-3 sm:mt-12 sm:grid-cols-2 sm:gap-4 lg:grid-cols-4 lg:gap-5">
+      <motion.ul
+        className="mt-10 grid grid-cols-1 gap-3 sm:mt-12 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3 lg:gap-5"
+        variants={reduce ? undefined : containerVariants}
+        initial={reduce ? false : "hidden"}
+        whileInView={reduce ? undefined : "show"}
+        viewport={{ once: true, margin: "0px 0px -8% 0px" }}
+      >
         {usps.map((u, i) => (
-          <li
+          <motion.li
             key={u.title}
-            data-rise
-            data-reveal-delay={Math.min(i * 70, 350)}
-            className={`tilt-card flex flex-col gap-3 rounded-2xl border border-charcoal-100/60 bg-ivory p-5 shadow-soft transition-shadow duration-500 hover:shadow-soft-lg sm:gap-4 sm:p-6 ${
-              i === 6 ? "sm:col-span-2 lg:col-span-1" : ""
-            }`}
+            variants={reduce ? undefined : cardVariants}
+            whileHover={
+              reduce
+                ? undefined
+                : {
+                    y: -6,
+                    transition: { type: "spring", damping: 18, stiffness: 220 },
+                  }
+            }
+            className="flex flex-col gap-3 rounded-2xl border border-charcoal-100/60 bg-ivory p-5 shadow-soft transition-shadow duration-500 hover:shadow-soft-lg sm:gap-4 sm:p-6"
           >
             <span className="text-gold-400">{u.icon}</span>
             <p className="font-sans text-[10px] uppercase tracking-eyebrow text-charcoal-300">
@@ -124,9 +159,9 @@ export function USPs() {
             <p className="font-sans text-[13px] leading-[1.65] text-charcoal-300 sm:text-[14px]">
               {u.body}
             </p>
-          </li>
+          </motion.li>
         ))}
-      </ul>
+      </motion.ul>
     </section>
   );
 }

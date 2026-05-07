@@ -1,6 +1,20 @@
+"use client";
+
 import Image from "next/image";
+import { motion, useReducedMotion } from "motion/react";
+
+const listVariants = {
+  hidden: {},
+  show: { transition: { staggerChildren: 0.06, delayChildren: 0.15 } },
+};
+
+const liVariants = {
+  hidden: { opacity: 0, x: -10 },
+  show: { opacity: 1, x: 0, transition: { type: "spring" as const, damping: 22, stiffness: 130 } },
+};
 
 export function ShowroomInvite() {
+  const reduce = useReducedMotion();
   return (
     <section
       id="showroom"
@@ -20,7 +34,13 @@ export function ShowroomInvite() {
       </div>
 
       <div className="container-site grid items-center gap-8 py-12 text-ivory sm:gap-10 sm:py-20 lg:grid-cols-12 lg:gap-12 lg:py-24">
-        <div className="lg:col-span-7">
+        <motion.div
+          className="lg:col-span-7"
+          initial={reduce ? false : { opacity: 0, y: 24 }}
+          whileInView={reduce ? undefined : { opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "0px 0px -10% 0px" }}
+          transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
+        >
           <p className="eyebrow flex items-center gap-3 text-ivory/70">
             <span className="block h-px w-10 bg-gold-300 sm:w-12" aria-hidden />
             The Showroom · By Appointment
@@ -34,24 +54,30 @@ export function ShowroomInvite() {
             Our consultations happen at our Cherry Hill showroom, where you can walk through your kitchen on the 3D modeling table, hold the cabinet door, and see the stone in your light. Most clients leave with answers to questions they did not know they had.
           </p>
 
-          <ul className="mt-7 grid grid-cols-1 gap-x-10 gap-y-3 font-sans text-[14px] text-ivory/85 sm:mt-8 sm:grid-cols-2 sm:gap-x-12">
-            <li className="flex items-start gap-3">
+          <motion.ul
+            className="mt-7 grid grid-cols-1 gap-x-10 gap-y-3 font-sans text-[14px] text-ivory/85 sm:mt-8 sm:grid-cols-2 sm:gap-x-12"
+            variants={reduce ? undefined : listVariants}
+            initial={reduce ? false : "hidden"}
+            whileInView={reduce ? undefined : "show"}
+            viewport={{ once: true, margin: "0px 0px -8% 0px" }}
+          >
+            <motion.li variants={reduce ? undefined : liVariants} className="flex items-start gap-3">
               <span aria-hidden className="mt-2 h-px w-3 shrink-0 bg-gold-300" />
               Walk through your project in 3D
-            </li>
-            <li className="flex items-start gap-3">
+            </motion.li>
+            <motion.li variants={reduce ? undefined : liVariants} className="flex items-start gap-3">
               <span aria-hidden className="mt-2 h-px w-3 shrink-0 bg-gold-300" />
               Touch every cabinet, stone and fixture
-            </li>
-            <li className="flex items-start gap-3">
+            </motion.li>
+            <motion.li variants={reduce ? undefined : liVariants} className="flex items-start gap-3">
               <span aria-hidden className="mt-2 h-px w-3 shrink-0 bg-gold-300" />
               Meet Joe and your project manager
-            </li>
-            <li className="flex items-start gap-3">
+            </motion.li>
+            <motion.li variants={reduce ? undefined : liVariants} className="flex items-start gap-3">
               <span aria-hidden className="mt-2 h-px w-3 shrink-0 bg-gold-300" />
               Leave with a real budget, not a brochure
-            </li>
-          </ul>
+            </motion.li>
+          </motion.ul>
 
           <div className="mt-7 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:items-center">
             <a href="/contact" className="btn-primary w-full border-ivory bg-ivory text-charcoal-500 hover:bg-gold-50 sm:w-auto">
@@ -61,9 +87,15 @@ export function ShowroomInvite() {
               Or call. 856-234-7789
             </a>
           </div>
-        </div>
+        </motion.div>
 
-        <div className="lg:col-span-5">
+        <motion.div
+          className="lg:col-span-5"
+          initial={reduce ? false : { opacity: 0, y: 24, scale: 0.97 }}
+          whileInView={reduce ? undefined : { opacity: 1, y: 0, scale: 1 }}
+          viewport={{ once: true, margin: "0px 0px -10% 0px" }}
+          transition={{ duration: 0.8, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
+        >
           <div className="border-l-2 border-gold-300 bg-charcoal-600/40 px-7 py-7 backdrop-blur-sm sm:px-8 sm:py-8">
             <p className="font-sans text-[10px] uppercase tracking-eyebrow text-gold-200">
               Visit
@@ -98,7 +130,7 @@ export function ShowroomInvite() {
               Prefer to be visited at home? We do that too. A small consultation fee, fully credited back when we are hired.
             </p>
           </div>
-        </div>
+        </motion.div>
       </div>
     </section>
   );

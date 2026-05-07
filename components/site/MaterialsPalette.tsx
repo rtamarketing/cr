@@ -1,4 +1,7 @@
+"use client";
+
 import LionDivider from "@/components/ui/LionDivider";
+import { motion, useReducedMotion } from "motion/react";
 
 type Swatch = {
   name: string;
@@ -39,7 +42,24 @@ const palette: Swatch[] = [
   },
 ];
 
+const containerVariants = {
+  hidden: {},
+  show: { transition: { staggerChildren: 0.06, delayChildren: 0.05 } },
+};
+
+const swatchVariants = {
+  hidden: { opacity: 0, scale: 0.92, y: 18 },
+  show: {
+    opacity: 1,
+    scale: 1,
+    y: 0,
+    transition: { type: "spring" as const, damping: 22, stiffness: 110, mass: 0.7 },
+  },
+};
+
 export function MaterialsPalette() {
+  const reduce = useReducedMotion();
+
   return (
     <section
       aria-labelledby="palette-heading"
@@ -64,16 +84,27 @@ export function MaterialsPalette() {
           </p>
         </div>
 
-        <ul className="mt-10 grid grid-cols-2 gap-px bg-charcoal-100/40 sm:mt-12 sm:grid-cols-3">
+        <motion.ul
+          className="mt-10 grid grid-cols-2 gap-px bg-charcoal-100/40 sm:mt-12 sm:grid-cols-3"
+          variants={reduce ? undefined : containerVariants}
+          initial={reduce ? false : "hidden"}
+          whileInView={reduce ? undefined : "show"}
+          viewport={{ once: true, margin: "0px 0px -8% 0px" }}
+        >
           {palette.map((s, i) => (
-            <li key={s.name} className="bg-ivory">
+            <motion.li
+              key={s.name}
+              variants={reduce ? undefined : swatchVariants}
+              className="bg-ivory"
+            >
               <div className="flex flex-col gap-4 p-5 sm:gap-5 sm:p-7">
                 <span className="font-sans text-[10px] uppercase tracking-eyebrow text-gold-500">
                   / 0{i + 1}
                 </span>
-                <div
+                <motion.div
                   className={`aspect-[4/3] w-full ring-1 ring-charcoal-100/40 ${s.swatchClass}`}
                   aria-hidden
+                  whileHover={reduce ? undefined : { scale: 1.04, transition: { type: "spring", damping: 18, stiffness: 220 } }}
                 />
                 <div>
                   <h3 className="font-serif text-[18px] leading-tight text-charcoal-500 sm:text-[20px]">
@@ -85,9 +116,9 @@ export function MaterialsPalette() {
                   />
                 </div>
               </div>
-            </li>
+            </motion.li>
           ))}
-        </ul>
+        </motion.ul>
 
         <LionDivider className="mt-10 sm:mt-12" />
 

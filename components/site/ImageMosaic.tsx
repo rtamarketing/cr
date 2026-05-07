@@ -1,4 +1,7 @@
+"use client";
+
 import Image from "next/image";
+import { motion, useReducedMotion } from "motion/react";
 
 const tiles = [
   { src: "/images/projects/kitchens/kitchen-galam-01.jpg", alt: "Black cabinetry kitchen with marble waterfall island", span: "tall", tag: "Kitchen / Marlton" },
@@ -9,10 +12,33 @@ const tiles = [
   { src: "/images/projects/kitchens/kitchen-cotardo-03.jpg", alt: "Modern luxury kitchen with chandelier", span: "wide", tag: "Kitchen / Voorhees" },
 ];
 
+const containerVariants = {
+  hidden: {},
+  show: { transition: { staggerChildren: 0.08, delayChildren: 0.1 } },
+};
+
+const tileVariants = {
+  hidden: { opacity: 0, scale: 0.94, y: 20 },
+  show: {
+    opacity: 1,
+    scale: 1,
+    y: 0,
+    transition: { type: "spring" as const, damping: 22, stiffness: 110, mass: 0.7 },
+  },
+};
+
 export function ImageMosaic() {
+  const reduce = useReducedMotion();
+
   return (
     <section className="container-site py-10 sm:py-16 lg:py-20">
-      <div className="mx-auto max-w-2xl text-center" data-reveal>
+      <motion.div
+        className="mx-auto max-w-2xl text-center"
+        initial={reduce ? false : { opacity: 0, y: 18 }}
+        whileInView={reduce ? undefined : { opacity: 1, y: 0 }}
+        viewport={{ once: true, margin: "0px 0px -8% 0px" }}
+        transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+      >
         <p className="eyebrow inline-flex items-center gap-3">
           <span className="gold-rule" aria-hidden />
           A Working Library
@@ -26,22 +52,30 @@ export function ImageMosaic() {
         <p className="mt-5 max-w-xl font-sans text-[15px] leading-[1.7] text-charcoal-300 sm:mx-auto sm:mt-6">
           Every Creative Remodeling project carries the same finish discipline. Cabinetry, stone, hardware, lighting and trim chosen at the same table, by the same eye.
         </p>
-      </div>
+      </motion.div>
 
-      {/* Mosaic grid:
-          Mobile (2 col): Galam tall (col-span-2), Tober+Shapiro, Holmes+Silvestri, Cotardo wide (col-span-2)
-          Desktop (4 col x 2 row, fixed 280px row height):
-            Row 1: [Galam tall | Tober | Shapiro | Holmes]
-            Row 2: [Galam tall | Silvestri | Cotardo wide ____]
+      {/* Desktop grid:
+          Row 1: [Galam tall | Tober | Shapiro | Holmes]
+          Row 2: [Galam tall | Silvestri | Cotardo wide ____]
       */}
-      <div className="mt-10 grid grid-cols-2 gap-3 sm:mt-12 sm:gap-4 lg:grid-cols-4 lg:gap-5 lg:[grid-auto-rows:280px]">
+      <motion.div
+        className="mt-10 grid grid-cols-2 gap-3 sm:mt-12 sm:gap-4 lg:grid-cols-4 lg:gap-5 lg:[grid-auto-rows:280px]"
+        variants={reduce ? undefined : containerVariants}
+        initial={reduce ? false : "hidden"}
+        whileInView={reduce ? undefined : "show"}
+        viewport={{ once: true, margin: "0px 0px -8% 0px" }}
+      >
         {tiles.map((t, i) => (
-          <a
+          <motion.a
             key={t.src + i}
             href="/portfolio"
-            data-reveal
-            data-reveal-delay={Math.min((i % 4) * 100, 300)}
-            className={`image-cinematic group relative block overflow-hidden border border-charcoal-100/60 shadow-soft transition-shadow duration-500 hover:shadow-soft-lg ${
+            variants={reduce ? undefined : tileVariants}
+            whileHover={
+              reduce
+                ? undefined
+                : { y: -4, scale: 1.012, transition: { type: "spring", damping: 18, stiffness: 220 } }
+            }
+            className={`image-cinematic group relative block overflow-hidden rounded-2xl border border-charcoal-100/60 shadow-soft hover:shadow-soft-lg ${
               t.span === "tall"
                 ? "col-span-2 aspect-[4/5] lg:col-span-1 lg:row-span-2 lg:aspect-auto"
                 : t.span === "wide"
@@ -63,9 +97,9 @@ export function ImageMosaic() {
                 {t.tag} · View portfolio →
               </span>
             </span>
-          </a>
+          </motion.a>
         ))}
-      </div>
+      </motion.div>
     </section>
   );
 }

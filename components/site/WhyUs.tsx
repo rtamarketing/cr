@@ -1,4 +1,7 @@
+"use client";
+
 import Image from "next/image";
+import { motion, useReducedMotion } from "motion/react";
 
 type Pillar = {
   title: string;
@@ -62,7 +65,23 @@ const pillars: Pillar[] = [
   },
 ];
 
+const containerVariants = {
+  hidden: {},
+  show: { transition: { staggerChildren: 0.08, delayChildren: 0.05 } },
+};
+
+const itemVariants = {
+  hidden: { opacity: 0, y: 28 },
+  show: {
+    opacity: 1,
+    y: 0,
+    transition: { type: "spring" as const, damping: 22, stiffness: 110, mass: 0.7 },
+  },
+};
+
 export function WhyUs() {
+  const reduce = useReducedMotion();
+
   return (
     <section aria-labelledby="why-us" className="container-site py-10 sm:py-16 lg:py-20">
       <div className="grid gap-8 sm:gap-10 lg:grid-cols-12 lg:gap-12">
@@ -95,11 +114,23 @@ export function WhyUs() {
           </div>
         </div>
 
-        <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:col-span-7">
+        <motion.ul
+          className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:col-span-7"
+          variants={reduce ? undefined : containerVariants}
+          initial={reduce ? false : "hidden"}
+          whileInView={reduce ? undefined : "show"}
+          viewport={{ once: true, margin: "0px 0px -8% 0px" }}
+        >
           {pillars.map((p, i) => (
-            <li
+            <motion.li
               key={p.title}
-              className="flex h-full flex-col border border-charcoal-100/70 bg-ivory px-5 py-5 sm:px-6 sm:py-6"
+              variants={reduce ? undefined : itemVariants}
+              whileHover={
+                reduce
+                  ? undefined
+                  : { y: -4, transition: { type: "spring", damping: 18, stiffness: 220 } }
+              }
+              className="flex h-full flex-col rounded-2xl border border-charcoal-100/70 bg-ivory px-5 py-5 shadow-soft transition-shadow duration-500 hover:shadow-soft-lg sm:px-6 sm:py-6"
             >
               <div className="text-gold-400">{p.icon}</div>
               <p className="mt-4 font-sans text-[10px] uppercase tracking-eyebrow text-charcoal-300 sm:mt-5">
@@ -112,9 +143,9 @@ export function WhyUs() {
                 className="mt-3 font-sans text-[14px] leading-[1.65] text-charcoal-300 sm:leading-[1.7]"
                 dangerouslySetInnerHTML={{ __html: p.body }}
               />
-            </li>
+            </motion.li>
           ))}
-        </ul>
+        </motion.ul>
       </div>
     </section>
   );

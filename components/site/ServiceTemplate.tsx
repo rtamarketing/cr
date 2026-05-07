@@ -1,7 +1,24 @@
+"use client";
+
 import Image from "next/image";
 import PageHeader from "@/components/site/PageHeader";
 import CTABand from "@/components/site/CTABand";
 import ImageStrip from "@/components/site/ImageStrip";
+import { motion, useReducedMotion } from "motion/react";
+
+const scopeContainerVariants = {
+  hidden: {},
+  show: { transition: { staggerChildren: 0.07, delayChildren: 0.05 } },
+};
+
+const scopeItemVariants = {
+  hidden: { opacity: 0, y: 24 },
+  show: {
+    opacity: 1,
+    y: 0,
+    transition: { type: "spring" as const, damping: 22, stiffness: 110, mass: 0.7 },
+  },
+};
 
 export type ServiceTemplateProps = {
   serviceLabel: string;
@@ -43,6 +60,7 @@ export type ServiceTemplateProps = {
 
 export function ServiceTemplate(props: ServiceTemplateProps) {
   const { serviceLabel, hero, intro, scope, story, faqs, gallery, cta, related } = props;
+  const reduce = useReducedMotion();
 
   return (
     <>
@@ -100,12 +118,17 @@ export function ServiceTemplate(props: ServiceTemplateProps) {
               </div>
             </header>
 
-            <ul className="grid gap-5 sm:gap-6 lg:col-span-7 sm:grid-cols-2">
+            <motion.ul
+              className="grid gap-5 sm:gap-6 lg:col-span-7 sm:grid-cols-2"
+              variants={reduce ? undefined : scopeContainerVariants}
+              initial={reduce ? false : "hidden"}
+              whileInView={reduce ? undefined : "show"}
+              viewport={{ once: true, margin: "0px 0px -8% 0px" }}
+            >
               {scope.items.map((item, i) => (
-                <li
+                <motion.li
                   key={i}
-                  data-rise
-                  data-reveal-delay={Math.min(i * 70, 350)}
+                  variants={reduce ? undefined : scopeItemVariants}
                   className="border-t border-charcoal-100/60 pt-5 sm:pt-6"
                 >
                   <p className="font-serif text-[12px] uppercase tracking-eyebrow text-gold-500 sm:text-[14px]">
@@ -118,16 +141,22 @@ export function ServiceTemplate(props: ServiceTemplateProps) {
                     className="mt-2 font-sans text-[14px] leading-[1.65] text-charcoal-300 sm:leading-[1.7]"
                     dangerouslySetInnerHTML={{ __html: item.body }}
                   />
-                </li>
+                </motion.li>
               ))}
-            </ul>
+            </motion.ul>
           </div>
         </div>
       </section>
 
       <section className="bg-charcoal-500 text-ivory">
         <div className="container-site grid items-center gap-8 py-12 sm:gap-10 sm:py-20 lg:grid-cols-12 lg:gap-12 lg:py-24">
-          <div className="lg:col-span-5">
+          <motion.div
+            className="lg:col-span-5"
+            initial={reduce ? false : { opacity: 0, x: -24 }}
+            whileInView={reduce ? undefined : { opacity: 1, x: 0 }}
+            viewport={{ once: true, margin: "0px 0px -10% 0px" }}
+            transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
+          >
             <p className="eyebrow flex items-center gap-3 text-ivory/70">
               <span className="block h-px w-10 bg-gold-300 sm:w-12" aria-hidden />
               {story.eyebrow}
@@ -150,9 +179,15 @@ export function ServiceTemplate(props: ServiceTemplateProps) {
                 </figcaption>
               </figure>
             )}
-          </div>
+          </motion.div>
 
-          <div className="relative lg:col-span-7">
+          <motion.div
+            className="relative lg:col-span-7"
+            initial={reduce ? false : { opacity: 0, x: 24, scale: 0.97 }}
+            whileInView={reduce ? undefined : { opacity: 1, x: 0, scale: 1 }}
+            viewport={{ once: true, margin: "0px 0px -10% 0px" }}
+            transition={{ duration: 0.8, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
+          >
             <div className="img-frame relative aspect-[5/4] w-full border-0">
               <Image
                 src={story.image}
@@ -162,7 +197,7 @@ export function ServiceTemplate(props: ServiceTemplateProps) {
                 className="object-cover"
               />
             </div>
-          </div>
+          </motion.div>
         </div>
       </section>
 
@@ -203,9 +238,19 @@ export function ServiceTemplate(props: ServiceTemplateProps) {
               </p>
             </header>
 
-            <dl className="lg:col-span-8">
+            <motion.dl
+              className="lg:col-span-8"
+              variants={reduce ? undefined : scopeContainerVariants}
+              initial={reduce ? false : "hidden"}
+              whileInView={reduce ? undefined : "show"}
+              viewport={{ once: true, margin: "0px 0px -8% 0px" }}
+            >
               {faqs.map((faq, i) => (
-                <div key={i} className="border-t border-charcoal-100/60 py-6 first:border-t-0 first:pt-0 sm:py-7">
+                <motion.div
+                  key={i}
+                  variants={reduce ? undefined : scopeItemVariants}
+                  className="border-t border-charcoal-100/60 py-6 first:border-t-0 first:pt-0 sm:py-7"
+                >
                   <dt className="font-serif text-[20px] leading-tight text-charcoal-500 sm:text-[22px]">
                     {faq.q}
                   </dt>
@@ -213,9 +258,9 @@ export function ServiceTemplate(props: ServiceTemplateProps) {
                     className="mt-3 font-sans text-[14px] leading-[1.7] text-charcoal-300 sm:text-[15px] sm:leading-[1.75]"
                     dangerouslySetInnerHTML={{ __html: faq.a }}
                   />
-                </div>
+                </motion.div>
               ))}
-            </dl>
+            </motion.dl>
           </div>
         </section>
       )}

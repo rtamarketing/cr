@@ -1,5 +1,8 @@
+"use client";
+
 import Image from "next/image";
 import MagneticButton from "@/components/ui/MagneticButton";
+import { motion, useReducedMotion } from "motion/react";
 
 type CTABandProps = {
   eyebrow?: string;
@@ -22,16 +25,31 @@ export function CTABand({
   secondaryHref = "tel:+18562347789",
   secondaryLabel = "Or call. 856-234-7789",
 }: CTABandProps) {
+  const reduce = useReducedMotion();
   return (
     <section aria-labelledby="cta-heading" className="relative isolate overflow-hidden">
       <div className="absolute inset-0 -z-10">
-        <Image src={image} alt="" fill sizes="100vw" className="object-cover" />
+        <motion.div
+          className="absolute inset-0"
+          initial={reduce ? false : { scale: 1.08 }}
+          whileInView={reduce ? undefined : { scale: 1 }}
+          viewport={{ once: true, margin: "0px 0px -10% 0px" }}
+          transition={{ duration: 1.6, ease: [0.16, 1, 0.3, 1] }}
+        >
+          <Image src={image} alt="" fill sizes="100vw" className="object-cover" />
+        </motion.div>
         <div className="absolute inset-0 bg-charcoal-500/85" aria-hidden />
         <div className="absolute inset-0 bg-gradient-to-r from-charcoal-500/95 via-charcoal-500/80 to-transparent" aria-hidden />
       </div>
 
       <div className="container-site py-16 text-ivory lg:py-24">
-        <div className="max-w-3xl">
+        <motion.div
+          className="max-w-3xl"
+          initial={reduce ? false : { opacity: 0, y: 24 }}
+          whileInView={reduce ? undefined : { opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "0px 0px -10% 0px" }}
+          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+        >
           <p className="eyebrow flex items-center gap-3 text-ivory/70">
             <span className="block h-px w-12 bg-gold-300" aria-hidden />
             {eyebrow}
@@ -54,7 +72,7 @@ export function CTABand({
               {secondaryLabel}
             </a>
           </div>
-        </div>
+        </motion.div>
       </div>
     </section>
   );

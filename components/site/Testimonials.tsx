@@ -1,3 +1,7 @@
+"use client";
+
+import { motion, useReducedMotion } from "motion/react";
+
 type Review = {
   quote: string;
   name: string;
@@ -46,7 +50,23 @@ function QuoteMark() {
   );
 }
 
+const containerVariants = {
+  hidden: {},
+  show: { transition: { staggerChildren: 0.12, delayChildren: 0.05 } },
+};
+
+const itemVariants = {
+  hidden: { opacity: 0, y: 28 },
+  show: {
+    opacity: 1,
+    y: 0,
+    transition: { type: "spring" as const, damping: 22, stiffness: 110, mass: 0.7 },
+  },
+};
+
 export function Testimonials() {
+  const reduce = useReducedMotion();
+
   return (
     <section aria-labelledby="testimonials-heading" className="container-site py-10 sm:py-16 lg:py-20">
       <div className="mx-auto max-w-2xl text-center">
@@ -63,10 +83,17 @@ export function Testimonials() {
         </p>
       </div>
 
-      <div className="mt-10 grid gap-px bg-charcoal-100/50 sm:mt-12 lg:grid-cols-3">
+      <motion.div
+        className="mt-10 grid gap-px bg-charcoal-100/50 sm:mt-12 lg:grid-cols-3"
+        variants={reduce ? undefined : containerVariants}
+        initial={reduce ? false : "hidden"}
+        whileInView={reduce ? undefined : "show"}
+        viewport={{ once: true, margin: "0px 0px -8% 0px" }}
+      >
         {reviews.map((r, i) => (
-          <figure
+          <motion.figure
             key={r.name}
+            variants={reduce ? undefined : itemVariants}
             className={`relative flex flex-col gap-5 bg-ivory p-7 sm:gap-6 sm:p-10 ${
               i === 1 ? "lg:bg-ivory-200/40" : ""
             }`}
@@ -82,9 +109,9 @@ export function Testimonials() {
               </p>
               <p className="mt-2 font-sans text-[12px] text-charcoal-300">{r.scope}</p>
             </figcaption>
-          </figure>
+          </motion.figure>
         ))}
-      </div>
+      </motion.div>
 
       <p className="mt-10 text-center font-sans text-[12px] uppercase tracking-eyebrow text-charcoal-300 sm:mt-12 sm:text-[13px]">
         Read all reviews on{" "}
