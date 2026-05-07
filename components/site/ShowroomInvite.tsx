@@ -31,7 +31,7 @@ export function ShowroomInvite() {
             <span className="italic text-gold-200">before a hammer is swung.</span>
           </h2>
           <p className="mt-5 max-w-2xl font-sans text-[15px] leading-[1.7] text-ivory/80 sm:mt-6 sm:text-[16px] sm:leading-[1.75]">
-            Our consultations happen at our Cherry Hill showroom, where you can walk through your kitchen on the 3D modeling table, hold the cabinet door, and see the stone in your light. Most clients leave with answers to questions they did not know they had.
+            Our consultations happen at our Cherry Hill showroom, where you can walk through your kitchen on the 3D modeling table, hold the cabinet door, and see the stone in your light. Most clients leave with answers to questions they did not know they had.
           </p>
 
           <ul className="mt-7 grid grid-cols-1 gap-x-10 gap-y-3 font-sans text-[14px] text-ivory/85 sm:mt-8 sm:grid-cols-2 sm:gap-x-12">
@@ -69,7 +69,7 @@ export function ShowroomInvite() {
               Visit
             </p>
             <p className="mt-3 font-serif text-[22px] leading-tight text-ivory sm:text-[24px]">
-              Cherry Hill, New Jersey
+              Cherry Hill, New Jersey
             </p>
             <p className="mt-2 font-sans text-[13px] text-ivory/75">
               Showroom address shared at booking.<br />

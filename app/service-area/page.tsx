@@ -4,9 +4,9 @@ import CTABand from "@/components/site/CTABand";
 import ServiceAreaTowns from "@/components/site/ServiceAreaTowns";
 
 export const metadata: Metadata = {
-  title: "Service Area. Cherry Hill, Voorhees, Moorestown, Marlton and Mt Laurel",
+  title: "Service Area. Cherry Hill, Voorhees, Moorestown, Marlton and Mt Laurel",
   description:
-    "Creative Remodeling and Design serves Cherry Hill, Voorhees, Moorestown, Marlton, Mt Laurel and the surrounding South Jersey towns. Headquartered in Cherry Hill, NJ.",
+    "Creative Remodeling and Design serves Cherry Hill, Voorhees, Moorestown, Marlton, Mt Laurel and the surrounding South Jersey towns. Headquartered in Cherry Hill, NJ.",
   alternates: { canonical: "/service-area" },
 };
 
@@ -20,7 +20,7 @@ const towns = [
   {
     name: "Voorhees",
     href: "/service-area/voorhees",
-    note: "Sister town. We have been working in Voorhees as long as we have been working in Cherry Hill.",
+    note: "Sister town. We have been working in Voorhees as long as we have been working in Cherry Hill.",
     tag: "Active",
   },
   {
@@ -60,17 +60,17 @@ export default function ServiceAreaPage() {
         ]}
         title={
           <>
-            Rooted in Cherry Hill,{" "}
-            <span className="italic text-gold-400">at home across South Jersey.</span>
+            Rooted in Cherry Hill,{" "}
+            <span className="italic text-gold-400">at home across South Jersey.</span>
           </>
         }
-        lede="Our office and showroom sit in the middle of Cherry Hill, New Jersey. Most of the homes we build in are within a thirty-minute radius. Voorhees, Moorestown, Evesham, Marlton, Mt Laurel. Close enough that our crew is on site by 8 a.m. and the project manager is there by lunch."
+        lede="Our office and showroom sit in the middle of Cherry Hill, New Jersey. Most of the homes we build in are within a thirty-minute radius. Voorhees, Moorestown, Evesham, Marlton, Mt Laurel. Close enough that our crew is on site by 8 a.m. and the project manager is there by lunch."
         image={{ src: "/images/projects/kitchens/kitchen-galam-01.jpg", alt: "A finished Creative Remodeling kitchen in South Jersey" }}
       />
 
       <ServiceAreaTowns />
 
-      <section className="container-site py-12 sm:py-20 lg:py-24">
+      <section className="container-site py-10 sm:py-16 lg:py-20">
         <div className="grid gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3 lg:gap-6">
           {towns.map((t, i) => (
             <a
@@ -78,7 +78,7 @@ export default function ServiceAreaPage() {
               href={t.href}
               data-reveal
               data-reveal-delay={Math.min((i % 3) * 120, 400)}
-              className="group tilt-card relative flex min-h-[220px] flex-col gap-3 border border-charcoal-100/60 bg-ivory p-6 shadow-soft hover:shadow-soft-lg sm:min-h-[240px] sm:p-7"
+              className="group tilt-card relative flex min-h-[220px] flex-col gap-3 rounded-2xl border border-charcoal-100/60 bg-ivory p-6 shadow-soft hover:shadow-soft-lg sm:min-h-[240px] sm:p-7"
             >
               <span className="font-sans text-[10px] uppercase tracking-eyebrow text-gold-500">
                 {i === 0 ? "Headquartered in" : t.tag}

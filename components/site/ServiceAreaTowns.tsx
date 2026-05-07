@@ -15,7 +15,7 @@ const towns = [
   {
     name: "Voorhees",
     href: "/service-area/voorhees",
-    note: "Sister town. We have been working in Voorhees as long as we have been working in Cherry Hill.",
+    note: "Sister town. We have been working in Voorhees as long as we have been working in Cherry Hill.",
     tag: "Active",
     image: "/images/projects/bathrooms/bathroom-tober-01.jpg",
     counts: { years: 16, projects: 180 },
@@ -59,7 +59,7 @@ export function ServiceAreaTowns() {
   const active = towns[hovered];
 
   return (
-    <section className="relative isolate overflow-hidden bg-charcoal-500 py-12 text-ivory sm:py-20 lg:py-24">
+    <section className="relative isolate overflow-hidden bg-charcoal-500 py-12 text-ivory sm:py-16 lg:py-20">
       {/* Animated background image that switches per town */}
       <div className="absolute inset-0 -z-10">
         {towns.map((t, i) => (
@@ -92,7 +92,7 @@ export function ServiceAreaTowns() {
             </h2>
           </div>
           <p className="font-sans text-[15px] leading-[1.7] text-ivory/70 sm:text-[16px] lg:col-span-5">
-            Our project management and installation work is intentionally focused on the corridor between Cherry Hill and Mt Laurel. Close enough that the project manager can be on your site by lunch.
+            Our project management and installation work is intentionally focused on the corridor between Cherry Hill and Mt Laurel. Close enough that the project manager can be on your site by lunch.
           </p>
         </div>
 

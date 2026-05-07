@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import ServiceTemplate from "@/components/site/ServiceTemplate";
 
 export const metadata: Metadata = {
-  title: "Custom Roofing in Cherry Hill, NJ",
+  title: "Custom Roofing in Cherry Hill, NJ",
   description:
-    "Design-build roofing in Cherry Hill, Voorhees, and Moorestown. A quiet architectural envelope built to protect your home and complement its character for decades.",
+    "Design-build roofing in Cherry Hill, Voorhees, and Moorestown. A quiet architectural envelope built to protect your home and complement its character for decades.",
   alternates: { canonical: "/services/roofing" },
 };
 

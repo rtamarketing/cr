@@ -48,7 +48,7 @@ function QuoteMark() {
 
 export function Testimonials() {
   return (
-    <section aria-labelledby="testimonials-heading" className="container-site py-12 sm:py-20 lg:py-24">
+    <section aria-labelledby="testimonials-heading" className="container-site py-10 sm:py-16 lg:py-20">
       <div className="mx-auto max-w-2xl text-center">
         <p className="eyebrow inline-flex items-center gap-3">
           <span className="gold-rule" aria-hidden />
@@ -88,7 +88,7 @@ export function Testimonials() {
 
       <p className="mt-10 text-center font-sans text-[12px] uppercase tracking-eyebrow text-charcoal-300 sm:mt-12 sm:text-[13px]">
         Read all reviews on{" "}
-        <a className="link-underline text-charcoal-500" href="https://www.houzz.com/professionals/design-build-firms/creative-remodeling-and-design-pfvwus-pf~402676355" target="_blank" rel="noreferrer">
+        <a className="link-underline text-charcoal-500" href="https://www.houzz.com/professionals/design‑build-firms/creative-remodeling-and-design-pfvwus-pf~402676355" target="_blank" rel="noreferrer">
           Houzz
         </a>{" "}
         ·{" "}

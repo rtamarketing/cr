@@ -9,6 +9,7 @@ import MaterialsPalette from "@/components/site/MaterialsPalette";
 import ImageMarquee from "@/components/site/ImageMarquee";
 import ImageMosaic from "@/components/site/ImageMosaic";
 import StickyShowcase from "@/components/site/StickyShowcase";
+import USPs from "@/components/site/USPs";
 import ProcessPreview from "@/components/site/ProcessPreview";
 import Testimonials from "@/components/site/Testimonials";
 import ServiceArea from "@/components/site/ServiceArea";
@@ -22,12 +23,13 @@ export default function HomePage() {
       <ImageMarquee />
       <RecognitionMarquee />
       <TrustStrip />
+      <USPs />
       <DesignBuildDifference />
       <ServicesPreview />
       <ImageMosaic />
-      <WhyUs />
       <FeaturedProject />
       <StickyShowcase />
+      <WhyUs />
       <MaterialsPalette />
       <ProcessPreview />
       <Testimonials />

@@ -15,7 +15,7 @@ type CTABandProps = {
 export function CTABand({
   eyebrow = "Schedule a Visit",
   title,
-  body = "Bring your floor plan, your Pinterest board, your wish list. Or just bring your questions. The first conversation is at our showroom in Cherry Hill, by appointment.",
+  body = "Bring your floor plan, your Pinterest board, your wish list. Or just bring your questions. The first conversation is at our showroom in Cherry Hill, by appointment.",
   image = "/images/projects/kitchens/kitchen-cotardo-01.jpg",
   primaryHref = "/contact",
   primaryLabel = "Schedule a Showroom Visit",

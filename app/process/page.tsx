@@ -110,13 +110,13 @@ export default function ProcessPage() {
             <span className="italic text-gold-400">one signature.</span>
           </>
         }
-        lede="A design-build project is supposed to feel like one project, not five. Here is exactly how we run it from the first showroom conversation to the year-two phone call. Plain language, on purpose."
+        lede="A design‑build project is supposed to feel like one project, not five. Here is exactly how we run it from the first showroom conversation to the year-two phone call. Plain language, on purpose."
         image={{ src: "/images/projects/kitchens/kitchen-cotardo-02.jpg", alt: "A finished Creative Remodeling project" }}
       />
 
       <ProcessChapters chapters={chapters} />
 
-      <section className="bg-ivory-200/40 py-12 sm:py-20 lg:py-24">
+      <section className="bg-ivory-200/40 py-10 sm:py-16 lg:py-20">
         <div className="container-site grid gap-8 sm:gap-10 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-5">
             <p className="eyebrow flex items-center gap-3">

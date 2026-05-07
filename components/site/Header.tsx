@@ -249,7 +249,7 @@ export function Header() {
             </a>
           </div>
           <p className="mt-6 font-sans text-[10px] uppercase tracking-eyebrow text-charcoal-200">
-            Family-owned · Cherry Hill, NJ
+            Family-owned · Cherry Hill, NJ
           </p>
         </nav>
       </div>

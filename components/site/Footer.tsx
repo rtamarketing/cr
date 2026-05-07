@@ -36,7 +36,7 @@ export function Footer() {
           <div className="lg:col-span-4">
             <Wordmark variant="footer" />
             <p className="mt-6 max-w-xs font-sans text-[14px] leading-relaxed text-ivory/70">
-              A third-generation design-build firm in Cherry Hill, New Jersey. Drawn, planned and built by one team, from the first sketch to the last finished detail.
+              A third-generation design‑build firm in Cherry Hill, New Jersey. Drawn, planned and built by one team, from the first sketch to the last finished detail.
             </p>
             <p className="mt-6 font-sans text-[12px] uppercase tracking-eyebrow text-gold-200">
               Family-owned · Since 2007
@@ -66,11 +66,11 @@ export function Footer() {
           <div className="lg:col-span-2">
             <p className="font-sans text-[11px] uppercase tracking-eyebrow text-ivory/50">Service Area</p>
             <ul className="mt-4 space-y-3 font-sans text-[14px] text-ivory/85">
-              <li><a className="hover:text-gold-200" href="/service-area/cherry-hill">Cherry Hill</a></li>
+              <li><a className="hover:text-gold-200" href="/service-area/cherry-hill">Cherry Hill</a></li>
               <li><a className="hover:text-gold-200" href="/service-area/voorhees">Voorhees</a></li>
               <li><a className="hover:text-gold-200" href="/service-area/moorestown">Moorestown</a></li>
               <li><a className="hover:text-gold-200" href="/service-area/marlton">Marlton</a></li>
-              <li><a className="hover:text-gold-200" href="/service-area/mt-laurel">Mt Laurel</a></li>
+              <li><a className="hover:text-gold-200" href="/service-area/mt-laurel">Mt Laurel</a></li>
             </ul>
           </div>
 
@@ -119,7 +119,7 @@ export function Footer() {
                   <path d="M10.5 9.5l4.5 2.5-4.5 2.5z" fill="currentColor" />
                 </svg>
               </a>
-              <a href="https://www.houzz.com/professionals/design-build-firms/creative-remodeling-and-design-pfvwus-pf~402676355" aria-label="Houzz" target="_blank" rel="noreferrer" className="hover:text-gold-200">
+              <a href="https://www.houzz.com/professionals/design‑build-firms/creative-remodeling-and-design-pfvwus-pf~402676355" aria-label="Houzz" target="_blank" rel="noreferrer" className="hover:text-gold-200">
                 <svg width="18" height="20" viewBox="0 0 18 20" fill="none" aria-hidden>
                   <path d="M2 2v16M16 2v16M2 10h14" stroke="currentColor" strokeWidth="1.4" />
                   <path d="M9 10v8" stroke="currentColor" strokeWidth="1.4" />

@@ -49,7 +49,7 @@ export function LeadForm({ bare = false }: LeadFormProps = {}) {
     <section
       id="contact"
       aria-labelledby="contact-heading"
-      className={bare ? "" : "container-site py-12 sm:py-20 lg:py-24"}
+      className={bare ? "" : "container-site py-10 sm:py-16 lg:py-20"}
     >
       <div className={bare ? "" : "grid gap-8 sm:gap-10 lg:grid-cols-12 lg:gap-12"}>
         {!bare && (

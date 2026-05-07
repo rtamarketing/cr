@@ -110,11 +110,15 @@ body {
   }
 
   .img-frame {
-    @apply relative overflow-hidden border border-charcoal-100/50 bg-ivory shadow-soft transition-shadow duration-500;
+    @apply relative overflow-hidden rounded-2xl border border-charcoal-100/50 bg-ivory shadow-soft transition-shadow duration-500;
   }
 
   .img-frame:hover {
     @apply shadow-soft-lg;
+  }
+
+  .nowrap-group {
+    white-space: nowrap;
   }
 
   .balance {

@@ -25,7 +25,7 @@ const generations: StickyChapter[] = [
     n: "III",
     pillar: "Third Generation · 2007 to Today",
     title: "Joe Sananes.",
-    body: "Founded Creative Remodeling and Design in Cherry Hill in 2007. Twenty-plus years drawing, framing and finishing South Jersey homes. The first generation in the family to draw in 3D, but he still keeps a pencil in his shirt pocket.",
+    body: "Founded Creative Remodeling and Design in Cherry Hill in 2007. Twenty-plus years drawing, framing and finishing South Jersey homes. The first generation in the family to draw in 3D, but he still keeps a pencil in his shirt pocket.",
     image: "/images/projects/kitchens/kitchen-galam-01.jpg",
   },
 ];
@@ -33,7 +33,7 @@ const generations: StickyChapter[] = [
 export const metadata: Metadata = {
   title: "About. Three Generations of Craftsmen",
   description:
-    "Creative Remodeling and Design is a third-generation, family-owned design-build firm in Cherry Hill, NJ. Meet Joe Sananes, the team, and the way we work.",
+    "Creative Remodeling and Design is a third-generation, family-owned design‑build firm in Cherry Hill, NJ. Meet Joe Sananes, the team, and the way we work.",
   alternates: { canonical: "/about" },
 };
 
@@ -75,7 +75,7 @@ export default function AboutPage() {
             <span className="italic text-gold-400">now in its third generation.</span>
           </>
         }
-        lede="Creative Remodeling and Design is the family business Joe Sananes was raised inside. His grandfather was a builder. His father was a builder. Joe started swinging a hammer when most kids were studying for the SATs. The studio in Cherry Hill is where that twenty-plus years of craft now sits down with a pencil and a 3D modeling table."
+        lede="Creative Remodeling and Design is the family business Joe Sananes was raised inside. His grandfather was a builder. His father was a builder. Joe started swinging a hammer when most kids were studying for the SATs. The studio in Cherry Hill is where that twenty-plus years of craft now sits down with a pencil and a 3D modeling table."
         image={{ src: "/images/projects/kitchens/kitchen-cotardo-01.jpg", alt: "A finished Creative Remodeling kitchen" }}
       />
 
@@ -86,7 +86,7 @@ export default function AboutPage() {
             What Design-Build Actually Means
           </p>
           <h2 className="balance mt-4 text-[28px] leading-[1.08] sm:mt-5 sm:text-[40px] lg:text-[48px]">
-            We are a design-build firm,
+            We are a design‑build firm,
             <br />
             <span className="italic text-charcoal-300">which is a long way of saying:</span>{" "}
             <span className="italic text-gold-400">we do not hand you off.</span>
@@ -96,7 +96,7 @@ export default function AboutPage() {
               Most remodeling projects fail in the gaps between people. An architect draws. A contractor builds something slightly different. A cabinet store sells pieces that do not quite match. A homeowner spends weekends chasing estimates, comparing tile samples, and trying to stitch it all together.
             </p>
             <p>
-              We built our company to close those gaps. As a design-build firm, we are responsible for every stage of your project under one roof. Concept, layout, 3D visualization, material selection, permitting, demolition, construction, finish carpentry, and the final walkthrough all live with us.
+              We built our company to close those gaps. As a design‑build firm, we are responsible for every stage of your project under one roof. Concept, layout, 3D visualization, material selection, permitting, demolition, construction, finish carpentry, and the final walkthrough all live with us.
             </p>
             <p>
               You meet with one team. You approve one vision. You hold one company accountable from the first sketch to the last detail.
@@ -183,7 +183,7 @@ export default function AboutPage() {
             </h2>
             <div className="mt-5 space-y-4 font-sans text-[15px] leading-[1.8] text-ivory/80 sm:mt-6 sm:text-[16px] sm:leading-[1.85]">
               <p>
-                Joe (Assaf) Sananes leads every Creative Remodeling project. He started in his father&rsquo;s shop, learned framing and finish carpentry from his grandfather, and has been drawing kitchens for South Jersey families for more than twenty years.
+                Joe (Assaf) Sananes leads every Creative Remodeling project. He started in his father&rsquo;s shop, learned framing and finish carpentry from his grandfather, and has been drawing kitchens for South Jersey families for more than twenty years.
               </p>
               <p>
                 Clients come to him to walk through a half-formed idea. They leave with a plan, a sequence and a price they can actually live inside. He is the reason the same families keep calling back when the next room needs work.
@@ -241,7 +241,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="container-site py-12 sm:py-20 lg:py-24">
+      <section className="container-site py-10 sm:py-16 lg:py-20">
         <div className="grid gap-8 sm:gap-10 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-4">
             <p className="eyebrow flex items-center gap-3">
@@ -281,7 +281,7 @@ export default function AboutPage() {
             <span className="italic text-gold-200">We will bring the pencil.</span>
           </>
         }
-        body="The first conversation is at our Cherry Hill showroom, by appointment. About an hour. You leave with answers, not a brochure."
+        body="The first conversation is at our Cherry Hill showroom, by appointment. About an hour. You leave with answers, not a brochure."
       />
     </>
   );

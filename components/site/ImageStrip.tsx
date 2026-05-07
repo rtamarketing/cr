@@ -13,7 +13,7 @@ export function ImageStrip({ eyebrow, title, description, images, variant = "ivo
   return (
     <section
       aria-label={typeof title === "string" ? title : "Image gallery"}
-      className={`relative overflow-hidden py-12 sm:py-20 lg:py-24 ${
+      className={`relative overflow-hidden py-10 sm:py-16 lg:py-20 ${
         isDark ? "bg-charcoal-500 text-ivory" : "bg-ivory"
       }`}
     >

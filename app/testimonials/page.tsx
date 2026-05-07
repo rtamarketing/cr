@@ -7,7 +7,7 @@ import ImageStrip from "@/components/site/ImageStrip";
 export const metadata: Metadata = {
   title: "Testimonials. What Clients Say",
   description:
-    "Verified reviews of Creative Remodeling and Design from families across South Jersey. Verbatim from Houzz, Google and Angi.",
+    "Verified reviews of Creative Remodeling and Design from families across South Jersey. Verbatim from Houzz, Google and Angi.",
   alternates: { canonical: "/testimonials" },
 };
 
@@ -121,7 +121,7 @@ export default function TestimonialsPage() {
         ]}
       />
 
-      <section className="container-site py-12 sm:py-20 lg:py-24">
+      <section className="container-site py-10 sm:py-16 lg:py-20">
         <div className="space-y-14 sm:space-y-20">
           {reviews.map((r, i) => (
             <article
@@ -163,7 +163,7 @@ export default function TestimonialsPage() {
         </div>
       </section>
 
-      <section className="bg-ivory-200/40 py-12 sm:py-20 lg:py-24">
+      <section className="bg-ivory-200/40 py-10 sm:py-16 lg:py-20">
         <div className="container-site">
           <div className="max-w-2xl">
             <p className="eyebrow flex items-center gap-3">
@@ -194,7 +194,7 @@ export default function TestimonialsPage() {
 
           <p className="mt-10 max-w-2xl font-sans text-[14px] italic text-charcoal-300 sm:mt-12">
             Read every review on{" "}
-            <a className="link-underline text-charcoal-500" href="https://www.houzz.com/professionals/design-build-firms/creative-remodeling-and-design-pfvwus-pf~402676355" target="_blank" rel="noreferrer">
+            <a className="link-underline text-charcoal-500" href="https://www.houzz.com/professionals/design‑build-firms/creative-remodeling-and-design-pfvwus-pf~402676355" target="_blank" rel="noreferrer">
               Houzz
             </a>{" "}
             ·{" "}

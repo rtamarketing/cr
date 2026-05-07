@@ -25,16 +25,16 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.creativerd.com"),
   title: {
-    default: "Creative Remodeling and Design. Design-Build in Cherry Hill, NJ",
+    default: "Creative Remodeling and Design. Design-Build in Cherry Hill, NJ",
     template: "%s · Creative Remodeling and Design",
   },
   description:
-    "A third-generation design-build firm in Cherry Hill, NJ. Kitchen renovations, first-floor remodels, home additions and roofing, drawn, planned and built by one team.",
+    "A third-generation design‑build firm in Cherry Hill, NJ. Kitchen renovations, first-floor remodels, home additions and roofing, drawn, planned and built by one team.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Creative Remodeling and Design. Design-Build in Cherry Hill, NJ",
+    title: "Creative Remodeling and Design. Design-Build in Cherry Hill, NJ",
     description:
       "Three generations of craftsmen. One team, from concept to completion.",
     url: "https://www.creativerd.com",
@@ -62,7 +62,7 @@ const localBusinessJsonLd = {
   "@type": "GeneralContractor",
   name: "Creative Remodeling and Design",
   description:
-    "Family-owned design-build firm in Cherry Hill, NJ. Concept-to-completion kitchen renovations, first-floor remodels, home additions and roofing.",
+    "Family-owned design‑build firm in Cherry Hill, NJ. Concept-to-completion kitchen renovations, first-floor remodels, home additions and roofing.",
   url: "https://www.creativerd.com",
   telephone: "+1-856-234-7789",
   email: "creative_remodeling@yahoo.com",
@@ -87,7 +87,7 @@ const localBusinessJsonLd = {
     "https://www.instagram.com/luxurydesignbuild1/",
     "https://www.facebook.com/creative.remodeling",
     "https://www.youtube.com/user/Creativerd1",
-    "https://www.houzz.com/professionals/design-build-firms/creative-remodeling-and-design-pfvwus-pf~402676355",
+    "https://www.houzz.com/professionals/design‑build-firms/creative-remodeling-and-design-pfvwus-pf~402676355",
   ],
 };
 

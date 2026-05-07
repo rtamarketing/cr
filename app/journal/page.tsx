@@ -7,16 +7,16 @@ import SubscribeForm from "@/components/site/SubscribeForm";
 export const metadata: Metadata = {
   title: "Journal. Notes from the Studio",
   description:
-    "Notes on design-build renovations, materials and the way South Jersey homes are evolving. From the Creative Remodeling and Design studio in Cherry Hill, NJ.",
+    "Notes on design‑build renovations, materials and the way South Jersey homes are evolving. From the Creative Remodeling and Design studio in Cherry Hill, NJ.",
   alternates: { canonical: "/journal" },
 };
 
 const planned = [
   {
     category: "Field Notes",
-    title: "What &lsquo;design-build&rsquo; actually means (and what it doesn&rsquo;t)",
+    title: "What &lsquo;design‑build&rsquo; actually means (and what it doesn&rsquo;t)",
     teaser:
-      "Half the questions we get on a first call are still about the difference between a contractor, a designer and a design-build firm. So we wrote it down once and for all.",
+      "Half the questions we get on a first call are still about the difference between a contractor, a designer and a design‑build firm. So we wrote it down once and for all.",
     eta: "March",
     image: "/images/projects/kitchens/kitchen-cotardo-01.jpg",
   },
@@ -60,11 +60,11 @@ export default function JournalPage() {
             Notes from the studio.
           </>
         }
-        lede="A short, slow-moving collection of pieces about the design-build trade. Materials we love, mistakes we have learned to draw around, and the parts of a renovation no one explains until you are standing in the middle of one. The first essays publish in the first quarter."
+        lede="A short, slow-moving collection of pieces about the design‑build trade. Materials we love, mistakes we have learned to draw around, and the parts of a renovation no one explains until you are standing in the middle of one. The first essays publish in the first quarter."
         image={{ src: "/images/projects/kitchens/kitchen-shapiro-detail.jpg", alt: "Marble backsplash detail, the kind of moment our journal lingers on" }}
       />
 
-      <section className="container-site py-12 sm:py-20 lg:py-24">
+      <section className="container-site py-10 sm:py-16 lg:py-20">
         <div className="grid gap-10 sm:gap-12 lg:grid-cols-12 lg:gap-16">
           <aside className="lg:col-span-4">
             <p className="eyebrow flex items-center gap-3">
@@ -91,7 +91,7 @@ export default function JournalPage() {
                 key={i}
                 data-rise
                 data-reveal-delay={Math.min(i * 100, 400)}
-                className="image-cinematic group grid grid-cols-1 overflow-hidden border border-charcoal-100/60 bg-ivory shadow-soft transition-shadow duration-500 hover:shadow-soft-lg sm:grid-cols-5"
+                className="image-cinematic group grid grid-cols-1 overflow-hidden rounded-2xl border border-charcoal-100/60 bg-ivory shadow-soft transition-shadow duration-500 hover:shadow-soft-lg sm:grid-cols-5"
               >
                 <div className="relative aspect-[4/3] sm:col-span-2 sm:aspect-auto">
                   <Image

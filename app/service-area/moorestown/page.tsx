@@ -110,8 +110,8 @@ export default function MoorestownPage() {
           a: "In most cases, yes. Moorestown Township typically requires permits for work involving plumbing, electrical, structural changes, or gas line relocation. We handle permit coordination as part of our project management.",
         },
         {
-          q: "What is the difference between a design-build firm and a regular contractor?",
-          a: "A regular contractor builds from plans drawn by someone else. A design-build firm handles both the design and the construction in one place. That means fewer miscommunications, one accountable team, and a smoother project overall.",
+          q: "What is the difference between a design‑build firm and a regular contractor?",
+          a: "A regular contractor builds from plans drawn by someone else. A design‑build firm handles both the design and the construction in one place. That means fewer miscommunications, one accountable team, and a smoother project overall.",
         },
         {
           q: "Will I see my kitchen before construction begins?",
@@ -119,7 +119,7 @@ export default function MoorestownPage() {
         },
         {
           q: "Do you only do kitchens?",
-          a: "Kitchens are one of our most requested projects, and we also take on first-floor additions, whole-home design-build projects, basements, and roofing.",
+          a: "Kitchens are one of our most requested projects, and we also take on first-floor additions, whole-home design‑build projects, basements, and roofing.",
         },
       ]}
       otherTowns={[

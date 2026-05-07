@@ -7,7 +7,7 @@ import LionDivider from "@/components/ui/LionDivider";
 export const metadata: Metadata = {
   title: "Portfolio. Recent Renovations and Additions",
   description:
-    "A selection of Creative Remodeling and Design projects across South Jersey. Before-and-after kitchens, first-floor renovations, additions, basements and bathrooms.",
+    "A selection of Creative Remodeling and Design projects across South Jersey. Before-and-after kitchens, first-floor renovations, additions, basements and bathrooms.",
   alternates: { canonical: "/portfolio" },
 };
 
@@ -196,7 +196,7 @@ export default function PortfolioPage() {
             <span className="italic text-gold-400">What we built.</span>
           </>
         }
-        lede="A small selection of recent Creative Remodeling projects across South Jersey. We lead with before-and-afters because the finished room only tells half the story. The other half is the room we started with."
+        lede="A small selection of recent Creative Remodeling projects across South Jersey. We lead with before-and-afters because the finished room only tells half the story. The other half is the room we started with."
         image={{ src: "/images/projects/kitchens/kitchen-galam-01.jpg", alt: "A finished Creative Remodeling kitchen" }}
       />
 
@@ -254,9 +254,9 @@ export default function PortfolioPage() {
               href={`/portfolio/${p.slug}`}
               data-reveal
               data-reveal-delay={Math.min((i % 3) * 120, 400)}
-              className="group tilt-card relative flex flex-col overflow-hidden border border-charcoal-100/60 bg-ivory shadow-soft hover:shadow-soft-lg"
+              className="group tilt-card relative flex flex-col overflow-hidden rounded-2xl border border-charcoal-100/60 bg-ivory shadow-soft hover:shadow-soft-lg"
             >
-              <div className="image-zoom relative aspect-[4/3] w-full overflow-hidden">
+              <div className="image-zoom relative aspect-[4/3] w-full overflow-hidden rounded-t-2xl">
                 <Image
                   src={p.image}
                   alt={p.title}
@@ -313,7 +313,7 @@ export default function PortfolioPage() {
           <LionDivider />
           <p className="mx-auto mt-6 max-w-3xl text-center font-serif text-[18px] italic leading-[1.45] text-charcoal-400 sm:mt-7 sm:text-[22px]">
             More work lives on{" "}
-            <a className="link-underline not-italic text-charcoal-500" href="https://www.houzz.com/professionals/design-build-firms/creative-remodeling-and-design-pfvwus-pf~402676355" target="_blank" rel="noreferrer">
+            <a className="link-underline not-italic text-charcoal-500" href="https://www.houzz.com/professionals/design‑build-firms/creative-remodeling-and-design-pfvwus-pf~402676355" target="_blank" rel="noreferrer">
               Houzz
             </a>{" "}
             and{" "}

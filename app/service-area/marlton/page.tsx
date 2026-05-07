@@ -114,16 +114,16 @@ export default function MarltonPage() {
           a: "Yes, most kitchen renovations in Marlton require permits, especially if you are moving plumbing, electrical, or load-bearing walls. We handle the permit process with Evesham Township as part of our project management.",
         },
         {
-          q: "What is the benefit of using a design-build firm over a designer plus a separate contractor?",
+          q: "What is the benefit of using a design‑build firm over a designer plus a separate contractor?",
           a: "One team, one contract, one point of accountability. You avoid the common problem of a beautiful design that the contractor later says is not buildable, or a contractor blaming the designer when something does not fit. We design what we build and build what we design.",
         },
         {
           q: "What areas do you serve besides Marlton?",
-          a: "We serve Marlton and the rest of Evesham Township, along with Cherry Hill, Voorhees, Moorestown, and nearby South Jersey communities.",
+          a: "We serve Marlton and the rest of Evesham Township, along with Cherry Hill, Voorhees, Moorestown, and nearby South Jersey communities.",
         },
         {
           q: "How do I get started?",
-          a: "The first step is a consultation at our Cabinet Design Center in Cherry Hill. You can schedule through our website or reach out to our team directly.",
+          a: "The first step is a consultation at our Cabinet Design Center in Cherry Hill. You can schedule through our website or reach out to our team directly.",
         },
       ]}
       otherTowns={[

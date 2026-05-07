@@ -64,7 +64,7 @@ const pillars: Pillar[] = [
 
 export function WhyUs() {
   return (
-    <section aria-labelledby="why-us" className="container-site py-12 sm:py-20 lg:py-24">
+    <section aria-labelledby="why-us" className="container-site py-10 sm:py-16 lg:py-20">
       <div className="grid gap-8 sm:gap-10 lg:grid-cols-12 lg:gap-12">
         <div className="lg:col-span-5">
           <p className="eyebrow flex items-center gap-3">

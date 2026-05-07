@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import ServiceTemplate from "@/components/site/ServiceTemplate";
 
 export const metadata: Metadata = {
-  title: "Kitchen Renovations in Cherry Hill, NJ",
+  title: "Kitchen Renovations in Cherry Hill, NJ",
   description:
-    "Design-build kitchen renovations in Cherry Hill, Voorhees, and Moorestown. 3D design, showroom material selection, and full project management under one roof.",
+    "Design-build kitchen renovations in Cherry Hill, Voorhees, and Moorestown. 3D design, showroom material selection, and full project management under one roof.",
   alternates: { canonical: "/services/kitchen-renovations" },
 };
 
@@ -74,7 +74,7 @@ export default function KitchenRenovationsPage() {
         imageAlt: "Open-plan kitchen by Creative Remodeling with custom millwork and stone island",
         quote: {
           text: "We went from a dingy old-fashioned kitchen to a bright modern high-tech kitchen in exactly four weeks. They promised three to four weeks and that is what they delivered.",
-          attribution: "Rae M., Cherry Hill, NJ",
+          attribution: "Rae M., Cherry Hill, NJ",
         },
       }}
       gallery={[
@@ -102,8 +102,8 @@ export default function KitchenRenovationsPage() {
           a: "Structural changes, electrical work, plumbing modifications, and gas line work typically require permits through the Township. We handle the permitting process as part of our project management, so you are not chasing paperwork.",
         },
         {
-          q: "How is a design-build firm different from a regular contractor?",
-          a: "A design-build firm handles both the design and the construction of your project. Instead of hiring a designer, a cabinet shop, and a builder separately, you work with one team that owns the entire process from concept to completion.",
+          q: "How is a design‑build firm different from a regular contractor?",
+          a: "A design‑build firm handles both the design and the construction of your project. Instead of hiring a designer, a cabinet shop, and a builder separately, you work with one team that owns the entire process from concept to completion.",
         },
       ]}
       cta={{

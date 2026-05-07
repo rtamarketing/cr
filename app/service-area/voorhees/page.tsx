@@ -4,7 +4,7 @@ import LocationTemplate from "@/components/site/LocationTemplate";
 export const metadata: Metadata = {
   title: "Voorhees, NJ. Design-Build Renovations",
   description:
-    "Creative Remodeling and Design serves Voorhees Township from our Cherry Hill studio. Kitchens, first-floor and addition projects across The Ritz Center area, Lake Hazel, Brooke Mulford Pond and surrounding neighborhoods.",
+    "Creative Remodeling and Design serves Voorhees Township from our Cherry Hill studio. Kitchens, first-floor and addition projects across The Ritz Center area, Lake Hazel, Brooke Mulford Pond and surrounding neighborhoods.",
   alternates: { canonical: "/service-area/voorhees" },
 };
 
@@ -36,7 +36,7 @@ export default function VoorheesPage() {
         paragraphs: [
           "Voorhees is a mix of established colonials, townhomes, and newer construction, and every style calls for a slightly different approach to kitchen design. Most homes here were drawn before the open-plan kitchen was a thing. Sealed-off kitchens, formal dining and living rooms that nobody actually uses, and family rooms with a wall in the wrong place.",
           "Our most common Voorhees project is the conversion of that frozen formal layout into a floor that actually lives. The kitchen comes forward. The dining room becomes a flex space. A homework room, a second office, a music room. The family room opens up so the kids can be heard from the kitchen.",
-          "Voorhees is a fifteen-minute run from the studio. We are on site daily, and the showroom in Cherry Hill is a quick drive when you want to feel a slab in person.",
+          "Voorhees is a fifteen-minute run from the studio. We are on site daily, and the showroom in Cherry Hill is a quick drive when you want to feel a slab in person.",
         ],
       }}
       housingStock={[
@@ -116,11 +116,11 @@ export default function VoorheesPage() {
         },
         {
           q: "Will you help me pick cabinets, counters, and finishes?",
-          a: "Absolutely. That is one of the biggest reasons clients choose a design-build firm. You meet with our designer at the Cherry Hill showroom, see everything in person, and finalize selections with expert guidance. No running from store to store.",
+          a: "Absolutely. That is one of the biggest reasons clients choose a design‑build firm. You meet with our designer at the Cherry Hill showroom, see everything in person, and finalize selections with expert guidance. No running from store to store.",
         },
         {
           q: "How do I get started?",
-          a: "The best first step is scheduling a consultation at our Cherry Hill design showroom so you can see materials, meet the team, and begin the 3D design conversation.",
+          a: "The best first step is scheduling a consultation at our Cherry Hill design showroom so you can see materials, meet the team, and begin the 3D design conversation.",
         },
       ]}
       otherTowns={[

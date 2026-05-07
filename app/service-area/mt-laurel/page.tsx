@@ -4,7 +4,7 @@ import LocationTemplate from "@/components/site/LocationTemplate";
 export const metadata: Metadata = {
   title: "Mt Laurel, NJ. Design-Build Renovations",
   description:
-    "Whole-home renovations and additions in Mt Laurel, NJ. Older split-levels and colonials near Laurel Acres Park, newer construction near Ramblewood Farms, and homes around Spencer Park and Elbo Park.",
+    "Whole-home renovations and additions in Mt Laurel, NJ. Older split-levels and colonials near Laurel Acres Park, newer construction near Ramblewood Farms, and homes around Spencer Park and Elbo Park.",
   alternates: { canonical: "/service-area/mt-laurel" },
 };
 
@@ -16,27 +16,27 @@ export default function MtLaurelPage() {
       hero={{
         title: (
           <>
-            Mt Laurel calls us
+            Mt Laurel calls us
             <br />
             <span className="italic text-gold-400">when the whole home is ready.</span>
           </>
         ),
         lede: "Mt Laurel Township has a wide mix of home styles, from older split-levels and colonials in the neighborhoods near Laurel Acres Park to newer construction closer to Ramblewood Farms. We renovate kitchens throughout the township, including homes around Spencer Park and Elbo Park.",
         image: "/images/projects/additions/addition-tu-02.jpg",
-        imageAlt: "A whole-home renovation in Mt Laurel, NJ",
+        imageAlt: "A whole-home renovation in Mt Laurel, NJ",
       }}
       intro={{
         headline: (
           <>
-            Most Mt Laurel projects
+            Most Mt Laurel projects
             <br />
             <span className="italic text-gold-400">are bigger than one room.</span>
           </>
         ),
         paragraphs: [
-          "Each era of Mt Laurel home brings its own challenges. Load-bearing walls in unexpected places, older plumbing stacks, tight galley layouts, and closed-off floor plans that no longer suit the way families live today. We plan for all of it.",
-          "The Mt Laurel calls we get usually start as a kitchen and become whole-home conversations by the second meeting. Often there is a primary-suite addition on the back, a redrawn first floor, and a re-roof scheduled in the same year.",
-          "Mt Laurel is a thirty-minute run from the studio. The crew is on site daily, the project manager is there every working day, and we run the same schedule and clean-up cadence we would run on a Cherry Hill build.",
+          "Each era of Mt Laurel home brings its own challenges. Load-bearing walls in unexpected places, older plumbing stacks, tight galley layouts, and closed-off floor plans that no longer suit the way families live today. We plan for all of it.",
+          "The Mt Laurel calls we get usually start as a kitchen and become whole-home conversations by the second meeting. Often there is a primary-suite addition on the back, a redrawn first floor, and a re-roof scheduled in the same year.",
+          "Mt Laurel is a thirty-minute run from the studio. The crew is on site daily, the project manager is there every working day, and we run the same schedule and clean-up cadence we would run on a Cherry Hill build.",
         ],
       }}
       housingStock={[
@@ -69,7 +69,7 @@ export default function MtLaurelPage() {
         {
           label: "First-Floor Renovations",
           href: "/services/first-floor",
-          note: "Whole-floor redesigns are the most common Mt Laurel project.",
+          note: "Whole-floor redesigns are the most common Mt Laurel project.",
         },
         {
           label: "Home Additions",
@@ -95,7 +95,7 @@ export default function MtLaurelPage() {
             <span className="italic text-gold-200">draw it bigger.</span>
           </>
         ),
-        body: "If you are thinking about Mt Laurel work, our advice on the first call is almost always the same. Bring us the whole brief. Even if you only intend to do part of it now, drawing the full home up front means phase two does not fight phase one.",
+        body: "If you are thinking about Mt Laurel work, our advice on the first call is almost always the same. Bring us the whole brief. Even if you only intend to do part of it now, drawing the full home up front means phase two does not fight phase one.",
       }}
       gallery={[
         { src: "/images/projects/kitchens/kitchen-holmes-01.jpg", alt: "Sage green cabinetry kitchen", caption: "Holmes kitchen, Mt Laurel" },
@@ -106,16 +106,16 @@ export default function MtLaurelPage() {
       ]}
       faqs={[
         {
-          q: "Do I need permits for a kitchen remodel in Mt Laurel Township?",
-          a: "Most kitchen projects that involve plumbing, electrical, structural changes, or gas work require permits through Mt Laurel Township. Cosmetic-only work sometimes does not. We handle the permit process for you as part of our project management.",
+          q: "Do I need permits for a kitchen remodel in Mt Laurel Township?",
+          a: "Most kitchen projects that involve plumbing, electrical, structural changes, or gas work require permits through Mt Laurel Township. Cosmetic-only work sometimes does not. We handle the permit process for you as part of our project management.",
         },
         {
-          q: "What is the difference between a design-build firm and a regular contractor?",
-          a: "A standard contractor typically builds from plans someone else created, which can mean gaps between what you imagined and what gets built. A design-build firm like ours brings design, material selection, and construction together under one roof.",
+          q: "What is the difference between a design‑build firm and a regular contractor?",
+          a: "A standard contractor typically builds from plans someone else created, which can mean gaps between what you imagined and what gets built. A design‑build firm like ours brings design, material selection, and construction together under one roof.",
         },
         {
           q: "What other projects do you work on besides kitchens?",
-          a: "While kitchen renovations are one of our flagship offerings, we also handle first-floor additions, large-scale whole-home design-build projects, basements, and roofing for homeowners across Mt Laurel and the surrounding area.",
+          a: "While kitchen renovations are one of our flagship offerings, we also handle first-floor additions, large-scale whole-home design‑build projects, basements, and roofing for homeowners across Mt Laurel and the surrounding area.",
         },
       ]}
       otherTowns={[

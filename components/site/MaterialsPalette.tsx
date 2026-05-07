@@ -43,7 +43,7 @@ export function MaterialsPalette() {
   return (
     <section
       aria-labelledby="palette-heading"
-      className="relative overflow-hidden bg-ivory py-12 sm:py-20 lg:py-24"
+      className="relative overflow-hidden bg-ivory py-10 sm:py-16 lg:py-20"
     >
       <div aria-hidden className="diag-stripe pointer-events-none absolute inset-x-0 top-0 h-12 opacity-40 sm:h-16 sm:opacity-50" />
 

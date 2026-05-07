@@ -7,11 +7,11 @@ export function TopBar() {
           <span className="mx-3 text-gold-300" aria-hidden>
             ·
           </span>
-          Cherry Hill, NJ
+          Cherry Hill, NJ
           <span className="mx-3 text-gold-300" aria-hidden>
             ·
           </span>
-          Award-winning design-build
+          Award-winning design‑build
         </p>
         <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
           <a

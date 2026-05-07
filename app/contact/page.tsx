@@ -7,7 +7,7 @@ import ImageStrip from "@/components/site/ImageStrip";
 export const metadata: Metadata = {
   title: "Contact. Creative Remodeling and Design",
   description:
-    "Talk to Creative Remodeling and Design. Phone, email and a contact form for projects in Cherry Hill, Voorhees, Moorestown, Marlton and Mt Laurel, NJ.",
+    "Talk to Creative Remodeling and Design. Phone, email and a contact form for projects in Cherry Hill, Voorhees, Moorestown, Marlton and Mt Laurel, NJ.",
   alternates: { canonical: "/contact" },
 };
 
@@ -26,7 +26,7 @@ export default function ContactPage() {
             <span className="italic text-gold-400">your home.</span>
           </>
         }
-        lede="Send us a few details and we will be in touch within one business day. Most first conversations happen at our Cherry Hill showroom, by appointment. About an hour, with coffee, no obligation."
+        lede="Send us a few details and we will be in touch within one business day. Most first conversations happen at our Cherry Hill showroom, by appointment. About an hour, with coffee, no obligation."
         image={{ src: "/images/projects/kitchens/kitchen-cotardo-01.jpg", alt: "A finished Creative Remodeling kitchen interior" }}
       />
 
@@ -91,7 +91,7 @@ export default function ContactPage() {
                   Showroom
                 </p>
                 <p className="mt-1.5 font-serif text-[20px] text-charcoal-500">
-                  Cherry Hill, NJ
+                  Cherry Hill, NJ
                 </p>
                 <p className="mt-1 font-sans text-[12px] text-charcoal-300">
                   By appointment. Address shared at booking.<br />
@@ -108,11 +108,11 @@ export default function ContactPage() {
           <div className="mt-7 border-t border-charcoal-100/60 pt-6 sm:mt-8">
             <p className="eyebrow">Service Area</p>
             <ul className="mt-4 grid grid-cols-2 gap-y-2 font-sans text-[13px] text-charcoal-500">
-              <li><a className="hover:text-gold-400" href="/service-area/cherry-hill">Cherry Hill</a></li>
+              <li><a className="hover:text-gold-400" href="/service-area/cherry-hill">Cherry Hill</a></li>
               <li><a className="hover:text-gold-400" href="/service-area/voorhees">Voorhees</a></li>
               <li><a className="hover:text-gold-400" href="/service-area/moorestown">Moorestown</a></li>
               <li><a className="hover:text-gold-400" href="/service-area/marlton">Marlton</a></li>
-              <li><a className="hover:text-gold-400" href="/service-area/mt-laurel">Mt Laurel</a></li>
+              <li><a className="hover:text-gold-400" href="/service-area/mt-laurel">Mt Laurel</a></li>
               <li className="text-charcoal-300">Plus surrounding South Jersey</li>
             </ul>
           </div>
@@ -169,7 +169,7 @@ export default function ContactPage() {
             A Note on Privacy
           </p>
           <p className="mt-3 max-w-3xl font-sans text-[14px] leading-[1.7] text-charcoal-300 sm:text-[15px]">
-            We respect the time and trust it takes to reach out to a design-build firm. Any information you share with us through this page, by phone, or by email is used strictly to respond to your inquiry and serve your project. Your information is never sold or shared with any third parties.
+            We respect the time and trust it takes to reach out to a design‑build firm. Any information you share with us through this page, by phone, or by email is used strictly to respond to your inquiry and serve your project. Your information is never sold or shared with any third parties.
           </p>
         </div>
       </section>

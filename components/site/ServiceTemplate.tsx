@@ -58,7 +58,7 @@ export function ServiceTemplate(props: ServiceTemplateProps) {
         image={{ src: hero.image, alt: hero.imageAlt }}
       />
 
-      <section className="container-site py-12 sm:py-20 lg:py-24">
+      <section className="container-site py-10 sm:py-16 lg:py-20">
         <div className="grid gap-8 sm:gap-10 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-5">
             <p className="eyebrow flex items-center gap-3">
@@ -77,7 +77,7 @@ export function ServiceTemplate(props: ServiceTemplateProps) {
         </div>
       </section>
 
-      <section className="bg-ivory-200/40 py-12 sm:py-20 lg:py-24">
+      <section className="bg-ivory-200/40 py-10 sm:py-16 lg:py-20">
         <div className="container-site">
           <div className="grid gap-8 sm:gap-10 lg:grid-cols-12 lg:gap-10">
             <header className="lg:col-span-5">
@@ -182,7 +182,7 @@ export function ServiceTemplate(props: ServiceTemplateProps) {
       )}
 
       {faqs && faqs.length > 0 && (
-        <section className="container-site py-12 sm:py-20 lg:py-24">
+        <section className="container-site py-10 sm:py-16 lg:py-20">
           <div className="grid gap-8 sm:gap-10 lg:grid-cols-12 lg:gap-12">
             <header className="lg:col-span-4">
               <p className="eyebrow flex items-center gap-3">

@@ -14,14 +14,14 @@ const usRow = [
 
 export function DesignBuildDifference() {
   return (
-    <section id="design-build" aria-labelledby="design-build-heading" className="container-site py-12 sm:py-20 lg:py-24">
+    <section id="design‑build" aria-labelledby="design‑build-heading" className="container-site py-10 sm:py-16 lg:py-20">
       <div className="grid gap-8 sm:gap-10 lg:grid-cols-12 lg:gap-12">
         <header className="lg:col-span-5">
           <p className="eyebrow flex items-center gap-3">
             <span className="gold-rule" aria-hidden />
             What Design-Build Means
           </p>
-          <h2 id="design-build-heading" className="balance mt-4 text-[28px] leading-[1.08] sm:mt-5 sm:text-[40px] lg:text-[48px]">
+          <h2 id="design‑build-heading" className="balance mt-4 text-[28px] leading-[1.08] sm:mt-5 sm:text-[40px] lg:text-[48px]">
             Most renovations are
             <br />
             <span className="italic text-charcoal-300">a relay race.</span>
@@ -29,7 +29,7 @@ export function DesignBuildDifference() {
             Ours <span className="italic text-gold-400">isn&rsquo;t.</span>
           </h2>
           <p className="mt-5 max-w-md font-sans text-[15px] leading-[1.7] text-charcoal-300 sm:mt-6 sm:leading-[1.75]">
-            A design-build firm is one company doing all of it. The design, the planning, the construction. Not a designer who hands you off to a contractor, then hopes the contractor reads the drawings the way they were drawn.
+            A design‑build firm is one company doing all of it. The design, the planning, the construction. Not a designer who hands you off to a contractor, then hopes the contractor reads the drawings the way they were drawn.
           </p>
           <p className="mt-4 max-w-md font-sans text-[15px] leading-[1.7] text-charcoal-300 sm:leading-[1.75]">
             That is the short version. The long version is what happens when you live in your house during a renovation, and there is exactly one person who can answer every question.
@@ -71,7 +71,7 @@ export function DesignBuildDifference() {
           </div>
 
           <p className="mt-6 max-w-2xl font-sans text-[14px] italic leading-[1.7] text-charcoal-300 sm:mt-7">
-            &ldquo;This isn&rsquo;t a construction company. It is a design-build company. When people call, they don&rsquo;t always know the difference. So we explain it, and then they decide they want to take that path.&rdquo;
+            &ldquo;This isn&rsquo;t a construction company. It is a design‑build company. When people call, they don&rsquo;t always know the difference. So we explain it, and then they decide they want to take that path.&rdquo;
             <span className="mt-3 block not-italic font-sans text-[11px] uppercase tracking-eyebrow text-charcoal-200">
               Yafit Sananes, Co-owner
             </span>

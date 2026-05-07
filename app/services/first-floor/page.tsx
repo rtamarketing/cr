@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import ServiceTemplate from "@/components/site/ServiceTemplate";
 
 export const metadata: Metadata = {
-  title: "First-Floor Renovations in Cherry Hill, NJ",
+  title: "First-Floor Renovations in Cherry Hill, NJ",
   description:
-    "Design-build first-floor renovations in Cherry Hill, Voorhees, and Moorestown. Reimagine flow, light, and finishes across your main level as one cohesive space.",
+    "Design-build first-floor renovations in Cherry Hill, Voorhees, and Moorestown. Reimagine flow, light, and finishes across your main level as one cohesive space.",
   alternates: { canonical: "/services/first-floor" },
 };
 
@@ -69,7 +69,7 @@ export default function FirstFloorPage() {
             <span className="italic text-gold-200">replanned for now.</span>
           </>
         ),
-        body: "We removed two structural walls in a Cherry Hill split-level, realigned the kitchen and introduced one continuous flooring and trim package across the entire level. The home now feels larger without adding a single square foot.",
+        body: "We removed two structural walls in a Cherry Hill split-level, realigned the kitchen and introduced one continuous flooring and trim package across the entire level. The home now feels larger without adding a single square foot.",
         image: "/images/projects/before-after/cooke-kitchen-after.jpg",
         imageAlt: "Open first-floor view connecting kitchen, dining and living spaces",
         quote: {

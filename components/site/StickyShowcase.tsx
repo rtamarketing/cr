@@ -5,7 +5,7 @@ const chapters: StickyChapter[] = [
     n: "I",
     pillar: "Discovery & Design",
     title: "Drawn at the table.",
-    body: "Every project starts inside our Cherry Hill showroom. We sit down with you, sort scope from wish-list, and translate a half-formed idea into a 3D walkthrough you can trust before any material is ordered.",
+    body: "Every project starts inside our Cherry Hill showroom. We sit down with you, sort scope from wish-list, and translate a half-formed idea into a 3D walkthrough you can trust before any material is ordered.",
     image: "/images/projects/kitchens/kitchen-cotardo-01.jpg",
   },
   {

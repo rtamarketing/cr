@@ -34,7 +34,7 @@ const steps: Step[] = [
 
 export function ProcessPreview() {
   return (
-    <section aria-labelledby="process-heading" className="bg-ivory-200/40 py-12 sm:py-20 lg:py-24">
+    <section aria-labelledby="process-heading" className="bg-ivory-200/40 py-10 sm:py-16 lg:py-20">
       <div className="container-site">
         <div className="grid items-end gap-6 sm:gap-7 lg:grid-cols-12 lg:gap-12">
           <header className="lg:col-span-7">

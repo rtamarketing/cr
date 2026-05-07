@@ -31,7 +31,7 @@ export function ImageMarquee() {
           Recent Builds
         </p>
         <p className="font-sans text-[11px] uppercase tracking-eyebrow text-charcoal-300 sm:text-[12px]">
-          South Jersey · 2024–2025
+          South Jersey · 2024–2025
         </p>
       </div>
 

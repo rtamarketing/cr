@@ -59,7 +59,7 @@ const services: Service[] = [
 
 export function ServicesPreview() {
   return (
-    <section id="services" aria-labelledby="services-heading" className="bg-ivory-200/40 py-12 sm:py-20 lg:py-24">
+    <section id="services" aria-labelledby="services-heading" className="bg-ivory-200/40 py-10 sm:py-16 lg:py-20">
       <div className="container-site">
         <div className="grid items-end gap-6 sm:gap-7 lg:grid-cols-12 lg:gap-12">
           <header className="lg:col-span-7">
@@ -82,9 +82,9 @@ export function ServicesPreview() {
               key={service.title}
               data-reveal
               data-reveal-delay={Math.min(idx * 100, 400)}
-              className="group relative flex flex-col overflow-hidden border border-charcoal-100/60 bg-ivory shadow-soft tilt-card hover:shadow-soft-lg"
+              className="group relative flex flex-col overflow-hidden rounded-2xl border border-charcoal-100/60 bg-ivory shadow-soft tilt-card hover:shadow-soft-lg"
             >
-              <div className="image-zoom relative aspect-[4/3] w-full overflow-hidden">
+              <div className="image-zoom relative aspect-[4/3] w-full overflow-hidden rounded-t-2xl">
                 <Image
                   src={service.image}
                   alt={service.imageAlt}

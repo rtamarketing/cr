@@ -53,7 +53,7 @@ export function Hero() {
 
             <p className="eyebrow flex items-center gap-3">
               <span className="gold-rule" aria-hidden />
-              Cherry Hill, NJ · Est. 2007
+              Cherry Hill, NJ · Est. 2007
             </p>
           </Reveal>
 
@@ -70,7 +70,7 @@ export function Hero() {
 
           <Reveal delay={220}>
             <p className="mt-5 max-w-md font-sans text-[15px] leading-[1.7] text-charcoal-300 sm:mt-6 sm:text-[16px]">
-              We are a family-run design-build firm in South Jersey. Your kitchen, your addition, your whole first floor. Drawn at our table, planned by our project manager, built by our crew. No handoffs. No surprises.
+              We are a family-run design‑build firm in South Jersey. Your kitchen, your addition, your whole first floor. Drawn at our table, planned by our project manager, built by our crew. No handoffs. No surprises.
             </p>
           </Reveal>
 
@@ -140,7 +140,7 @@ export function Hero() {
       </div>
 
       <a
-        href="#design-build"
+        href="#design‑build"
         aria-label="Scroll to next section"
         className="absolute bottom-6 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-2 text-charcoal-300 transition-colors hover:text-gold-400 lg:flex"
       >

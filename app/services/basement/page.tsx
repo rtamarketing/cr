@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import ServiceTemplate from "@/components/site/ServiceTemplate";
 
 export const metadata: Metadata = {
-  title: "Basement Remodeling in Cherry Hill, NJ",
+  title: "Basement Remodeling in Cherry Hill, NJ",
   description:
-    "Design-build basement renovations in Cherry Hill, Voorhees, and Moorestown. Transform your lower level into a refined, durable, and truly livable part of your home.",
+    "Design-build basement renovations in Cherry Hill, Voorhees, and Moorestown. Transform your lower level into a refined, durable, and truly livable part of your home.",
   alternates: { canonical: "/services/basement" },
 };
 
@@ -38,7 +38,7 @@ export default function BasementPage() {
         paragraphs: [
           "Most basements feel like basements long after they are technically complete. Ceilings sit too low because mechanicals were never planned around. Lighting compensates for a lack of daylight rather than embracing it. Moisture is treated as a surprise rather than a given. Finishes are chosen defensively, as if the room expects to disappoint.",
           "We design basements that do none of those things. We plan around structural and mechanical reality from day one, we choose materials that thrive in a lower-level environment, and we build rooms you would genuinely choose to spend time in, even when the rest of the house is empty.",
-          "Your project begins inside our Cherry Hill showroom. Using 3D design software, our designers walk you through your future lower level before a single line is scored into the existing slab.",
+          "Your project begins inside our Cherry Hill showroom. Using 3D design software, our designers walk you through your future lower level before a single line is scored into the existing slab.",
         ],
       }}
       scope={{
@@ -91,7 +91,7 @@ export default function BasementPage() {
         imageAlt: "Custom built-in millwork detail in a finished basement",
         quote: {
           text: "Their work quality is exceptional, and they take immense pride in what they do. They finished the project on schedule and within the budget we agreed upon, a rarity in the industry.",
-          attribution: "Michael T., Cherry Hill, NJ",
+          attribution: "Michael T., Cherry Hill, NJ",
         },
       }}
       gallery={[

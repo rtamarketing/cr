@@ -6,7 +6,7 @@ import CTABand from "@/components/site/CTABand";
 export const metadata: Metadata = {
   title: "Services. Kitchens, Additions, First Floors and Roofing",
   description:
-    "Creative Remodeling and Design is a Cherry Hill, NJ design-build firm. We focus on the work families spend their lives in. Kitchens, first-floor renovations, additions, basements and roofing.",
+    "Creative Remodeling and Design is a Cherry Hill, NJ design‑build firm. We focus on the work families spend their lives in. Kitchens, first-floor renovations, additions, basements and roofing.",
   alternates: { canonical: "/services" },
 };
 
@@ -68,19 +68,19 @@ export default function ServicesPage() {
             <span className="italic text-gold-400">all the way through.</span>
           </>
         }
-        lede="We focus on the rooms families actually spend their lives in. Every project starts at our Cherry Hill showroom. Drawn at our table, modeled in 3D, built by the same crew that signed for the materials. No handoffs."
+        lede="We focus on the rooms families actually spend their lives in. Every project starts at our Cherry Hill showroom. Drawn at our table, modeled in 3D, built by the same crew that signed for the materials. No handoffs."
         image={{ src: "/images/projects/kitchens/kitchen-meadows-01.jpg", alt: "A finished Creative Remodeling kitchen with marble island" }}
       />
 
-      <section className="container-site py-12 sm:py-20 lg:py-24">
+      <section className="container-site py-10 sm:py-16 lg:py-20">
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3 lg:gap-6">
           {services.map((s) => (
             <a
               key={s.n}
               href={s.href}
-              className="group relative flex flex-col overflow-hidden border border-charcoal-100/60 bg-ivory shadow-soft transition-shadow duration-500 hover:shadow-soft-lg"
+              className="group relative flex flex-col overflow-hidden rounded-2xl border border-charcoal-100/60 bg-ivory shadow-soft transition-shadow duration-500 hover:shadow-soft-lg"
             >
-              <div className="relative aspect-[4/3] w-full overflow-hidden">
+              <div className="relative aspect-[4/3] w-full overflow-hidden rounded-t-2xl">
                 <Image
                   src={s.image}
                   alt=""
@@ -133,7 +133,7 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      <section className="bg-ivory-200/40 py-12 sm:py-20 lg:py-24">
+      <section className="bg-ivory-200/40 py-10 sm:py-16 lg:py-20">
         <div className="container-site grid gap-8 sm:gap-10 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-5">
             <p className="eyebrow flex items-center gap-3">

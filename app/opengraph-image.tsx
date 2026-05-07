@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Creative Remodeling and Design. Three generations of craftsmen, in Cherry Hill, NJ";
+export const alt = "Creative Remodeling and Design. Three generations of craftsmen, in Cherry Hill, NJ";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 export const runtime = "edge";
@@ -36,7 +36,7 @@ export default async function OG() {
           }}
         >
           <span style={{ display: "flex", width: 56, height: 1, background: "#A67B2A" }} />
-          Creative Remodeling &amp; Design · Cherry Hill, NJ
+          Creative Remodeling &amp; Design · Cherry Hill, NJ
         </div>
 
         <div

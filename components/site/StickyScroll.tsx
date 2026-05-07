@@ -69,7 +69,7 @@ export function StickyScroll({
         isDark ? "bg-charcoal-500 text-ivory" : "bg-ivory text-charcoal-500"
       }`}
     >
-      <div className="container-site pt-12 sm:pt-20 lg:pt-24">
+      <div className="container-site pt-10 sm:pt-16 lg:pt-20">
         <div className="max-w-3xl" data-reveal>
           {eyebrow && (
             <p

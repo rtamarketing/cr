@@ -9,7 +9,7 @@ export function TrustStrip() {
           <span className="mx-2 text-charcoal-200" aria-hidden>/</span>
           Third-generation.
           <span className="mx-2 text-charcoal-200" aria-hidden>/</span>
-          Cherry Hill, NJ.
+          Cherry Hill, NJ.
         </p>
 
         <ul className="flex flex-wrap items-center justify-center gap-x-7 gap-y-5 sm:gap-x-10 lg:gap-x-14">

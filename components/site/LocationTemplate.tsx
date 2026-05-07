@@ -45,7 +45,7 @@ export function LocationTemplate(props: LocationTemplateProps) {
         image={{ src: hero.image, alt: hero.imageAlt }}
       />
 
-      <section className="container-site py-12 sm:py-20 lg:py-24">
+      <section className="container-site py-10 sm:py-16 lg:py-20">
         <div className="grid gap-8 sm:gap-10 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-5">
             <p className="eyebrow flex items-center gap-3">
@@ -64,7 +64,7 @@ export function LocationTemplate(props: LocationTemplateProps) {
         </div>
       </section>
 
-      <section className="bg-ivory-200/40 py-12 sm:py-20 lg:py-24">
+      <section className="bg-ivory-200/40 py-10 sm:py-16 lg:py-20">
         <div className="container-site grid gap-8 sm:gap-10 lg:grid-cols-12 lg:gap-12">
           <header className="lg:col-span-5">
             <p className="eyebrow flex items-center gap-3">
@@ -100,7 +100,7 @@ export function LocationTemplate(props: LocationTemplateProps) {
         </div>
       </section>
 
-      <section className="container-site py-12 sm:py-20 lg:py-24">
+      <section className="container-site py-10 sm:py-16 lg:py-20">
         <div className="grid gap-8 sm:gap-10 lg:grid-cols-12 lg:gap-12">
           <header className="lg:col-span-4">
             <p className="eyebrow flex items-center gap-3">
@@ -156,7 +156,7 @@ export function LocationTemplate(props: LocationTemplateProps) {
       )}
 
       {faqs && faqs.length > 0 && (
-        <section className="container-site py-12 sm:py-20 lg:py-24">
+        <section className="container-site py-10 sm:py-16 lg:py-20">
           <div className="grid gap-8 sm:gap-10 lg:grid-cols-12 lg:gap-12">
             <header className="lg:col-span-4">
               <p className="eyebrow flex items-center gap-3">
@@ -242,7 +242,7 @@ export function LocationTemplate(props: LocationTemplateProps) {
       <section className="bg-ivory-200/40 py-12 sm:py-16">
         <div className="container-site flex flex-col items-start gap-5 sm:gap-6 lg:flex-row lg:items-center lg:justify-between">
           <p className="font-serif text-[18px] italic text-charcoal-400 sm:text-[20px]">
-            We work across South Jersey.
+            We work across South Jersey.
           </p>
           <ul className="flex flex-wrap gap-x-6 gap-y-3 sm:gap-x-8">
             {otherTowns.map((t) => (
