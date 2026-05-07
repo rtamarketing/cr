@@ -1,32 +1,26 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useRef } from "react";
+import { useRef } from "react";
+import { motion, useScroll, useTransform, useReducedMotion } from "motion/react";
 import Reveal from "@/components/ui/Reveal";
 import Counter from "@/components/ui/Counter";
 import MagneticButton from "@/components/ui/MagneticButton";
 
 export function Hero() {
-  const imageRef = useRef<HTMLDivElement | null>(null);
+  const sectionRef = useRef<HTMLElement | null>(null);
+  const reduce = useReducedMotion();
 
-  useEffect(() => {
-    if (typeof window === "undefined") return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const { scrollYProgress } = useScroll({
+    target: sectionRef,
+    offset: ["start start", "end start"],
+  });
 
-    const onScroll = () => {
-      if (!imageRef.current) return;
-      const y = window.scrollY;
-      if (y > window.innerHeight) return;
-      const offset = Math.min(y * 0.18, 80);
-      imageRef.current.style.transform = `translate3d(0, ${offset}px, 0) scale(${1 + y * 0.00015})`;
-    };
-
-    window.addEventListener("scroll", onScroll, { passive: true });
-    return () => window.removeEventListener("scroll", onScroll);
-  }, []);
+  const imageY = useTransform(scrollYProgress, [0, 1], [0, 120]);
+  const imageScale = useTransform(scrollYProgress, [0, 1], [1, 1.08]);
 
   return (
-    <section className="relative isolate overflow-hidden bg-ivory">
+    <section ref={sectionRef} className="relative isolate overflow-hidden bg-ivory">
       {/* Floating gold particles */}
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
         <span className="float-particle absolute left-[12%] top-[18%] block h-2 w-2 rounded-full bg-gold-400/35" style={{ animationDelay: "0s" }} />
@@ -111,7 +105,11 @@ export function Hero() {
         </div>
 
         <Reveal as="div" delay={200} className="relative lg:col-span-7">
-          <div className="img-frame parallax-slow aspect-[4/3] w-full lg:aspect-[5/6]" ref={imageRef} data-clip-reveal>
+          <motion.div
+            className="img-frame aspect-[4/3] w-full lg:aspect-[5/6]"
+            data-clip-reveal
+            style={reduce ? undefined : { y: imageY, scale: imageScale }}
+          >
             <Image
               src="/images/projects/kitchens/kitchen-galam-01.jpg"
               alt="Luxury black-cabinetry kitchen with marble waterfall island, by Creative Remodeling and Design in Marlton, NJ"
@@ -126,7 +124,7 @@ export function Hero() {
               <span className="block h-1.5 w-1.5 rounded-full bg-gold-300" />
               Marlton build, 2025
             </span>
-          </div>
+          </motion.div>
 
           <figure className="mx-3 -mt-10 max-w-[20rem] border-l-2 border-gold-400 bg-ivory/95 px-4 py-3.5 shadow-soft-lg backdrop-blur-sm sm:mx-0 sm:px-5 sm:py-4 lg:absolute lg:bottom-6 lg:left-6 lg:mt-0 lg:max-w-[18rem]">
             <blockquote className="font-serif text-[16px] leading-snug text-charcoal-500 sm:text-[18px]">
