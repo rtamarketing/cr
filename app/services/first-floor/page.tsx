@@ -77,6 +77,13 @@ export default function FirstFloorPage() {
           attribution: "Merideth D., Marlton, NJ",
         },
       }}
+      gallery={[
+        { src: "/images/projects/additions/addition-tu-02.jpg", alt: "Modern open-plan kitchen with art", caption: "Tu first floor, Mt Laurel" },
+        { src: "/images/projects/additions/addition-tu-03.jpg", alt: "Marble island with black hood", caption: "Tu open kitchen, Mt Laurel" },
+        { src: "/images/projects/kitchens/kitchen-cooke-03.jpg", alt: "Open kitchen with dining table", caption: "Cooke, Cherry Hill" },
+        { src: "/images/projects/kitchens/kitchen-galam-01.jpg", alt: "Black cabinetry first-floor", caption: "Galam, Marlton" },
+        { src: "/images/projects/kitchens/kitchen-meadows-01.jpg", alt: "Open marble kitchen", caption: "Meadows, Cherry Hill" },
+      ]}
       faqs={[
         {
           q: "Do first-floor renovations require permits?",

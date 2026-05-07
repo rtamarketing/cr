@@ -97,6 +97,13 @@ export default function MoorestownPage() {
         ),
         body: "If your home has any age on it, the first conversation is about how to add value without erasing the character. We will tell you which parts of the original we would preserve, which we would rebuild, and where we would draw the line.",
       }}
+      gallery={[
+        { src: "/images/projects/kitchens/kitchen-kim-01.jpg", alt: "White modern kitchen with marble waterfall", caption: "Kim family, Moorestown" },
+        { src: "/images/projects/kitchens/kitchen-cooke-03.jpg", alt: "Open kitchen with dining table", caption: "Cherry Hill build" },
+        { src: "/images/projects/additions/addition-tu-02.jpg", alt: "Modern open-plan kitchen", caption: "Tu first floor" },
+        { src: "/images/projects/kitchens/kitchen-silvestri-01.jpg", alt: "White cabinetry with brass pendants", caption: "Silvestri kitchen" },
+        { src: "/images/projects/kitchens/kitchen-shapiro-detail.jpg", alt: "Marble backsplash with pot filler", caption: "Period-correct detail" },
+      ]}
       faqs={[
         {
           q: "Do I need a permit for a kitchen remodel in Moorestown?",

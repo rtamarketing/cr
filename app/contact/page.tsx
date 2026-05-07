@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import PageHeader from "@/components/site/PageHeader";
 import LeadForm from "@/components/site/LeadForm";
+import ImageStrip from "@/components/site/ImageStrip";
 
 export const metadata: Metadata = {
   title: "Contact. Creative Remodeling and Design",
@@ -25,7 +27,33 @@ export default function ContactPage() {
           </>
         }
         lede="Send us a few details and we will be in touch within one business day. Most first conversations happen at our Cherry Hill showroom, by appointment. About an hour, with coffee, no obligation."
+        image={{ src: "/images/projects/kitchens/kitchen-cotardo-01.jpg", alt: "A finished Creative Remodeling kitchen interior" }}
       />
+
+      <section className="container-site py-10 sm:py-14 lg:py-16">
+        <div className="grid gap-3 sm:gap-4 lg:grid-cols-3 lg:gap-5" data-rise>
+          <div className="img-frame relative aspect-[4/3] w-full border-0 lg:row-span-2 lg:aspect-[3/4]">
+            <Image src="/images/projects/kitchens/kitchen-galam-01.jpg" alt="Black-cabinetry kitchen with marble waterfall" fill sizes="(min-width: 1024px) 33vw, 100vw" className="object-cover" />
+            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-charcoal-500/45 via-transparent to-transparent" aria-hidden />
+            <span className="absolute bottom-4 left-4 right-4 text-ivory">
+              <span className="block h-px w-8 bg-gold-300" />
+              <span className="mt-2 block font-serif text-[14px] sm:text-[16px]">The kind of room a first conversation can become.</span>
+            </span>
+          </div>
+          <div className="img-frame relative aspect-[4/3] w-full border-0">
+            <Image src="/images/projects/kitchens/kitchen-meadows-01.jpg" alt="Marble island kitchen" fill sizes="(min-width: 1024px) 33vw, 100vw" className="object-cover" />
+          </div>
+          <div className="img-frame relative aspect-[4/3] w-full border-0">
+            <Image src="/images/projects/bathrooms/bathroom-tober-01.jpg" alt="Primary bathroom" fill sizes="(min-width: 1024px) 33vw, 100vw" className="object-cover" />
+          </div>
+          <div className="img-frame relative aspect-[4/3] w-full border-0">
+            <Image src="/images/projects/kitchens/kitchen-shapiro-detail.jpg" alt="Marble backsplash detail" fill sizes="(min-width: 1024px) 33vw, 100vw" className="object-cover" />
+          </div>
+          <div className="img-frame relative aspect-[4/3] w-full border-0">
+            <Image src="/images/projects/basements/basement-silvestri-01.jpg" alt="Finished basement with stone fireplace" fill sizes="(min-width: 1024px) 33vw, 100vw" className="object-cover" />
+          </div>
+        </div>
+      </section>
 
       <section className="container-site grid gap-8 py-12 sm:gap-10 sm:py-20 lg:grid-cols-12 lg:gap-12 lg:py-24">
         <aside className="lg:col-span-4">

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import PageHeader from "@/components/site/PageHeader";
 import CTABand from "@/components/site/CTABand";
+import ImageStrip from "@/components/site/ImageStrip";
 
 export const metadata: Metadata = {
   title: "Testimonials. What Clients Say",
@@ -97,6 +98,27 @@ export default function TestimonialsPage() {
           </>
         }
         lede="Hundreds of reviews on Houzz, Google and Angi. Below is a small selection. Verbatim, with first and last names where the original review used them. Nothing here is paraphrased."
+        image={{ src: "/images/projects/kitchens/kitchen-galam-01.jpg", alt: "A finished Creative Remodeling kitchen, the kind our clients write to thank us for" }}
+      />
+
+      <ImageStrip
+        eyebrow="Behind the Words"
+        title={
+          <>
+            The rooms our clients
+            <br />
+            <span className="italic text-gold-400">are writing about.</span>
+          </>
+        }
+        description="Every review below corresponds to a real Creative Remodeling project. Here are a few of the rooms families opened up about in their own words."
+        images={[
+          { src: "/images/projects/kitchens/kitchen-meadows-01.jpg", alt: "Marble island kitchen", caption: "Whole-home reno · Cherry Hill" },
+          { src: "/images/projects/bathrooms/bathroom-tober-01.jpg", alt: "Primary bath", caption: "Primary suite · Voorhees" },
+          { src: "/images/projects/kitchens/kitchen-cotardo-01.jpg", alt: "Marble waterfall kitchen", caption: "First-floor reno · Voorhees" },
+          { src: "/images/projects/kitchens/kitchen-kim-01.jpg", alt: "Modern white kitchen", caption: "Kitchen · Moorestown" },
+          { src: "/images/projects/basements/basement-silvestri-01.jpg", alt: "Stone fireplace basement", caption: "Basement · Cherry Hill" },
+          { src: "/images/projects/additions/addition-tu-01.jpg", alt: "Butler's pantry", caption: "Addition · Mt Laurel" },
+        ]}
       />
 
       <section className="container-site py-12 sm:py-20 lg:py-24">

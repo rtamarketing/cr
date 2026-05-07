@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import PageHeader from "@/components/site/PageHeader";
 import CTABand from "@/components/site/CTABand";
 import SubscribeForm from "@/components/site/SubscribeForm";
@@ -17,6 +18,7 @@ const planned = [
     teaser:
       "Half the questions we get on a first call are still about the difference between a contractor, a designer and a design-build firm. So we wrote it down once and for all.",
     eta: "March",
+    image: "/images/projects/kitchens/kitchen-cotardo-01.jpg",
   },
   {
     category: "Materials",
@@ -24,6 +26,7 @@ const planned = [
     teaser:
       "Marble is still beautiful. Quartzite is still durable. The choice between them is more involved than the standard showroom advice. Worth writing about.",
     eta: "April",
+    image: "/images/projects/kitchens/kitchen-shapiro-detail.jpg",
   },
   {
     category: "Behind the Scenes",
@@ -31,6 +34,7 @@ const planned = [
     teaser:
       "Demolition day, the moment the load-bearing wall came down, the day the new island arrived. The build, told as a sequence.",
     eta: "April",
+    image: "/images/projects/kitchens/kitchen-galam-01.jpg",
   },
   {
     category: "Field Notes",
@@ -38,6 +42,7 @@ const planned = [
     teaser:
       "Useful even if you do not hire us. Especially if you do not hire us.",
     eta: "May",
+    image: "/images/projects/bathrooms/bathroom-tober-01.jpg",
   },
 ];
 
@@ -56,6 +61,7 @@ export default function JournalPage() {
           </>
         }
         lede="A short, slow-moving collection of pieces about the design-build trade. Materials we love, mistakes we have learned to draw around, and the parts of a renovation no one explains until you are standing in the middle of one. The first essays publish in the first quarter."
+        image={{ src: "/images/projects/kitchens/kitchen-shapiro-detail.jpg", alt: "Marble backsplash detail, the kind of moment our journal lingers on" }}
       />
 
       <section className="container-site py-12 sm:py-20 lg:py-24">
@@ -81,26 +87,42 @@ export default function JournalPage() {
 
           <ul className="grid gap-4 self-start sm:gap-5 lg:col-span-8">
             {planned.map((p, i) => (
-              <li key={i} className="border border-charcoal-100/60 bg-ivory p-6 sm:p-8 md:p-10">
-                <div className="flex flex-wrap items-start justify-between gap-3 sm:gap-6">
-                  <span className="font-sans text-[10px] uppercase tracking-eyebrow text-gold-500">
-                    {p.category}
-                  </span>
-                  <span className="font-sans text-[10px] uppercase tracking-eyebrow text-charcoal-300">
-                    Planned · {p.eta} 2026
-                  </span>
+              <li
+                key={i}
+                data-rise
+                data-reveal-delay={Math.min(i * 100, 400)}
+                className="image-cinematic group grid grid-cols-1 overflow-hidden border border-charcoal-100/60 bg-ivory shadow-soft transition-shadow duration-500 hover:shadow-soft-lg sm:grid-cols-5"
+              >
+                <div className="relative aspect-[4/3] sm:col-span-2 sm:aspect-auto">
+                  <Image
+                    src={p.image}
+                    alt={p.title.replace(/&[a-z]+;/g, "")}
+                    fill
+                    sizes="(min-width: 640px) 240px, 100vw"
+                    className="object-cover"
+                  />
                 </div>
-                <h3
-                  className="mt-4 font-serif text-[22px] leading-tight text-charcoal-500 sm:text-[26px]"
-                  dangerouslySetInnerHTML={{ __html: p.title }}
-                />
-                <p
-                  className="mt-3 max-w-2xl font-sans text-[14px] leading-[1.65] text-charcoal-300 sm:leading-[1.7]"
-                  dangerouslySetInnerHTML={{ __html: p.teaser }}
-                />
-                <p className="mt-5 font-sans text-[10px] uppercase tracking-eyebrow text-charcoal-200 sm:text-[11px]">
-                  Drafting in the studio
-                </p>
+                <div className="flex flex-col p-6 sm:col-span-3 sm:p-8">
+                  <div className="flex flex-wrap items-start justify-between gap-3 sm:gap-6">
+                    <span className="font-sans text-[10px] uppercase tracking-eyebrow text-gold-500">
+                      {p.category}
+                    </span>
+                    <span className="font-sans text-[10px] uppercase tracking-eyebrow text-charcoal-300">
+                      Planned · {p.eta} 2026
+                    </span>
+                  </div>
+                  <h3
+                    className="mt-4 font-serif text-[22px] leading-tight text-charcoal-500 sm:text-[24px]"
+                    dangerouslySetInnerHTML={{ __html: p.title }}
+                  />
+                  <p
+                    className="mt-3 font-sans text-[14px] leading-[1.65] text-charcoal-300 sm:leading-[1.7]"
+                    dangerouslySetInnerHTML={{ __html: p.teaser }}
+                  />
+                  <p className="mt-5 font-sans text-[10px] uppercase tracking-eyebrow text-charcoal-200 sm:text-[11px]">
+                    Drafting in the studio
+                  </p>
+                </div>
               </li>
             ))}
           </ul>

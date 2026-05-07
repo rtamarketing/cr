@@ -97,6 +97,13 @@ export default function MtLaurelPage() {
         ),
         body: "If you are thinking about Mt Laurel work, our advice on the first call is almost always the same. Bring us the whole brief. Even if you only intend to do part of it now, drawing the full home up front means phase two does not fight phase one.",
       }}
+      gallery={[
+        { src: "/images/projects/kitchens/kitchen-holmes-01.jpg", alt: "Sage green cabinetry kitchen", caption: "Holmes kitchen, Mt Laurel" },
+        { src: "/images/projects/additions/addition-tu-01.jpg", alt: "Butler's pantry with brass hardware", caption: "Tu butler's pantry" },
+        { src: "/images/projects/additions/addition-tu-02.jpg", alt: "Open-plan kitchen with art", caption: "Tu first-floor renovation" },
+        { src: "/images/projects/additions/addition-tu-03.jpg", alt: "Modern marble kitchen island", caption: "Tu open kitchen" },
+        { src: "/images/projects/additions/addition-tu-04.jpg", alt: "Marble kitchen with black hood", caption: "Mt Laurel whole-floor" },
+      ]}
       faqs={[
         {
           q: "Do I need permits for a kitchen remodel in Mt Laurel Township?",

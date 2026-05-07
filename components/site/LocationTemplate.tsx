@@ -1,6 +1,7 @@
 import Image from "next/image";
 import PageHeader from "@/components/site/PageHeader";
 import CTABand from "@/components/site/CTABand";
+import ImageStrip from "@/components/site/ImageStrip";
 
 export type LocationTemplateProps = {
   town: string;
@@ -23,11 +24,12 @@ export type LocationTemplateProps = {
     quote?: { text: string; attribution: string };
   };
   faqs?: { q: string; a: string }[];
+  gallery?: { src: string; alt: string; caption?: string }[];
   otherTowns: { name: string; href: string }[];
 };
 
 export function LocationTemplate(props: LocationTemplateProps) {
-  const { town, hero, intro, housingStock, popularServices, closing, faqs, otherTowns } = props;
+  const { town, hero, intro, housingStock, popularServices, closing, faqs, gallery, otherTowns } = props;
 
   return (
     <>
@@ -137,6 +139,21 @@ export function LocationTemplate(props: LocationTemplateProps) {
           </ul>
         </div>
       </section>
+
+      {gallery && gallery.length > 0 && (
+        <ImageStrip
+          eyebrow={`Recent ${town} Builds`}
+          title={
+            <>
+              Work we have done
+              <br />
+              <span className="italic text-gold-400">around {town}.</span>
+            </>
+          }
+          description={`A few finished spaces from our recent ${town} projects. Scroll through the strip; every shot is a real Creative Remodeling build.`}
+          images={gallery}
+        />
+      )}
 
       {faqs && faqs.length > 0 && (
         <section className="container-site py-12 sm:py-20 lg:py-24">

@@ -77,6 +77,12 @@ export default function HomeAdditionsPage() {
           attribution: "Bill W., Voorhees, NJ",
         },
       }}
+      gallery={[
+        { src: "/images/projects/additions/addition-tu-01.jpg", alt: "Butler's pantry with brass hardware", caption: "Tu butler's pantry, Mt Laurel" },
+        { src: "/images/projects/additions/addition-tu-02.jpg", alt: "Modern open kitchen with art", caption: "Tu open-plan addition" },
+        { src: "/images/projects/additions/addition-tu-03.jpg", alt: "Marble waterfall island with black hood", caption: "Tu kitchen island" },
+        { src: "/images/projects/additions/addition-tu-04.jpg", alt: "Marble kitchen with bar seating", caption: "Tu kitchen with seating" },
+      ]}
       faqs={[
         {
           q: "How long does a home addition take?",

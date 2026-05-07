@@ -94,6 +94,10 @@ export default function BasementPage() {
           attribution: "Michael T., Cherry Hill, NJ",
         },
       }}
+      gallery={[
+        { src: "/images/projects/basements/basement-silvestri-01.jpg", alt: "Finished basement with stone fireplace and navy millwork", caption: "Silvestri basement, Cherry Hill" },
+        { src: "/images/projects/basements/basement-silvestri-bar-02.jpg", alt: "Basement bar lounge area", caption: "Silvestri bar lounge" },
+      ]}
       faqs={[
         {
           q: "What if my basement has had water before?",

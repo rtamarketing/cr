@@ -94,6 +94,10 @@ export default function RoofingPage() {
           attribution: "Michael H., Burlington, NJ",
         },
       }}
+      gallery={[
+        { src: "/images/projects/kitchens/kitchen-galam-01.jpg", alt: "Architectural detail on a Marlton home", caption: "Architectural quality detail" },
+        { src: "/images/projects/kitchens/kitchen-shapiro-detail.jpg", alt: "Refined material detail", caption: "Material craftsmanship" },
+      ]}
       faqs={[
         {
           q: "Do you offer warranties?",

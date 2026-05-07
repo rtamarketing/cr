@@ -77,6 +77,16 @@ export default function KitchenRenovationsPage() {
           attribution: "Rae M., Cherry Hill, NJ",
         },
       }}
+      gallery={[
+        { src: "/images/projects/kitchens/kitchen-galam-01.jpg", alt: "Black cabinetry with marble waterfall island", caption: "Galam family, Marlton" },
+        { src: "/images/projects/kitchens/kitchen-cotardo-01.jpg", alt: "Marble waterfall with dramatic chandelier", caption: "Cotardo, Voorhees" },
+        { src: "/images/projects/kitchens/kitchen-meadows-01.jpg", alt: "White cabinetry with marble island", caption: "Meadows, Cherry Hill" },
+        { src: "/images/projects/kitchens/kitchen-kim-01.jpg", alt: "White modern kitchen with oak floor", caption: "Kim, Moorestown" },
+        { src: "/images/projects/kitchens/kitchen-holmes-01.jpg", alt: "Sage green cabinetry kitchen", caption: "Holmes, Mt Laurel" },
+        { src: "/images/projects/kitchens/kitchen-shapiro-detail.jpg", alt: "Marble backsplash with pot filler", caption: "Shapiro detail, Voorhees" },
+        { src: "/images/projects/kitchens/kitchen-cooke-01.jpg", alt: "Bright kitchen with stone island", caption: "Cooke, Cherry Hill" },
+        { src: "/images/projects/kitchens/kitchen-silvestri-01.jpg", alt: "White cabinetry with brass pendants", caption: "Silvestri, Cherry Hill" },
+      ]}
       faqs={[
         {
           q: "Can we stay in the house during the kitchen renovation?",

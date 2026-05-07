@@ -101,6 +101,14 @@ export default function VoorheesPage() {
           attribution: "Bill W., Voorhees, NJ",
         },
       }}
+      gallery={[
+        { src: "/images/projects/kitchens/kitchen-cotardo-01.jpg", alt: "Marble waterfall island kitchen", caption: "Cotardo family, Voorhees" },
+        { src: "/images/projects/bathrooms/bathroom-tober-01.jpg", alt: "Primary bath with marble shower bench", caption: "Tober primary bathroom" },
+        { src: "/images/projects/kitchens/kitchen-shapiro-detail.jpg", alt: "Marble backsplash with pot filler", caption: "Shapiro kitchen detail" },
+        { src: "/images/projects/kitchens/kitchen-cotardo-02.jpg", alt: "Marble island with dramatic chandelier", caption: "Cotardo waterfall island" },
+        { src: "/images/projects/bathrooms/bathroom-tober-02.jpg", alt: "Double vanity with grey marble", caption: "Tober double vanity" },
+        { src: "/images/projects/kitchens/kitchen-shapiro-02.jpg", alt: "Pro range with calacatta backsplash", caption: "Shapiro pro kitchen" },
+      ]}
       faqs={[
         {
           q: "Do I need a permit for a kitchen renovation in Voorhees Township?",

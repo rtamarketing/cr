@@ -101,6 +101,13 @@ export default function MarltonPage() {
           attribution: "Merideth Dautel, Marlton, NJ",
         },
       }}
+      gallery={[
+        { src: "/images/projects/kitchens/kitchen-galam-01.jpg", alt: "Black cabinetry kitchen with gold pendants", caption: "Galam, Marlton" },
+        { src: "/images/projects/kitchens/kitchen-cooke-03.jpg", alt: "Open kitchen with dining table", caption: "Marlton family kitchen" },
+        { src: "/images/projects/basements/basement-silvestri-01.jpg", alt: "Finished basement with stone fireplace", caption: "Basement lounge" },
+        { src: "/images/projects/kitchens/kitchen-meadows-01.jpg", alt: "Marble island with dark hood", caption: "Meadows kitchen" },
+        { src: "/images/projects/additions/addition-tu-04.jpg", alt: "Modern marble kitchen island", caption: "Marlton open kitchen" },
+      ]}
       faqs={[
         {
           q: "Do I need permits for a kitchen renovation in Evesham Township?",

@@ -111,7 +111,7 @@ export function Hero() {
         </div>
 
         <Reveal as="div" delay={200} className="relative lg:col-span-7">
-          <div className="img-frame parallax-slow aspect-[4/3] w-full lg:aspect-[5/6]" ref={imageRef}>
+          <div className="img-frame parallax-slow aspect-[4/3] w-full lg:aspect-[5/6]" ref={imageRef} data-clip-reveal>
             <Image
               src="/images/projects/kitchens/kitchen-galam-01.jpg"
               alt="Luxury black-cabinetry kitchen with marble waterfall island, by Creative Remodeling and Design in Marlton, NJ"

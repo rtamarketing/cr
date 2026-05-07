@@ -2,12 +2,14 @@
 
 import { useEffect } from "react";
 
+const SELECTORS = "[data-reveal], [data-clip-reveal], [data-rise]";
+
 export function RevealOnScroll() {
   useEffect(() => {
     if (typeof window === "undefined") return;
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-    const elements = Array.from(document.querySelectorAll<HTMLElement>("[data-reveal]"));
+    const elements = Array.from(document.querySelectorAll<HTMLElement>(SELECTORS));
 
     if (reduce) {
       elements.forEach((el) => el.classList.add("in-view"));
@@ -29,7 +31,7 @@ export function RevealOnScroll() {
     elements.forEach((el) => obs.observe(el));
 
     const refresh = () => {
-      const fresh = Array.from(document.querySelectorAll<HTMLElement>("[data-reveal]"));
+      const fresh = Array.from(document.querySelectorAll<HTMLElement>(SELECTORS));
       fresh.forEach((el) => {
         if (!el.classList.contains("in-view")) obs.observe(el);
       });

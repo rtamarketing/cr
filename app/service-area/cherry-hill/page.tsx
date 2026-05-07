@@ -101,6 +101,13 @@ export default function CherryHillPage() {
           attribution: "Michael Tobia, Cherry Hill, NJ",
         },
       }}
+      gallery={[
+        { src: "/images/projects/kitchens/kitchen-cooke-01.jpg", alt: "Bright Cherry Hill kitchen with stone island", caption: "Cooke residence, Cherry Hill" },
+        { src: "/images/projects/kitchens/kitchen-meadows-01.jpg", alt: "Open-plan kitchen with marble island", caption: "Meadows family, Cherry Hill" },
+        { src: "/images/projects/kitchens/kitchen-cooke-02.jpg", alt: "Kitchen island with bar seating", caption: "From galley to gathering room" },
+        { src: "/images/projects/basements/basement-silvestri-01.jpg", alt: "Finished basement with stone fireplace", caption: "Silvestri basement renovation" },
+        { src: "/images/projects/kitchens/kitchen-silvestri-01.jpg", alt: "White kitchen with brass pendants", caption: "Silvestri kitchen, Cherry Hill" },
+      ]}
       faqs={[
         {
           q: "Do I need permits for a kitchen remodel in Cherry Hill Township?",

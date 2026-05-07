@@ -1,6 +1,7 @@
 import Image from "next/image";
 import PageHeader from "@/components/site/PageHeader";
 import CTABand from "@/components/site/CTABand";
+import ImageStrip from "@/components/site/ImageStrip";
 
 export type ServiceTemplateProps = {
   serviceLabel: string;
@@ -31,6 +32,7 @@ export type ServiceTemplateProps = {
     quote?: { text: string; attribution: string };
   };
   faqs?: { q: string; a: string }[];
+  gallery?: { src: string; alt: string; caption?: string }[];
   cta: {
     eyebrow?: string;
     title: React.ReactNode;
@@ -40,7 +42,7 @@ export type ServiceTemplateProps = {
 };
 
 export function ServiceTemplate(props: ServiceTemplateProps) {
-  const { serviceLabel, hero, intro, scope, story, faqs, cta, related } = props;
+  const { serviceLabel, hero, intro, scope, story, faqs, gallery, cta, related } = props;
 
   return (
     <>
@@ -148,6 +150,21 @@ export function ServiceTemplate(props: ServiceTemplateProps) {
           </div>
         </div>
       </section>
+
+      {gallery && gallery.length > 0 && (
+        <ImageStrip
+          eyebrow="Recent Work"
+          title={
+            <>
+              {serviceLabel} we have
+              <br />
+              <span className="italic text-gold-400">recently delivered.</span>
+            </>
+          }
+          description="Scroll through a few completed projects. Every shot is a verified Creative Remodeling build."
+          images={gallery}
+        />
+      )}
 
       {faqs && faqs.length > 0 && (
         <section className="container-site py-12 sm:py-20 lg:py-24">
