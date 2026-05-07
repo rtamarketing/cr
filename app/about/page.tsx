@@ -4,25 +4,29 @@ import PageHeader from "@/components/site/PageHeader";
 import CTABand from "@/components/site/CTABand";
 import LionDivider from "@/components/ui/LionDivider";
 import Counter from "@/components/ui/Counter";
+import StickyScroll, { type StickyChapter } from "@/components/site/StickyScroll";
 
-const generations = [
+const generations: StickyChapter[] = [
   {
-    roman: "I",
-    title: "The Grandfather",
-    era: "First Generation, Mid-Century",
-    body: "A builder by trade and instinct. Hand tools, hand-cut joinery, the kind of framing you can still see when a wall comes down on one of his houses sixty years later. Joe&rsquo;s grandfather is the reason &lsquo;built right&rsquo; is not a marketing line in this family. It is a memory.",
+    n: "I",
+    pillar: "First Generation · Mid-Century",
+    title: "The Grandfather.",
+    body: "A builder by trade and instinct. Hand tools, hand-cut joinery, the kind of framing you can still see when a wall comes down on one of his houses sixty years later. Joe's grandfather is the reason 'built right' is not a marketing line in this family. It is a memory.",
+    image: "/images/projects/kitchens/kitchen-cooke-01.jpg",
   },
   {
-    roman: "II",
-    title: "The Father",
-    era: "Second Generation, 1970s onward",
+    n: "II",
+    pillar: "Second Generation · 1970s Onward",
+    title: "The Father.",
     body: "Took the trade into the era of subdivisions and large-scale residential. Ran his own shop, taught Joe how to read a print before he could drive, and instilled the habit of walking the site at 7:55 a.m. so the crew sees you before they hear you.",
+    image: "/images/projects/kitchens/kitchen-meadows-01.jpg",
   },
   {
-    roman: "III",
-    title: "Joe",
-    era: "Third Generation, 2007 to today",
+    n: "III",
+    pillar: "Third Generation · 2007 to Today",
+    title: "Joe Sananes.",
     body: "Founded Creative Remodeling and Design in Cherry Hill in 2007. Twenty-plus years drawing, framing and finishing South Jersey homes. The first generation in the family to draw in 3D, but he still keeps a pencil in his shirt pocket.",
+    image: "/images/projects/kitchens/kitchen-galam-01.jpg",
   },
 ];
 
@@ -143,50 +147,23 @@ export default function AboutPage() {
         </aside>
       </section>
 
-      <section aria-labelledby="lineage-heading" className="border-y border-charcoal-100/60 bg-ivory-200/40 py-12 sm:py-20 lg:py-24">
+      <StickyScroll
+        eyebrow="The Lineage"
+        heading={
+          <>
+            Three generations,
+            <br />
+            <span className="italic text-gold-400">one workbench.</span>
+          </>
+        }
+        description="The trade was passed down at the kitchen table the same way most families pass down recipes. Joe is the third generation in his family to build with his hands. Scroll through the short version."
+        chapters={generations}
+        variant="ivory"
+      />
+
+      <section className="border-t border-charcoal-100/60 bg-ivory py-10 sm:py-12">
         <div className="container-site">
-          <div className="mx-auto max-w-3xl text-center">
-            <p className="eyebrow inline-flex items-center gap-3">
-              <span className="gold-rule" aria-hidden />
-              The Lineage
-              <span className="gold-rule" aria-hidden />
-            </p>
-            <h2 id="lineage-heading" className="balance mt-4 text-[28px] leading-[1.08] sm:mt-5 sm:text-[40px] lg:text-[48px]">
-              Three generations,
-              <br />
-              <span className="italic text-gold-400">one workbench.</span>
-            </h2>
-            <p className="mt-5 font-sans text-[15px] leading-[1.7] text-charcoal-300 sm:mt-6 sm:text-[16px] sm:leading-[1.75]">
-              The trade was passed down at the kitchen table the same way most families pass down recipes. Joe is the third generation in his family to build with his hands. His grandfather did this work. His father did this work. Below is the short version.
-            </p>
-          </div>
-
-          <ol className="relative mt-10 grid grid-cols-1 gap-4 sm:mt-12 sm:gap-5 lg:grid-cols-3 lg:gap-6">
-            {generations.map((g, i) => (
-              <li
-                key={g.roman}
-                data-reveal
-                data-reveal-delay={i * 150}
-                className="tilt-card relative flex flex-col gap-4 border border-charcoal-100/60 bg-ivory p-6 shadow-soft hover:shadow-soft-lg sm:p-8"
-              >
-                <span className="font-serif text-[56px] leading-none text-gold-400/80 sm:text-[60px]">
-                  {g.roman}
-                </span>
-                <p className="font-sans text-[10px] uppercase tracking-eyebrow text-charcoal-300">
-                  {g.era}
-                </p>
-                <h3 className="font-serif text-[22px] leading-tight text-charcoal-500 sm:text-[26px]">
-                  {g.title}
-                </h3>
-                <p
-                  className="font-sans text-[14px] leading-[1.7] text-charcoal-300 sm:leading-[1.75]"
-                  dangerouslySetInnerHTML={{ __html: g.body }}
-                />
-              </li>
-            ))}
-          </ol>
-
-          <LionDivider className="mt-10 sm:mt-12" />
+          <LionDivider />
           <p className="mt-6 text-center font-serif text-[18px] italic text-charcoal-400 sm:mt-7 sm:text-[20px]">
             &ldquo;Family-owned businesses matter. People look for them. They do not want a cookie cutter.&rdquo;
           </p>

@@ -2,11 +2,11 @@ import Image from "next/image";
 
 const tiles = [
   { src: "/images/projects/kitchens/kitchen-galam-01.jpg", alt: "Black cabinetry kitchen with marble waterfall island", span: "tall", tag: "Kitchen / Marlton" },
-  { src: "/images/projects/bathrooms/bathroom-tober-01.jpg", alt: "Primary bath with marble shower bench", tag: "Bathroom / Voorhees" },
+  { src: "/images/projects/bathrooms/bathroom-galam-01.jpg", alt: "Marble bathroom with freestanding tub and chandelier", tag: "Bathroom / Marlton" },
   { src: "/images/projects/kitchens/kitchen-shapiro-detail.jpg", alt: "Marble backsplash with pot filler", tag: "Detail / Voorhees" },
-  { src: "/images/projects/kitchens/kitchen-holmes-01.jpg", alt: "Sage green cabinetry kitchen", tag: "Kitchen / Mt Laurel" },
+  { src: "/images/projects/bathrooms/bathroom-tober-01.jpg", alt: "Primary bath with marble shower bench", tag: "Bathroom / Voorhees" },
   { src: "/images/projects/basements/basement-silvestri-01.jpg", alt: "Finished basement with stone fireplace", tag: "Basement / Cherry Hill" },
-  { src: "/images/projects/kitchens/kitchen-cotardo-02.jpg", alt: "Modern marble kitchen with shutters", span: "wide", tag: "Kitchen / Voorhees" },
+  { src: "/images/projects/kitchens/kitchen-cotardo-03.jpg", alt: "Modern luxury kitchen with chandelier", span: "wide", tag: "Kitchen / Voorhees" },
 ];
 
 export function ImageMosaic() {

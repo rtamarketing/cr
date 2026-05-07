@@ -79,6 +79,7 @@ export default function KitchenRenovationsPage() {
       }}
       gallery={[
         { src: "/images/projects/kitchens/kitchen-galam-01.jpg", alt: "Black cabinetry with marble waterfall island", caption: "Galam family, Marlton" },
+        { src: "/images/projects/kitchens/kitchen-cotardo-03.jpg", alt: "Luxury kitchen with chandelier", caption: "Cotardo chandelier, Voorhees" },
         { src: "/images/projects/kitchens/kitchen-cotardo-01.jpg", alt: "Marble waterfall with dramatic chandelier", caption: "Cotardo, Voorhees" },
         { src: "/images/projects/kitchens/kitchen-meadows-01.jpg", alt: "White cabinetry with marble island", caption: "Meadows, Cherry Hill" },
         { src: "/images/projects/kitchens/kitchen-kim-01.jpg", alt: "White modern kitchen with oak floor", caption: "Kim, Moorestown" },

@@ -2,6 +2,8 @@ import Image from "next/image";
 
 const marqueeImages: { src: string; alt: string; tag: string }[] = [
   { src: "/images/projects/kitchens/kitchen-galam-01.jpg", alt: "Black cabinetry kitchen with marble waterfall and gold pendants", tag: "Kitchen / Marlton" },
+  { src: "/images/projects/bathrooms/bathroom-galam-01.jpg", alt: "Marble primary bath with freestanding tub and chandelier", tag: "Bathroom / Marlton" },
+  { src: "/images/projects/kitchens/kitchen-cotardo-03.jpg", alt: "Luxury kitchen with chandelier and marble waterfall", tag: "Kitchen / Voorhees" },
   { src: "/images/projects/kitchens/kitchen-meadows-01.jpg", alt: "Luxury kitchen with marble island and dark hood", tag: "Kitchen / Cherry Hill" },
   { src: "/images/projects/bathrooms/bathroom-tober-01.jpg", alt: "Primary bath with marble shower bench", tag: "Bathroom / Voorhees" },
   { src: "/images/projects/kitchens/kitchen-cotardo-01.jpg", alt: "Luxury marble waterfall island kitchen", tag: "Kitchen / Voorhees" },
