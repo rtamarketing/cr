@@ -79,20 +79,35 @@ export function ServiceTemplate(props: ServiceTemplateProps) {
 
       <section className="bg-ivory-200/40 py-12 sm:py-20 lg:py-24">
         <div className="container-site">
-          <div className="grid gap-10 sm:gap-10 lg:grid-cols-12 lg:gap-16">
+          <div className="grid gap-8 sm:gap-10 lg:grid-cols-12 lg:gap-10">
             <header className="lg:col-span-5">
               <p className="eyebrow flex items-center gap-3">
                 <span className="gold-rule" aria-hidden />
                 {scope.eyebrow}
               </p>
-              <h2 className="balance mt-4 text-[28px] leading-[1.08] sm:mt-5 sm:text-[36px] lg:text-[44px]">
+              <h2 className="balance mt-4 text-[28px] leading-[1.08] sm:mt-5 sm:text-[36px] lg:text-[40px]">
                 {scope.headline}
               </h2>
+              <div className="img-frame relative mt-7 hidden aspect-[4/5] w-full border-0 sm:mt-8 lg:block">
+                <Image
+                  src={story.image}
+                  alt=""
+                  fill
+                  sizes="(min-width: 1024px) 40vw, 50vw"
+                  className="object-cover"
+                />
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-charcoal-500/35 via-transparent to-transparent" aria-hidden />
+              </div>
             </header>
 
             <ul className="grid gap-5 sm:gap-6 lg:col-span-7 sm:grid-cols-2">
               {scope.items.map((item, i) => (
-                <li key={i} className="border-t border-charcoal-100/60 pt-5 sm:pt-6">
+                <li
+                  key={i}
+                  data-rise
+                  data-reveal-delay={Math.min(i * 70, 350)}
+                  className="border-t border-charcoal-100/60 pt-5 sm:pt-6"
+                >
                   <p className="font-serif text-[12px] uppercase tracking-eyebrow text-gold-500 sm:text-[14px]">
                     / 0{i + 1}
                   </p>

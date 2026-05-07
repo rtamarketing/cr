@@ -69,6 +69,7 @@ export default function ServicesPage() {
           </>
         }
         lede="We focus on the rooms families actually spend their lives in. Every project starts at our Cherry Hill showroom. Drawn at our table, modeled in 3D, built by the same crew that signed for the materials. No handoffs."
+        image={{ src: "/images/projects/kitchens/kitchen-meadows-01.jpg", alt: "A finished Creative Remodeling kitchen with marble island" }}
       />
 
       <section className="container-site py-12 sm:py-20 lg:py-24">

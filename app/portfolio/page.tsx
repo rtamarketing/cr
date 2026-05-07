@@ -190,10 +190,6 @@ export default function PortfolioPage() {
     <>
       <PageHeader
         eyebrow="Portfolio"
-        crumbs={[
-          { href: "/", label: "Home" },
-          { href: "/portfolio", label: "Portfolio" },
-        ]}
         title={
           <>
             What it looked like.{" "}
@@ -201,6 +197,7 @@ export default function PortfolioPage() {
           </>
         }
         lede="A small selection of recent Creative Remodeling projects across South Jersey. We lead with before-and-afters because the finished room only tells half the story. The other half is the room we started with."
+        image={{ src: "/images/projects/kitchens/kitchen-galam-01.jpg", alt: "A finished Creative Remodeling kitchen" }}
       />
 
       <section aria-label="Studio statistics" className="border-y border-charcoal-100/60 bg-ivory-200/40">

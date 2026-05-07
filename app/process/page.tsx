@@ -111,6 +111,7 @@ export default function ProcessPage() {
           </>
         }
         lede="A design-build project is supposed to feel like one project, not five. Here is exactly how we run it from the first showroom conversation to the year-two phone call. Plain language, on purpose."
+        image={{ src: "/images/projects/kitchens/kitchen-cotardo-02.jpg", alt: "A finished Creative Remodeling project" }}
       />
 
       <ProcessChapters chapters={chapters} />

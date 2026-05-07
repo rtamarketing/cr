@@ -65,6 +65,7 @@ export default function ServiceAreaPage() {
           </>
         }
         lede="Our office and showroom sit in the middle of Cherry Hill, New Jersey. Most of the homes we build in are within a thirty-minute radius. Voorhees, Moorestown, Evesham, Marlton, Mt Laurel. Close enough that our crew is on site by 8 a.m. and the project manager is there by lunch."
+        image={{ src: "/images/projects/kitchens/kitchen-galam-01.jpg", alt: "A finished Creative Remodeling kitchen in South Jersey" }}
       />
 
       <ServiceAreaTowns />

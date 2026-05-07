@@ -72,6 +72,7 @@ export default function AboutPage() {
           </>
         }
         lede="Creative Remodeling and Design is the family business Joe Sananes was raised inside. His grandfather was a builder. His father was a builder. Joe started swinging a hammer when most kids were studying for the SATs. The studio in Cherry Hill is where that twenty-plus years of craft now sits down with a pencil and a 3D modeling table."
+        image={{ src: "/images/projects/kitchens/kitchen-cotardo-01.jpg", alt: "A finished Creative Remodeling kitchen" }}
       />
 
       <section className="container-site grid gap-8 py-12 sm:gap-10 sm:py-20 lg:grid-cols-12 lg:gap-12 lg:py-24">

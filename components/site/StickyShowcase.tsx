@@ -1,7 +1,4 @@
-"use client";
-
 import Image from "next/image";
-import { useEffect, useRef, useState } from "react";
 
 const chapters = [
   {
@@ -35,122 +32,62 @@ const chapters = [
 ];
 
 export function StickyShowcase() {
-  const [active, setActive] = useState(0);
-  const sectionRefs = useRef<(HTMLElement | null)[]>([]);
-
-  useEffect(() => {
-    if (typeof window === "undefined") return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-
-    const obs = new IntersectionObserver(
-      (entries) => {
-        const visible = entries
-          .filter((e) => e.isIntersecting)
-          .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
-        if (visible) {
-          const idx = Number((visible.target as HTMLElement).dataset.idx);
-          if (!Number.isNaN(idx)) setActive(idx);
-        }
-      },
-      { rootMargin: "-40% 0px -40% 0px", threshold: [0.1, 0.4, 0.7] }
-    );
-    sectionRefs.current.forEach((s) => s && obs.observe(s));
-    return () => obs.disconnect();
-  }, []);
-
   return (
     <section
       aria-labelledby="showcase-heading"
-      className="relative bg-charcoal-500 text-ivory"
+      className="relative bg-charcoal-500 py-12 text-ivory sm:py-20 lg:py-24"
     >
-      <div className="container-site pt-12 sm:pt-20 lg:pt-24">
-        <div className="max-w-3xl">
+      <div className="container-site">
+        <div className="max-w-3xl" data-reveal>
           <p className="eyebrow flex items-center gap-3 text-ivory/70">
             <span className="block h-px w-12 bg-gold-300" aria-hidden />
             How We Work
           </p>
-          <h2 id="showcase-heading" className="balance mt-4 font-serif text-[28px] leading-[1.08] text-ivory sm:mt-5 sm:text-[40px] lg:text-[48px]">
+          <h2
+            id="showcase-heading"
+            className="balance mt-4 font-serif text-[28px] leading-[1.08] text-ivory sm:mt-5 sm:text-[40px] lg:text-[48px]"
+          >
             One project. <span className="italic text-gold-200">Four chapters.</span>
             <br />
             <span className="text-ivory">Zero handoffs.</span>
           </h2>
         </div>
-      </div>
 
-      <div className="container-site mt-10 grid gap-10 pb-12 sm:mt-14 sm:pb-20 lg:grid-cols-12 lg:gap-12 lg:pb-24">
-        {/* Left: scrolling text */}
-        <div className="lg:col-span-6">
+        <div className="mt-10 grid grid-cols-1 gap-5 sm:mt-14 sm:grid-cols-2 sm:gap-6 lg:mt-16 lg:grid-cols-4 lg:gap-6">
           {chapters.map((c, i) => (
             <article
               key={c.n}
-              data-idx={i}
-              ref={(el) => {
-                sectionRefs.current[i] = el;
-              }}
-              className="flex min-h-[60vh] flex-col justify-center border-b border-ivory/10 py-10 last:border-b-0 sm:min-h-[70vh] sm:py-14"
+              data-rise
+              data-reveal-delay={Math.min(i * 120, 400)}
+              className="image-cinematic group relative flex flex-col overflow-hidden border border-ivory/10 bg-charcoal-600/40 shadow-soft-lg transition-shadow duration-500 hover:shadow-soft-lg"
             >
-              <p className="font-serif text-[60px] leading-none text-gold-300/70 sm:text-[80px]">{c.n}</p>
-              <p className="mt-3 font-sans text-[10px] uppercase tracking-eyebrow text-gold-200 sm:text-[11px]">
-                {c.pillar}
-              </p>
-              <h3 className="balance mt-3 font-serif text-[28px] leading-[1.1] text-ivory sm:mt-4 sm:text-[36px] lg:text-[44px]">
-                {c.title}
-              </h3>
-              <p className="mt-5 max-w-md font-sans text-[15px] leading-[1.8] text-ivory/80 sm:mt-6 sm:text-[16px] sm:leading-[1.85]">
-                {c.body}
-              </p>
-            </article>
-          ))}
-        </div>
-
-        {/* Right: sticky image stack */}
-        <div className="hidden lg:col-span-6 lg:block">
-          <div className="sticky top-24 h-[calc(100vh-8rem)]">
-            <div className="relative h-full w-full overflow-hidden border border-ivory/10 shadow-soft-lg">
-              {chapters.map((c, i) => (
+              <div className="relative aspect-[4/5] w-full overflow-hidden">
                 <Image
-                  key={c.n}
                   src={c.image}
                   alt=""
                   fill
-                  sizes="50vw"
-                  className={`object-cover transition-all duration-1000 ease-out ${
-                    i === active ? "scale-100 opacity-100" : "scale-105 opacity-0"
-                  }`}
-                  priority={i === 0}
+                  sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+                  className="object-cover"
                 />
-              ))}
-              <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-charcoal-500/45 via-transparent to-charcoal-500/15" aria-hidden />
-              <div className="absolute bottom-0 left-0 right-0 flex items-end justify-between p-6 sm:p-8">
-                <div>
-                  <p className="font-serif text-[14px] uppercase tracking-eyebrow text-ivory/80 sm:text-[15px]">
-                    Phase {chapters[active].n}
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-charcoal-500/85 via-charcoal-500/30 to-transparent" aria-hidden />
+                <span className="absolute left-5 top-5 font-serif text-[40px] leading-none text-gold-300/85 sm:text-[48px]">
+                  {c.n}
+                </span>
+                <div className="absolute inset-x-5 bottom-5">
+                  <p className="font-sans text-[10px] uppercase tracking-eyebrow text-gold-200 sm:text-[11px]">
+                    {c.pillar}
                   </p>
-                  <p className="mt-1 font-serif text-[20px] text-ivory sm:text-[24px]">
-                    {chapters[active].pillar}
-                  </p>
-                </div>
-                <div className="flex items-center gap-1.5">
-                  {chapters.map((_, i) => (
-                    <span
-                      key={i}
-                      className={`h-px transition-all duration-500 ${
-                        i === active ? "w-10 bg-gold-300" : "w-5 bg-ivory/30"
-                      }`}
-                    />
-                  ))}
+                  <h3 className="balance mt-2 font-serif text-[22px] leading-tight text-ivory sm:text-[24px]">
+                    {c.title}
+                  </h3>
                 </div>
               </div>
-            </div>
-          </div>
-        </div>
-
-        {/* Mobile: simple inline images */}
-        <div className="grid gap-4 lg:hidden">
-          {chapters.map((c) => (
-            <div key={c.n} className="img-frame relative aspect-[5/4] w-full border-ivory/10">
-              <Image src={c.image} alt="" fill sizes="100vw" className="object-cover" />
-            </div>
+              <div className="flex flex-1 flex-col px-5 py-5 sm:px-6 sm:py-6">
+                <p className="font-sans text-[14px] leading-[1.7] text-ivory/75 sm:text-[15px]">
+                  {c.body}
+                </p>
+              </div>
+            </article>
           ))}
         </div>
       </div>

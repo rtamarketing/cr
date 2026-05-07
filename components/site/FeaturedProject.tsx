@@ -22,13 +22,13 @@ export function FeaturedProject() {
           </p>
 
           <h2 id="featured-heading" className="balance mt-4 font-serif text-[28px] leading-[1.08] text-ivory sm:mt-5 sm:text-[40px] lg:text-[48px]">
-            A 1990s split-level,
+            A dated 1990s home,
             <br />
-            <span className="italic text-gold-200">opened up from front to back.</span>
+            <span className="italic text-gold-200">turned into one open space.</span>
           </h2>
 
           <p className="mt-5 max-w-md font-sans text-[15px] leading-[1.7] text-ivory/80 sm:mt-6 sm:leading-[1.75]">
-            We took down two structural walls, drew in a new central kitchen, and brought every finish on the first floor into the same family of materials. Eleven weeks, drawings to final trim.
+            We took down two walls, built a new central kitchen, and made the whole first floor feel like a single, light-filled room. Eleven weeks, from the first drawing to the last coat of paint.
           </p>
 
           <dl className="mt-7 grid grid-cols-3 gap-4 border-t border-ivory/15 pt-5 sm:mt-8 sm:gap-6 sm:pt-6">

@@ -47,25 +47,6 @@ export function PageHeader({
       )}
 
       <div className={`container-site py-12 sm:py-16 lg:py-20 ${align === "center" ? "text-center" : ""}`}>
-        {crumbs && crumbs.length > 0 && (
-          <nav aria-label="Breadcrumb" className="mb-6 sm:mb-8">
-            <ol className={`flex flex-wrap items-center gap-2 font-sans text-[11px] uppercase tracking-eyebrow ${isDark ? "text-ivory/60" : "text-charcoal-300"} ${align === "center" ? "justify-center" : ""}`}>
-              {crumbs.map((c, i) => (
-                <li key={c.href} className="flex items-center gap-2">
-                  {i > 0 && <span aria-hidden className={isDark ? "text-gold-200" : "text-gold-400"}>·</span>}
-                  {i < crumbs.length - 1 ? (
-                    <a className={`hover:underline underline-offset-4 ${isDark ? "decoration-gold-200" : "decoration-gold-400"}`} href={c.href}>
-                      {c.label}
-                    </a>
-                  ) : (
-                    <span className={isDark ? "text-ivory" : "text-charcoal-500"}>{c.label}</span>
-                  )}
-                </li>
-              ))}
-            </ol>
-          </nav>
-        )}
-
         <p className={`eyebrow flex ${align === "center" ? "justify-center" : ""} items-center gap-3 ${isDark ? "text-ivory/70" : ""}`}>
           <span className={`block h-px w-10 sm:w-12 ${isDark ? "bg-gold-300" : "bg-gold-400"}`} aria-hidden />
           {eyebrow}
