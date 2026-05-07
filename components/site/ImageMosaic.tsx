@@ -2,11 +2,11 @@ import Image from "next/image";
 
 const tiles = [
   { src: "/images/projects/kitchens/kitchen-galam-01.jpg", alt: "Black cabinetry kitchen with marble waterfall island", span: "tall", tag: "Kitchen / Marlton" },
-  { src: "/images/projects/bathrooms/bathroom-tober-01.jpg", alt: "Primary bath with marble shower bench", tag: "Bathroom / Cherry Hill" },
+  { src: "/images/projects/bathrooms/bathroom-tober-01.jpg", alt: "Primary bath with marble shower bench", tag: "Bathroom / Voorhees" },
   { src: "/images/projects/kitchens/kitchen-shapiro-detail.jpg", alt: "Marble backsplash with pot filler", tag: "Detail / Voorhees" },
-  { src: "/images/projects/kitchens/kitchen-cotardo-02.jpg", alt: "Kitchen with marble waterfall and chandelier", span: "wide", tag: "Kitchen / Voorhees" },
-  { src: "/images/projects/basements/basement-silvestri-01.jpg", alt: "Finished basement with stone fireplace", tag: "Basement / Marlton" },
   { src: "/images/projects/kitchens/kitchen-holmes-01.jpg", alt: "Sage green cabinetry kitchen", tag: "Kitchen / Mt Laurel" },
+  { src: "/images/projects/basements/basement-silvestri-01.jpg", alt: "Finished basement with stone fireplace", tag: "Basement / Cherry Hill" },
+  { src: "/images/projects/kitchens/kitchen-cotardo-02.jpg", alt: "Modern marble kitchen with shutters", span: "wide", tag: "Kitchen / Voorhees" },
 ];
 
 export function ImageMosaic() {
@@ -28,34 +28,39 @@ export function ImageMosaic() {
         </p>
       </div>
 
-      <div className="mt-10 grid grid-cols-2 grid-rows-3 gap-3 sm:mt-12 sm:gap-4 lg:grid-cols-4 lg:grid-rows-2 lg:gap-5">
+      {/* Mosaic grid:
+          Mobile (2 col): Galam tall (col-span-2), Tober+Shapiro, Holmes+Silvestri, Cotardo wide (col-span-2)
+          Desktop (4 col x 2 row, fixed 280px row height):
+            Row 1: [Galam tall | Tober | Shapiro | Holmes]
+            Row 2: [Galam tall | Silvestri | Cotardo wide ____]
+      */}
+      <div className="mt-10 grid grid-cols-2 gap-3 sm:mt-12 sm:gap-4 lg:grid-cols-4 lg:gap-5 lg:[grid-auto-rows:280px]">
         {tiles.map((t, i) => (
           <a
             key={t.src + i}
             href="/portfolio"
             data-reveal
             data-reveal-delay={Math.min((i % 4) * 100, 300)}
-            className={`image-zoom group relative block overflow-hidden border border-charcoal-100/60 shadow-soft transition-shadow duration-500 hover:shadow-soft-lg ${
+            className={`image-cinematic group relative block overflow-hidden border border-charcoal-100/60 shadow-soft transition-shadow duration-500 hover:shadow-soft-lg ${
               t.span === "tall"
-                ? "row-span-2 lg:row-span-2 lg:col-span-1"
+                ? "col-span-2 aspect-[4/5] lg:col-span-1 lg:row-span-2 lg:aspect-auto"
                 : t.span === "wide"
-                ? "col-span-2 lg:col-span-2"
-                : "col-span-1"
+                ? "col-span-2 aspect-[16/9] lg:col-span-2 lg:aspect-auto"
+                : "aspect-square lg:aspect-auto"
             }`}
           >
-            <div className="relative h-full w-full" style={{ minHeight: t.span === "tall" ? 0 : "200px" }}>
-              <Image
-                src={t.src}
-                alt={t.alt}
-                fill
-                sizes="(min-width: 1024px) 25vw, 50vw"
-                className="object-cover"
-              />
-            </div>
+            <Image
+              src={t.src}
+              alt={t.alt}
+              fill
+              sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+              className="object-cover"
+            />
             <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-charcoal-500/65 via-charcoal-500/10 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" aria-hidden />
-            <span className="pointer-events-none absolute bottom-3 left-3 right-3 flex items-end justify-between text-ivory">
-              <span className="translate-y-2 font-sans text-[10px] uppercase tracking-eyebrow opacity-0 transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100">
-                <span className="block h-px w-6 bg-gold-300" /> {t.tag} · View portfolio →
+            <span className="pointer-events-none absolute inset-x-3 bottom-3 flex flex-col items-start gap-1 text-ivory sm:inset-x-4 sm:bottom-4">
+              <span className="block h-px w-6 bg-gold-300 opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
+              <span className="translate-y-2 font-sans text-[10px] uppercase tracking-eyebrow opacity-0 transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100 sm:text-[11px]">
+                {t.tag} · View portfolio →
               </span>
             </span>
           </a>
