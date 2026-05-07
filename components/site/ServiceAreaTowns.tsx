@@ -85,7 +85,7 @@ export function ServiceAreaTowns() {
               <span className="block h-px w-12 bg-gold-300" aria-hidden />
               Six Towns. One Studio.
             </p>
-            <h2 className="balance mt-4 font-serif text-[32px] leading-[1.05] sm:mt-5 sm:text-[44px] lg:text-[56px]">
+            <h2 className="balance mt-4 font-serif text-[32px] leading-[1.05] text-ivory sm:mt-5 sm:text-[40px] lg:text-[52px]">
               Hover a town,
               <br />
               <span className="italic text-gold-200">see what we&rsquo;ve built there.</span>

@@ -36,7 +36,7 @@ export function CTABand({
             <span className="block h-px w-12 bg-gold-300" aria-hidden />
             {eyebrow}
           </p>
-          <h2 id="cta-heading" className="balance mt-5 font-serif text-[32px] leading-tight sm:text-[44px] lg:text-[52px]">
+          <h2 id="cta-heading" className="balance mt-5 font-serif text-[32px] leading-tight text-ivory sm:text-[44px] lg:text-[52px]">
             {title}
           </h2>
           <p

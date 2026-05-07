@@ -25,7 +25,7 @@ export function ShowroomInvite() {
             <span className="block h-px w-10 bg-gold-300 sm:w-12" aria-hidden />
             The Showroom · By Appointment
           </p>
-          <h2 id="showroom-heading" className="balance mt-4 font-serif text-[28px] leading-[1.08] sm:mt-5 sm:text-[40px] lg:text-[48px]">
+          <h2 id="showroom-heading" className="balance mt-4 font-serif text-[28px] leading-[1.08] text-ivory sm:mt-5 sm:text-[40px] lg:text-[48px]">
             Step into the design
             <br />
             <span className="italic text-gold-200">before a hammer is swung.</span>

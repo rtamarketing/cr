@@ -70,9 +70,10 @@ export function StickyShowcase() {
               <span className="block h-px w-12 bg-gold-300" aria-hidden />
               How We Work
             </p>
-            <h2 id="showcase-heading" className="balance mt-4 font-serif text-[32px] leading-[1.05] sm:mt-5 sm:text-[44px] lg:text-[56px]">
+            <h2 id="showcase-heading" className="balance mt-4 font-serif text-[28px] leading-[1.08] text-ivory sm:mt-5 sm:text-[40px] lg:text-[48px]">
               One project. <span className="italic text-gold-200">Four chapters.</span>
-              <br />Zero handoffs.
+              <br />
+              <span className="text-ivory">Zero handoffs.</span>
             </h2>
           </div>
           <p className="max-w-md font-sans text-[15px] leading-[1.7] text-ivory/70 sm:text-[16px] lg:col-span-5">
@@ -97,7 +98,7 @@ export function StickyShowcase() {
               <p className="mt-3 font-sans text-[10px] uppercase tracking-eyebrow text-gold-200 sm:text-[11px]">
                 {c.pillar}
               </p>
-              <h3 className="balance mt-3 font-serif text-[28px] leading-[1.1] text-ivory sm:mt-4 sm:text-[40px] lg:text-[48px]">
+              <h3 className="balance mt-3 font-serif text-[28px] leading-[1.1] text-ivory sm:mt-4 sm:text-[36px] lg:text-[44px]">
                 {c.title}
               </h3>
               <p className="mt-5 max-w-md font-sans text-[15px] leading-[1.8] text-ivory/80 sm:mt-6 sm:text-[16px] sm:leading-[1.85]">
