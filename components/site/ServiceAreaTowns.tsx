@@ -9,7 +9,7 @@ const towns = [
     href: "/service-area/cherry-hill",
     note: "Headquarters and showroom. Most jobs land within ten minutes of the studio.",
     tag: "HQ",
-    image: "/images/projects/kitchens/kitchen-cooke-02.jpg",
+    image: "/images/projects/kitchens/kitchen-meadows-01.jpg",
     counts: { years: 18, projects: 240 },
   },
   {
@@ -17,7 +17,7 @@ const towns = [
     href: "/service-area/voorhees",
     note: "Sister town. We have been working in Voorhees as long as we have been working in Cherry Hill.",
     tag: "Active",
-    image: "/images/projects/kitchens/kitchen-silvestri-01.jpg",
+    image: "/images/projects/bathrooms/bathroom-tober-01.jpg",
     counts: { years: 16, projects: 180 },
   },
   {
@@ -25,7 +25,7 @@ const towns = [
     href: "/service-area/moorestown",
     note: "Older homes that ask for period-correct trim, rooflines and detail.",
     tag: "Historic",
-    image: "/images/projects/kitchens/kitchen-cotardo-01.jpg",
+    image: "/images/projects/kitchens/kitchen-kim-01.jpg",
     counts: { years: 14, projects: 95 },
   },
   {
@@ -33,7 +33,7 @@ const towns = [
     href: "/service-area/marlton",
     note: "Kitchen and first-floor work in Evesham&rsquo;s established neighborhoods.",
     tag: "Kitchens",
-    image: "/images/projects/kitchens/kitchen-cooke-03.jpg",
+    image: "/images/projects/kitchens/kitchen-galam-01.jpg",
     counts: { years: 14, projects: 78 },
   },
   {
@@ -41,7 +41,7 @@ const towns = [
     href: "/service-area/mt-laurel",
     note: "Whole-home renovations of 1980s and 1990s builds that have outgrown their original plan.",
     tag: "Whole-home",
-    image: "/images/projects/additions/addition-tu-02.jpg",
+    image: "/images/projects/kitchens/kitchen-holmes-01.jpg",
     counts: { years: 12, projects: 60 },
   },
   {

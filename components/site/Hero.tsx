@@ -113,8 +113,8 @@ export function Hero() {
         <Reveal as="div" delay={200} className="relative lg:col-span-7">
           <div className="img-frame parallax-slow aspect-[4/3] w-full lg:aspect-[5/6]" ref={imageRef}>
             <Image
-              src="/images/projects/kitchens/kitchen-cooke-01.jpg"
-              alt="Custom kitchen renovation by Creative Remodeling and Design in Cherry Hill, NJ"
+              src="/images/projects/kitchens/kitchen-galam-01.jpg"
+              alt="Luxury black-cabinetry kitchen with marble waterfall island, by Creative Remodeling and Design in Marlton, NJ"
               fill
               priority
               className="object-cover"
@@ -124,7 +124,7 @@ export function Hero() {
             <div className="absolute inset-0 marble-grain" aria-hidden />
             <span className="absolute right-3 top-3 inline-flex items-center gap-2 bg-charcoal-500/85 px-2.5 py-1 font-sans text-[9px] uppercase tracking-eyebrow text-ivory backdrop-blur-sm sm:right-5 sm:top-5 sm:px-3 sm:py-1.5 sm:text-[10px]">
               <span className="block h-1.5 w-1.5 rounded-full bg-gold-300" />
-              Cherry Hill build, 2025
+              Marlton build, 2025
             </span>
           </div>
 

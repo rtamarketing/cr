@@ -227,17 +227,37 @@ export default function AboutPage() {
           </div>
 
           <div className="relative lg:col-span-7">
-            <div className="img-frame relative aspect-[4/3] w-full border-0">
-              <Image
-                src="/images/projects/before-after/cooke-kitchen-after.jpg"
-                alt="A finished Creative Remodeling kitchen with bright cabinetry, marble counters, and custom millwork"
-                fill
-                sizes="(min-width: 1024px) 56vw, 100vw"
-                className="object-cover"
-              />
+            <div className="grid grid-cols-2 gap-2 sm:gap-3">
+              <div className="img-frame relative col-span-2 aspect-[5/3] w-full border-0">
+                <Image
+                  src="/images/projects/kitchens/kitchen-galam-01.jpg"
+                  alt="A finished Creative Remodeling kitchen with black cabinetry, marble waterfall island, and gold pendants"
+                  fill
+                  sizes="(min-width: 1024px) 56vw, 100vw"
+                  className="object-cover"
+                />
+              </div>
+              <div className="img-frame relative aspect-square w-full border-0">
+                <Image
+                  src="/images/projects/bathrooms/bathroom-tober-01.jpg"
+                  alt="Primary bath with marble shower bench"
+                  fill
+                  sizes="(min-width: 1024px) 28vw, 50vw"
+                  className="object-cover"
+                />
+              </div>
+              <div className="img-frame relative aspect-square w-full border-0">
+                <Image
+                  src="/images/projects/basements/basement-silvestri-01.jpg"
+                  alt="Finished basement with stone fireplace"
+                  fill
+                  sizes="(min-width: 1024px) 28vw, 50vw"
+                  className="object-cover"
+                />
+              </div>
             </div>
             <p className="mt-3 font-sans text-[11px] uppercase tracking-eyebrow text-ivory/55 sm:mt-4 sm:text-[12px]">
-              Recent build, Cherry Hill, NJ
+              Recent builds, Marlton + Voorhees + Cherry Hill
             </p>
           </div>
         </div>

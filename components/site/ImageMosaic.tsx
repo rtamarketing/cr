@@ -1,12 +1,12 @@
 import Image from "next/image";
 
 const tiles = [
-  { src: "/images/projects/kitchens/kitchen-cooke-01.jpg", alt: "Bright kitchen with stone island", span: "tall", tag: "Kitchen" },
-  { src: "/images/projects/kitchens/kitchen-cotardo-01.jpg", alt: "Marble waterfall island kitchen", tag: "Kitchen" },
-  { src: "/images/projects/additions/addition-tu-01.jpg", alt: "Butler's pantry with brass hardware", tag: "Pantry" },
-  { src: "/images/projects/kitchens/kitchen-cotardo-02.jpg", alt: "Architectural kitchen with marble waterfall", span: "wide", tag: "Kitchen" },
-  { src: "/images/projects/basements/basement-silvestri-01.jpg", alt: "Finished basement with stone fireplace", tag: "Basement" },
-  { src: "/images/projects/kitchens/kitchen-silvestri-01.jpg", alt: "White kitchen with brass pendants", tag: "Kitchen" },
+  { src: "/images/projects/kitchens/kitchen-galam-01.jpg", alt: "Black cabinetry kitchen with marble waterfall island", span: "tall", tag: "Kitchen / Marlton" },
+  { src: "/images/projects/bathrooms/bathroom-tober-01.jpg", alt: "Primary bath with marble shower bench", tag: "Bathroom / Cherry Hill" },
+  { src: "/images/projects/kitchens/kitchen-shapiro-detail.jpg", alt: "Marble backsplash with pot filler", tag: "Detail / Voorhees" },
+  { src: "/images/projects/kitchens/kitchen-cotardo-02.jpg", alt: "Kitchen with marble waterfall and chandelier", span: "wide", tag: "Kitchen / Voorhees" },
+  { src: "/images/projects/basements/basement-silvestri-01.jpg", alt: "Finished basement with stone fireplace", tag: "Basement / Marlton" },
+  { src: "/images/projects/kitchens/kitchen-holmes-01.jpg", alt: "Sage green cabinetry kitchen", tag: "Kitchen / Mt Laurel" },
 ];
 
 export function ImageMosaic() {

@@ -15,8 +15,8 @@ const services: Service[] = [
     title: "Kitchen Renovations",
     description:
       "From a tired galley to the room your family actually lives in. Custom cabinetry, hand-picked stone, and lighting that flatters everything you cook.",
-    image: "/images/projects/kitchens/kitchen-cooke-02.jpg",
-    imageAlt: "Custom kitchen with white cabinetry and stone counters by Creative Remodeling and Design",
+    image: "/images/projects/kitchens/kitchen-meadows-01.jpg",
+    imageAlt: "Custom kitchen with white cabinetry and marble island",
     href: "/services/kitchen-renovations",
   },
   {
@@ -25,7 +25,7 @@ const services: Service[] = [
     description:
       "Open the wall, take down the dropped ceiling, and let the rooms breathe. We rethink how the whole floor lives.",
     image: "/images/projects/kitchens/kitchen-cotardo-01.jpg",
-    imageAlt: "Open first-floor renovation with bright kitchen connecting to living space",
+    imageAlt: "Open first-floor renovation with marble waterfall island",
     href: "/services/first-floor",
   },
   {
@@ -34,7 +34,7 @@ const services: Service[] = [
     description:
       "Sunroom, playroom, home office, dining room, garage. A new wing built so it looks like it always belonged.",
     image: "/images/projects/additions/addition-tu-01.jpg",
-    imageAlt: "Seamless home addition matching the original architecture",
+    imageAlt: "Butler's pantry addition with brass hardware",
     href: "/services/home-additions",
   },
   {
@@ -43,7 +43,7 @@ const services: Service[] = [
     description:
       "Dry, warm, finished. A floor of usable square footage that does not feel like a basement when you are standing in it.",
     image: "/images/projects/basements/basement-silvestri-01.jpg",
-    imageAlt: "Finished basement with built-in millwork and warm lighting",
+    imageAlt: "Finished basement with stone fireplace and navy millwork",
     href: "/services/basement",
   },
   {
@@ -51,8 +51,8 @@ const services: Service[] = [
     title: "Roofing",
     description:
       "Architectural shingle, copper detailing, full tear-off and replacement. Built to outlast the next two owners.",
-    image: "/images/projects/kitchens/kitchen-cotardo-01.jpg",
-    imageAlt: "Architectural roofing detail on a finished home",
+    image: "/images/projects/kitchens/kitchen-galam-01.jpg",
+    imageAlt: "Architectural detail on a luxury Creative Remodeling home",
     href: "/services/roofing",
   },
 ];
