@@ -22,7 +22,7 @@ export default function MoorestownPage() {
           </>
         ),
         lede: "Moorestown has a great mix of historic homes, mid-century properties, and newer builds, and every style needs a slightly different approach. Our team has worked on homes near Boundary Creek Natural Resource Area, on quiet streets close to the Esther Yanai Preserve, and in communities near Little Woods on the Rancocas and Swede Run Fields and Dog Park.",
-        image: "/images/projects/kitchens/kitchen-silvestri-04.jpg",
+        image: "/images/projects/kitchens/kitchen-cooke-03.jpg",
         imageAlt: "A refined Moorestown home interior with period-correct trim",
       }}
       intro={{

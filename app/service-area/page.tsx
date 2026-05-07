@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import PageHeader from "@/components/site/PageHeader";
 import CTABand from "@/components/site/CTABand";
+import ServiceAreaTowns from "@/components/site/ServiceAreaTowns";
 
 export const metadata: Metadata = {
   title: "Service Area. Cherry Hill, Voorhees, Moorestown, Marlton and Mt Laurel",
@@ -65,6 +66,8 @@ export default function ServiceAreaPage() {
         }
         lede="Our office and showroom sit in the middle of Cherry Hill, New Jersey. Most of the homes we build in are within a thirty-minute radius. Voorhees, Moorestown, Evesham, Marlton, Mt Laurel. Close enough that our crew is on site by 8 a.m. and the project manager is there by lunch."
       />
+
+      <ServiceAreaTowns />
 
       <section className="container-site py-12 sm:py-20 lg:py-24">
         <div className="grid gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3 lg:gap-6">

@@ -3,12 +3,14 @@ import Image from "next/image";
 const marqueeImages: { src: string; alt: string; tag: string }[] = [
   { src: "/images/projects/kitchens/kitchen-cooke-01.jpg", alt: "White cabinetry kitchen with stone island", tag: "Kitchen / Cherry Hill" },
   { src: "/images/projects/kitchens/kitchen-cotardo-01.jpg", alt: "Luxury marble waterfall island kitchen", tag: "Kitchen / Voorhees" },
-  { src: "/images/projects/bathrooms/bathroom-silvestri-01.jpg", alt: "Primary bathroom with frameless shower", tag: "Bathroom / Moorestown" },
-  { src: "/images/projects/additions/addition-tu-01.jpg", alt: "Butler's pantry with brass hardware", tag: "Addition / Mt Laurel" },
-  { src: "/images/projects/basements/basement-silvestri-01.jpg", alt: "Finished basement bar lounge", tag: "Basement / Marlton" },
-  { src: "/images/projects/kitchens/kitchen-silvestri-04.jpg", alt: "Architectural kitchen detail", tag: "Kitchen / Cherry Hill" },
-  { src: "/images/projects/additions/addition-silvestri-02.jpg", alt: "Master bedroom suite", tag: "Suite / Voorhees" },
+  { src: "/images/projects/additions/addition-tu-01.jpg", alt: "Butler's pantry with brass hardware", tag: "Pantry / Mt Laurel" },
+  { src: "/images/projects/kitchens/kitchen-cotardo-02.jpg", alt: "Modern marble kitchen", tag: "Kitchen / Voorhees" },
+  { src: "/images/projects/basements/basement-silvestri-01.jpg", alt: "Finished basement with stone fireplace", tag: "Basement / Marlton" },
+  { src: "/images/projects/kitchens/kitchen-silvestri-01.jpg", alt: "Bright kitchen with brass pendants", tag: "Kitchen / Cherry Hill" },
+  { src: "/images/projects/additions/addition-tu-02.jpg", alt: "Modern open-plan kitchen", tag: "First Floor / Mt Laurel" },
   { src: "/images/projects/kitchens/kitchen-cooke-02.jpg", alt: "Kitchen island with bar seating", tag: "Kitchen / Cherry Hill" },
+  { src: "/images/projects/additions/addition-tu-03.jpg", alt: "Modern kitchen with black hood", tag: "First Floor / Mt Laurel" },
+  { src: "/images/projects/kitchens/kitchen-cooke-03.jpg", alt: "Open kitchen with dining table", tag: "Kitchen / Cherry Hill" },
 ];
 
 const marqueeSet = [...marqueeImages, ...marqueeImages];
@@ -30,7 +32,6 @@ export function ImageMarquee() {
       </div>
 
       <div className="relative">
-        {/* Edge fade overlays */}
         <div aria-hidden className="pointer-events-none absolute inset-y-0 left-0 z-10 w-16 bg-gradient-to-r from-ivory-200/80 to-transparent sm:w-32" />
         <div aria-hidden className="pointer-events-none absolute inset-y-0 right-0 z-10 w-16 bg-gradient-to-l from-ivory-200/80 to-transparent sm:w-32" />
 

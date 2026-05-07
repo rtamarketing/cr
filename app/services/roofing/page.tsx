@@ -87,7 +87,7 @@ export default function RoofingPage() {
           </>
         ),
         body: "Our roofing work serves a wide range of homes. Complete roof system replacements where the existing roof has reached the end of its service life. Roof work coordinated with a larger first-floor renovation, home addition, or full-home remodel. Architectural upgrades that take the opportunity to improve the home&rsquo;s presence. And problem-solving roofs inherited with previous errors, chronic leaks, or improvised flashing.",
-        image: "/images/projects/kitchens/kitchen-silvestri-04.jpg",
+        image: "/images/projects/kitchens/kitchen-cooke-03.jpg",
         imageAlt: "Detail of finished home roof and exterior craftsmanship",
         quote: {
           text: "His thought process is impeccable and he has never led us down the wrong path. His craftsmanship lives up to the standard of perfection.",

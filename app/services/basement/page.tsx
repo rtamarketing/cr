@@ -87,7 +87,7 @@ export default function BasementPage() {
           </>
         ),
         body: "Our lower-level work serves a wide range of homes. Full second living rooms with refined seating and architectural millwork. Private guest suites with comfortable bedrooms and well-designed baths. Home theaters with proper acoustics and sightlines. Recreation and game spaces. Flexible multi-use basements that quietly serve as a playroom today, a home gym in the morning, and a hosting space on weekends.",
-        image: "/images/projects/basements/basement-silvestri-03.jpg",
+        image: "/images/projects/basements/basement-silvestri-01.jpg",
         imageAlt: "Custom built-in millwork detail in a finished basement",
         quote: {
           text: "Their work quality is exceptional, and they take immense pride in what they do. They finished the project on schedule and within the budget we agreed upon, a rarity in the industry.",

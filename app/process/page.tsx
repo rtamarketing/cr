@@ -173,9 +173,9 @@ export default function ProcessPage() {
               "/images/projects/kitchens/kitchen-cooke-02.jpg",
               "/images/projects/kitchens/kitchen-silvestri-01.jpg",
               "/images/projects/before-after/budic-04.jpg",
-              "/images/projects/basements/basement-silvestri-02.jpg",
-              "/images/projects/additions/addition-silvestri-01.jpg",
-              "/images/projects/kitchens/kitchen-silvestri-04.jpg",
+              "/images/projects/basements/basement-silvestri-bar-02.jpg",
+              "/images/projects/additions/addition-tu-04.jpg",
+              "/images/projects/kitchens/kitchen-cooke-03.jpg",
             ].map((src, i) => (
               <div key={i} className="img-frame relative aspect-square border-ivory/10">
                 <Image src={src} alt="" fill sizes="200px" className="object-cover opacity-95 transition-transform duration-700 hover:scale-105" />

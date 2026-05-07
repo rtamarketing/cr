@@ -1,4 +1,5 @@
 import Image from "next/image";
+import MagneticButton from "@/components/ui/MagneticButton";
 
 type CTABandProps = {
   eyebrow?: string;
@@ -44,9 +45,11 @@ export function CTABand({
           />
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
-            <a href={primaryHref} className="btn-primary border-ivory bg-ivory text-charcoal-500 hover:bg-gold-50">
-              {primaryLabel}
-            </a>
+            <MagneticButton href={primaryHref} strength={0.18}>
+              <span className="btn-primary glow-pulse border-ivory bg-ivory text-charcoal-500 hover:bg-gold-50">
+                {primaryLabel}
+              </span>
+            </MagneticButton>
             <a href={secondaryHref} className="btn-ghost text-ivory decoration-gold-300">
               {secondaryLabel}
             </a>

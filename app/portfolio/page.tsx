@@ -58,7 +58,7 @@ const projects = [
   },
   {
     slug: "voorhees-primary-suite",
-    image: "/images/projects/bathrooms/bathroom-silvestri-01.jpg",
+    image: "/images/projects/additions/addition-tu-01.jpg",
     category: "Bathrooms",
     title: "Primary bath with frameless shower",
     location: "Voorhees, NJ",
@@ -69,7 +69,7 @@ const projects = [
   },
   {
     slug: "wang-bathroom",
-    image: "/images/projects/bathrooms/bathroom-silvestri-02.jpg",
+    image: "/images/projects/additions/addition-tu-02.jpg",
     category: "Bathrooms",
     title: "Wang family primary bath",
     location: "Cherry Hill, NJ",
@@ -113,7 +113,7 @@ const projects = [
   },
   {
     slug: "sleeper-basement",
-    image: "/images/projects/basements/basement-silvestri-02.jpg",
+    image: "/images/projects/basements/basement-silvestri-bar-02.jpg",
     category: "Basements",
     title: "Sleeper basement bar and lounge",
     location: "Voorhees, NJ",
@@ -146,7 +146,7 @@ const projects = [
   },
   {
     slug: "niv-bathroom",
-    image: "/images/projects/bathrooms/bathroom-silvestri-01.jpg",
+    image: "/images/projects/additions/addition-tu-01.jpg",
     category: "Bathrooms",
     title: "Niv primary bathroom",
     location: "Moorestown, NJ",
